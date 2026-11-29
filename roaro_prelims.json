@@ -4213,478 +4213,4210 @@
     {
       "id": "roaro_pre_2",
       "title": "RO/ARO Prelims Full Mock Test 2 (General Studies)",
-      "duration": 120,
-      "difficulty": "Hard",
+      "duration": 180,
+      "difficulty": "Medium",
       "correctMarks": 1,
-      "negativeMarks": 0.25,
+      "negativeMarks": 0,
       "questions": [
         {
-          "q": "Which Amendment Act is known as the 'Mini Constitution' of India?",
-          "q_hi": "किस संशोधन अधिनियम को भारत का 'लघु संविधान' कहा जाता है?",
+          "q": "The pH of a neutral solution at 25 °C is:",
+          "q_hi": "25 °C पर किसी उदासीन विलयन का pH मान होता है:",
           "opts": [
-            "42nd Amendment",
-            "44th Amendment",
-            "73rd Amendment",
-            "86th Amendment"
+            "0",
+            "5",
+            "7",
+            "14"
           ],
           "opts_hi": [
-            "42वाँ संशोधन",
-            "44वाँ संशोधन",
-            "73वाँ संशोधन",
-            "86वाँ संशोधन"
-          ],
-          "ans": 0,
-          "subject": "Law & Constitution"
-        },
-        {
-          "q": "Which of the following is NOT a Constitutional body in India?",
-          "q_hi": "भारत में निम्नलिखित में से कौन सा संवैधानिक निकाय नहीं है?",
-          "opts": [
-            "Election Commission of India",
-            "Union Public Service Commission (UPSC)",
-            "National Human Rights Commission (NHRC)",
-            "Comptroller and Auditor General (CAG)"
-          ],
-          "opts_hi": [
-            "भारत का चुनाव आयोग",
-            "संघ लोक सेवा आयोग (UPSC)",
-            "राष्ट्रीय मानव अधिकार आयोग (NHRC)",
-            "नियंत्रक और महालेखा परीक्षक (CAG)"
+            "0",
+            "5",
+            "7",
+            "14"
           ],
           "ans": 2,
-          "subject": "Law & Constitution"
+          "subject": "General Science",
+          "exp": "A neutral solution such as pure water has pH 7 at 25 °C.",
+          "exp_hi": "शुद्ध जल जैसे उदासीन विलयन का 25 °C पर pH 7 होता है।",
+          "difficulty": "Medium"
         },
         {
-          "q": "Which Article of the Constitution establishes the Parliament?",
-          "q_hi": "संविधान का कौन सा अनुच्छेद संसद की स्थापना करता है?",
+          "q": "The bending of light as it passes from one transparent medium to another is called:",
+          "q_hi": "प्रकाश के एक पारदर्शी माध्यम से दूसरे में जाने पर मुड़ जाने की घटना कहलाती है:",
           "opts": [
-            "Article 79",
-            "Article 80",
-            "Article 81",
-            "Article 82"
+            "Refraction",
+            "Dispersion",
+            "Reflection",
+            "Diffraction"
           ],
           "opts_hi": [
-            "अनुच्छेद 79",
-            "अनुच्छेद 80",
-            "अनुच्छेद 81",
-            "अनुच्छेद 82"
+            "अपवर्तन",
+            "विक्षेपण",
+            "परावर्तन",
+            "विवर्तन"
           ],
           "ans": 0,
-          "subject": "Law & Constitution"
+          "subject": "General Science",
+          "exp": "Refraction is the change in direction of light when it passes between media.",
+          "exp_hi": "अपवर्तन में प्रकाश एक माध्यम से दूसरे में जाते समय अपनी दिशा बदलता है।",
+          "difficulty": "Easy"
         },
         {
-          "q": "What is the maximum number of members in the Rajya Sabha?",
-          "q_hi": "राज्य सभा में अधिकतम सदस्यों की संख्या क्या है?",
+          "q": "A car accelerates uniformly from rest and reaches a speed of 20 m/s in 5 s. The distance covered in this time is:",
+          "q_hi": "एक कार विरामावस्था से एकसमान त्वरण से 5 s में 20 m/s की चाल प्राप्त करती है। इस समय में तय की गई दूरी है:",
           "opts": [
-            "238",
-            "245",
-            "250",
-            "252"
+            "25 m",
+            "50 m",
+            "75 m",
+            "100 m"
           ],
           "opts_hi": [
-            "238",
-            "245",
-            "250",
-            "252"
+            "25 m",
+            "50 m",
+            "75 m",
+            "100 m"
           ],
-          "ans": 2,
-          "subject": "Law & Constitution"
+          "ans": 1,
+          "subject": "General Science",
+          "exp": "a = 20/5 = 4 m/s², so s = (1/2)(4)(25) = 50 m.",
+          "exp_hi": "a = 20/5 = 4 m/s², अतः s = ½ × 4 × 25 = 50 m।",
+          "difficulty": "Medium"
         },
         {
-          "q": "Who appoints the Chief Justice of India?",
-          "q_hi": "भारत के मुख्य न्यायाधीश की नियुक्ति कौन करता है?",
+          "q": "In Mendel's monohybrid cross between tall and dwarf pea plants, the phenotypic ratio in the F2 generation is:",
+          "q_hi": "मेंडल के मटर के पौधों (लंबे और बौने) के एकल संकर क्रॉस में F2 पीढ़ी में समलक्षणी अनुपात है:",
           "opts": [
-            "Prime Minister",
-            "President",
-            "Parliament",
-            "Supreme Court Judges"
+            "1:1",
+            "1:2:1",
+            "3:1",
+            "9:3:3:1"
+          ],
+          "opts_hi": [
+            "1:1",
+            "1:2:1",
+            "3:1",
+            "9:3:3:1"
+          ],
+          "ans": 2,
+          "subject": "General Science",
+          "exp": "The F2 generation of a monohybrid cross shows 3 tall : 1 dwarf.",
+          "exp_hi": "एकल संकर क्रॉस की F2 पीढ़ी में 3 लंबे : 1 बौना पौधे मिलते हैं।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following works is a history of Kashmir written by Kalhana?",
+          "q_hi": "निम्नलिखित में से कौन-सी रचना कल्हण द्वारा लिखित कश्मीर का इतिहास है?",
+          "opts": [
+            "Rajatarangini",
+            "Harshacharita",
+            "Ashtadhyayi",
+            "Mudrarakshasa"
+          ],
+          "opts_hi": [
+            "राजतरंगिणी",
+            "हर्षचरित",
+            "अष्टाध्यायी",
+            "मुद्राराक्षस"
+          ],
+          "ans": 0,
+          "subject": "History of India",
+          "exp": "Kalhana composed the Rajatarangini, a chronicle of the kings of Kashmir.",
+          "exp_hi": "कल्हण ने राजतरंगिणी की रचना की, जो कश्मीर के राजाओं का इतिवृत्त है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Who founded the Mamluk (Slave) dynasty of the Delhi Sultanate?",
+          "q_hi": "दिल्ली सल्तनत के मामलुक (गुलाम) वंश की स्थापना किसने की?",
+          "opts": [
+            "Qutbuddin Aibak",
+            "Kaikubad",
+            "Balban",
+            "Iltutmish"
+          ],
+          "opts_hi": [
+            "कुतुबुद्दीन ऐबक",
+            "कैकुबाद",
+            "बलबन",
+            "इल्तुतमिश"
+          ],
+          "ans": 0,
+          "subject": "History of India",
+          "exp": "Qutbuddin Aibak established the Mamluk dynasty at Delhi in 1206.",
+          "exp_hi": "कुतुबुद्दीन ऐबक ने 1206 में दिल्ली में मामलुक वंश की स्थापना की।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Which Greek ambassador, sent by Seleucus Nicator, lived at the court of Chandragupta Maurya?",
+          "q_hi": "सेल्यूकस निकेटर द्वारा भेजा गया कौन-सा यूनानी राजदूत चंद्रगुप्त मौर्य के दरबार में रहा?",
+          "opts": [
+            "Ptolemy",
+            "Hiuen Tsang",
+            "Megasthenes",
+            "Fa-Hien"
+          ],
+          "opts_hi": [
+            "टॉलेमी",
+            "ह्वेनसांग",
+            "मेगस्थनीज",
+            "फाह्यान"
+          ],
+          "ans": 2,
+          "subject": "History of India",
+          "exp": "Megasthenes was the Greek ambassador at Chandragupta's court and wrote Indica.",
+          "exp_hi": "मेगस्थनीज चंद्रगुप्त के दरबार में यूनानी राजदूत था और उसने 'इंडिका' की रचना की।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Brihadeshwara temple at Thanjavur was built by which Chola ruler?",
+          "q_hi": "तंजावुर का बृहदेश्वर मंदिर किस चोल शासक ने बनवाया?",
+          "opts": [
+            "Vijayalaya",
+            "Rajaraja I",
+            "Rajadhiraja I",
+            "Rajendra I"
+          ],
+          "opts_hi": [
+            "विजयालय",
+            "राजराज प्रथम",
+            "राजाधिराज प्रथम",
+            "राजेंद्र प्रथम"
+          ],
+          "ans": 1,
+          "subject": "History of India",
+          "exp": "Rajaraja I built the Brihadeshwara temple at Thanjavur, completed around 1010 CE.",
+          "exp_hi": "राजराज प्रथम ने तंजावुर का बृहदेश्वर मंदिर बनवाया, जो लगभग 1010 ई. में पूर्ण हुआ।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Which Mughal emperor introduced the mansabdari system in a systematic form?",
+          "q_hi": "किस मुगल सम्राट ने मनसबदारी प्रथा को व्यवस्थित रूप में लागू किया?",
+          "opts": [
+            "Shah Jahan",
+            "Babur",
+            "Humayun",
+            "Akbar"
+          ],
+          "opts_hi": [
+            "शाहजहाँ",
+            "बाबर",
+            "हुमायूँ",
+            "अकबर"
+          ],
+          "ans": 3,
+          "subject": "History of India",
+          "exp": "Akbar organised the mansabdari system to structure Mughal nobility and army ranks.",
+          "exp_hi": "अकबर ने मुगल अभिजात वर्ग और सेना की श्रेणियों के लिए मनसबदारी व्यवस्था संगठित की।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "In which year was Shivaji crowned Chhatrapati at Raigarh?",
+          "q_hi": "शिवाजी का रायगढ़ में छत्रपति के रूप में राज्याभिषेक किस वर्ष हुआ?",
+          "opts": [
+            "1627",
+            "1664",
+            "1674",
+            "1680"
+          ],
+          "opts_hi": [
+            "1627",
+            "1664",
+            "1674",
+            "1680"
+          ],
+          "ans": 2,
+          "subject": "History of India",
+          "exp": "Shivaji's coronation at Raigarh took place in 1674.",
+          "exp_hi": "शिवाजी का राज्याभिषेक 1674 में रायगढ़ में हुआ।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "The Gayatri Mantra is found in which Veda?",
+          "q_hi": "गायत्री मंत्र किस वेद में मिलता है?",
+          "opts": [
+            "Samaveda",
+            "Atharvaveda",
+            "Yajurveda",
+            "Rigveda"
+          ],
+          "opts_hi": [
+            "सामवेद",
+            "अथर्ववेद",
+            "यजुर्वेद",
+            "ऋग्वेद"
+          ],
+          "ans": 3,
+          "subject": "History of India",
+          "exp": "The Gayatri Mantra occurs in the Rigveda (Book III).",
+          "exp_hi": "गायत्री मंत्र ऋग्वेद (तृतीय मंडल) में है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Khajuraho group of temples was built by which dynasty?",
+          "q_hi": "खजुराहो के मंदिर समूह का निर्माण किस राजवंश ने कराया?",
+          "opts": [
+            "Chandelas",
+            "Paramaras",
+            "Cholas",
+            "Pallavas"
+          ],
+          "opts_hi": [
+            "चंदेल",
+            "परमार",
+            "चोल",
+            "पल्लव"
+          ],
+          "ans": 0,
+          "subject": "History of India",
+          "exp": "The Chandela rulers of Bundelkhand built the Khajuraho temples.",
+          "exp_hi": "बुंदेलखंड के चंदेल शासकों ने खजुराहो के मंदिर बनवाए।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which Delhi Sultan shifted his capital from Delhi to Daulatabad?",
+          "q_hi": "किस दिल्ली सुल्तान ने अपनी राजधानी दिल्ली से दौलताबाद स्थानांतरित की?",
+          "opts": [
+            "Firuz Shah Tughluq",
+            "Ghiyasuddin Balban",
+            "Alauddin Khalji",
+            "Muhammad bin Tughluq"
+          ],
+          "opts_hi": [
+            "फिरोजशाह तुगलक",
+            "गयासुद्दीन बलबन",
+            "अलाउद्दीन खिलजी",
+            "मुहम्मद बिन तुगलक"
+          ],
+          "ans": 3,
+          "subject": "History of India",
+          "exp": "Muhammad bin Tughluq transferred the capital to Daulatabad in the 1320s.",
+          "exp_hi": "मुहम्मद बिन तुगलक ने 1320 के दशक में राजधानी दौलताबाद स्थानांतरित की।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "The Tripartite Struggle for control of Kannauj involved the Palas, the Pratiharas and which other dynasty?",
+          "q_hi": "कन्नौज पर नियंत्रण के लिए हुए त्रिपक्षीय संघर्ष में पाल और प्रतिहार के अतिरिक्त कौन-सा राजवंश शामिल था?",
+          "opts": [
+            "Rashtrakutas",
+            "Pandyas",
+            "Cholas",
+            "Senas"
+          ],
+          "opts_hi": [
+            "राष्ट्रकूट",
+            "पांड्य",
+            "चोल",
+            "सेन"
+          ],
+          "ans": 0,
+          "subject": "History of India",
+          "exp": "The Palas, Pratiharas and Rashtrakutas contested Kannauj.",
+          "exp_hi": "कन्नौज के लिए पाल, प्रतिहार और राष्ट्रकूटों में संघर्ष हुआ।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Ashoka is traditionally said to have embraced Buddhism after his conquest of which region?",
+          "q_hi": "परंपरा के अनुसार अशोक ने किस क्षेत्र की विजय के बाद बौद्ध धर्म अपनाया?",
+          "opts": [
+            "Kalinga",
+            "Gandhara",
+            "Avanti",
+            "Magadha"
+          ],
+          "opts_hi": [
+            "कलिंग",
+            "गांधार",
+            "अवंति",
+            "मगध"
+          ],
+          "ans": 0,
+          "subject": "History of India",
+          "exp": "Ashoka's Rock Edict XIII records his remorse after the Kalinga war.",
+          "exp_hi": "अशोक के 13वें शिलालेख में कलिंग युद्ध के बाद उसका पश्चात्ताप दर्ज है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Who led the Indian National Army (Azad Hind Fauj) in its campaign from Southeast Asia after taking over its leadership in 1943?",
+          "q_hi": "1943 में नेतृत्व संभालने के बाद दक्षिण-पूर्व एशिया से अभियान चलाने वाली आज़ाद हिंद फौज का नेतृत्व किसने किया?",
+          "opts": [
+            "Shah Nawaz Khan",
+            "Rash Behari Bose",
+            "Subhas Chandra Bose",
+            "Mohan Singh"
+          ],
+          "opts_hi": [
+            "शाहनवाज़ खान",
+            "रासबिहारी बोस",
+            "सुभाष चंद्र बोस",
+            "मोहन सिंह"
+          ],
+          "ans": 2,
+          "subject": "Indian National Movement",
+          "exp": "Subhas Chandra Bose took over INA leadership from Rash Behari Bose in 1943 at Singapore.",
+          "exp_hi": "1943 में सिंगापुर में सुभाष चंद्र बोस ने रासबिहारी बोस से INA का नेतृत्व संभाला।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following proposed a federation with three groups of provinces (Sections A, B and C) in 1946?",
+          "q_hi": "1946 में प्रांतों के तीन समूहों (खंड क, ख और ग) वाले संघ का प्रस्ताव किसने रखा?",
+          "opts": [
+            "Cabinet Mission",
+            "Wavell Plan",
+            "Cripps Mission",
+            "Simon Commission"
+          ],
+          "opts_hi": [
+            "कैबिनेट मिशन",
+            "वेवल योजना",
+            "क्रिप्स मिशन",
+            "साइमन कमीशन"
+          ],
+          "ans": 0,
+          "subject": "Indian National Movement",
+          "exp": "The Cabinet Mission Plan of 1946 proposed grouping provinces into Sections A, B and C.",
+          "exp_hi": "1946 की कैबिनेट मिशन योजना में प्रांतों को खंड क, ख और ग में समूहित करने का प्रस्ताव था।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Who was the leader of the revolt of 1857 at Kanpur?",
+          "q_hi": "1857 के विद्रोह में कानपुर में नेतृत्व किसने किया?",
+          "opts": [
+            "Tantia Tope",
+            "Kunwar Singh",
+            "Bakht Khan",
+            "Nana Saheb"
+          ],
+          "opts_hi": [
+            "तात्या टोपे",
+            "कुँवर सिंह",
+            "बख्त खान",
+            "नाना साहेब"
+          ],
+          "ans": 3,
+          "subject": "Indian National Movement",
+          "exp": "Nana Saheb, the adopted son of the last Peshwa Baji Rao II, led the revolt at Kanpur.",
+          "exp_hi": "अंतिम पेशवा बाजीराव द्वितीय के दत्तक पुत्र नाना साहेब ने कानपुर में विद्रोह का नेतृत्व किया।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Champaran Satyagraha of 1917 was launched by Mahatma Gandhi against exploitation of peasants in which of the following crops?",
+          "q_hi": "1917 का चंपारण सत्याग्रह गांधीजी ने किस फसल के संबंध में किसानों के शोषण के विरुद्ध चलाया?",
+          "opts": [
+            "Sugarcane",
+            "Cotton",
+            "Tea",
+            "Indigo"
+          ],
+          "opts_hi": [
+            "गन्ना",
+            "कपास",
+            "चाय",
+            "नील"
+          ],
+          "ans": 3,
+          "subject": "Indian National Movement",
+          "exp": "Champaran peasants were forced to grow indigo under the tinkathia system.",
+          "exp_hi": "तिनकठिया प्रथा के अंतर्गत चंपारण के किसानों को नील उगाने के लिए बाध्य किया जाता था।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Who was hanged in the Lahore Conspiracy Case along with Bhagat Singh and Sukhdev on 23 March 1931?",
+          "q_hi": "23 मार्च 1931 को भगत सिंह और सुखदेव के साथ लाहौर षड्यंत्र केस में किसे फाँसी दी गई?",
+          "opts": [
+            "Ashfaqulla Khan",
+            "Ram Prasad Bismil",
+            "Rajguru",
+            "Chandrashekhar Azad"
+          ],
+          "opts_hi": [
+            "अशफाकउल्ला खाँ",
+            "राम प्रसाद बिस्मिल",
+            "राजगुरु",
+            "चंद्रशेखर आज़ाद"
+          ],
+          "ans": 2,
+          "subject": "Indian National Movement",
+          "exp": "Bhagat Singh, Sukhdev and Rajguru were hanged on 23 March 1931.",
+          "exp_hi": "भगत सिंह, सुखदेव और राजगुरु को 23 मार्च 1931 को फाँसी दी गई।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Congress split into Moderates and Extremists at which session in 1907?",
+          "q_hi": "1907 में कांग्रेस नरम दल और गरम दल में किस अधिवेशन में विभाजित हुई?",
+          "opts": [
+            "Surat",
+            "Bombay",
+            "Lucknow",
+            "Calcutta"
+          ],
+          "opts_hi": [
+            "सूरत",
+            "बंबई",
+            "लखनऊ",
+            "कलकत्ता"
+          ],
+          "ans": 0,
+          "subject": "Indian National Movement",
+          "exp": "The Congress split occurred at the Surat session in December 1907.",
+          "exp_hi": "कांग्रेस का विभाजन दिसंबर 1907 के सूरत अधिवेशन में हुआ।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Who inspired the observance of Rakhi Bandhan as a symbol of unity in Bengal on 16 October 1905, the day the partition took effect?",
+          "q_hi": "16 अक्टूबर 1905 को, जब बंगाल विभाजन लागू हुआ, एकता के प्रतीक के रूप में राखी बंधन मनाने की प्रेरणा किसने दी?",
+          "opts": [
+            "Annie Besant",
+            "Lala Lajpat Rai",
+            "Bal Gangadhar Tilak",
+            "Rabindranath Tagore"
+          ],
+          "opts_hi": [
+            "एनी बेसेंट",
+            "लाला लाजपत राय",
+            "बाल गंगाधर तिलक",
+            "रवींद्रनाथ टैगोर"
+          ],
+          "ans": 3,
+          "subject": "Indian National Movement",
+          "exp": "Rabindranath Tagore inspired the Rakhi Bandhan observance on 16 October 1905 as a symbol of unity.",
+          "exp_hi": "रवींद्रनाथ टैगोर ने 16 अक्टूबर 1905 को एकता के प्रतीक के रूप में राखी बंधन मनाने की प्रेरणा दी।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "At which Harappan site was a large water tank known as the Great Bath found?",
+          "q_hi": "किस हड़प्पाई स्थल पर विशाल जलकुंड 'महान स्नानागार' मिला?",
+          "opts": [
+            "Mohenjo-daro",
+            "Harappa",
+            "Lothal",
+            "Kalibangan"
+          ],
+          "opts_hi": [
+            "मोहनजोदड़ो",
+            "हड़प्पा",
+            "लोथल",
+            "कालीबंगा"
+          ],
+          "ans": 0,
+          "subject": "History of India",
+          "exp": "The Great Bath is a well-known structure of the citadel at Mohenjo-daro.",
+          "exp_hi": "महान स्नानागार मोहनजोदड़ो के दुर्ग क्षेत्र की प्रसिद्ध संरचना है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Balaji Vishwanath, the first hereditary Peshwa of the Maratha state, served under which Maratha ruler?",
+          "q_hi": "मराठा राज्य के प्रथम वंशानुगत पेशवा बालाजी विश्वनाथ ने किस मराठा शासक के अधीन कार्य किया?",
+          "opts": [
+            "Sambhaji",
+            "Shivaji",
+            "Shahu",
+            "Rajaram"
+          ],
+          "opts_hi": [
+            "संभाजी",
+            "शिवाजी",
+            "शाहू",
+            "राजाराम"
+          ],
+          "ans": 2,
+          "subject": "History of India",
+          "exp": "Balaji Vishwanath became Peshwa under Shahu, after which the office became hereditary and dominant.",
+          "exp_hi": "बालाजी विश्वनाथ शाहू के पेशवा बने, जिसके बाद यह पद वंशानुगत और शक्तिशाली हो गया।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which Harappan site in Gujarat is known for a dockyard-like structure?",
+          "q_hi": "गुजरात का कौन-सा हड़प्पाई स्थल गोदी (डॉकयार्ड) जैसी संरचना के लिए जाना जाता है?",
+          "opts": [
+            "Lothal",
+            "Kalibangan",
+            "Ropar",
+            "Banawali"
+          ],
+          "opts_hi": [
+            "लोथल",
+            "कालीबंगा",
+            "रोपड़",
+            "बनावली"
+          ],
+          "ans": 0,
+          "subject": "History of India",
+          "exp": "Lothal in Gujarat has a structure widely identified as a dockyard.",
+          "exp_hi": "गुजरात के लोथल में गोदी के रूप में पहचानी जाने वाली संरचना मिली है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which Delhi Sultan introduced the token currency made of bronze in place of silver coins?",
+          "q_hi": "किस दिल्ली सुल्तान ने चाँदी के सिक्कों के स्थान पर काँसे की सांकेतिक मुद्रा चलाई?",
+          "opts": [
+            "Alauddin Khalji",
+            "Muhammad bin Tughlaq",
+            "Firoz Shah Tughlaq",
+            "Sher Shah Suri"
+          ],
+          "opts_hi": [
+            "अलाउद्दीन खिलजी",
+            "मुहम्मद बिन तुगलक",
+            "फिरोजशाह तुगलक",
+            "शेरशाह सूरी"
+          ],
+          "ans": 1,
+          "subject": "History of India",
+          "exp": "Muhammad bin Tughlaq issued token currency, a bronze coin of notional silver value.",
+          "exp_hi": "मुहम्मद बिन तुगलक ने सांकेतिक मुद्रा चलाई, जो चाँदी के मूल्य वाला काँसे का सिक्का था।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which blood cells are primarily responsible for clotting of blood at the site of injury?",
+          "q_hi": "चोट के स्थान पर रक्त का थक्का जमाने के लिए मुख्यतः कौन-सी रक्त कोशिकाएँ उत्तरदायी हैं?",
+          "opts": [
+            "Lymphocytes",
+            "Red blood cells",
+            "Monocytes",
+            "Platelets"
+          ],
+          "opts_hi": [
+            "लिम्फोसाइट",
+            "लाल रक्त कोशिकाएँ",
+            "मोनोसाइट",
+            "प्लेटलेट्स"
+          ],
+          "ans": 3,
+          "subject": "General Science",
+          "exp": "Platelets help in clotting of blood at the site of injury.",
+          "exp_hi": "प्लेटलेट्स चोट के स्थान पर रक्त का थक्का जमाने में सहायक होती हैं।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following elements is a liquid at room temperature?",
+          "q_hi": "निम्नलिखित में से कौन-सा तत्व कमरे के तापमान पर द्रव है?",
+          "opts": [
+            "Iodine",
+            "Sulphur",
+            "Phosphorus",
+            "Bromine"
+          ],
+          "opts_hi": [
+            "आयोडीन",
+            "सल्फर",
+            "फॉस्फोरस",
+            "ब्रोमीन"
+          ],
+          "ans": 3,
+          "subject": "General Science",
+          "exp": "Bromine is a non-metal that is liquid at room temperature, while iodine, sulphur and phosphorus are solids.",
+          "exp_hi": "ब्रोमीन अधातु है जो कमरे के तापमान पर द्रव होती है, जबकि आयोडीन, सल्फर और फॉस्फोरस ठोस हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which nutrient is the main source of energy for the body?",
+          "q_hi": "शरीर के लिए ऊर्जा का मुख्य स्रोत कौन-सा पोषक तत्व है?",
+          "opts": [
+            "Minerals",
+            "Water",
+            "Vitamins",
+            "Carbohydrates"
+          ],
+          "opts_hi": [
+            "खनिज",
+            "जल",
+            "विटामिन",
+            "कार्बोहाइड्रेट"
+          ],
+          "ans": 3,
+          "subject": "General Science",
+          "exp": "Carbohydrates mainly provide energy to the body.",
+          "exp_hi": "कार्बोहाइड्रेट मुख्यतः शरीर को ऊर्जा प्रदान करते हैं।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Which part of the human brain controls balance and posture of the body?",
+          "q_hi": "मानव मस्तिष्क का कौन-सा भाग शरीर का संतुलन और मुद्रा नियंत्रित करता है?",
+          "opts": [
+            "Hypothalamus",
+            "Medulla",
+            "Cerebellum",
+            "Cerebrum"
+          ],
+          "opts_hi": [
+            "हाइपोथैलेमस",
+            "मेडुला",
+            "अनुमस्तिष्क",
+            "प्रमस्तिष्क"
+          ],
+          "ans": 2,
+          "subject": "General Science",
+          "exp": "The cerebellum maintains posture and balance and coordinates voluntary movements.",
+          "exp_hi": "अनुमस्तिष्क (सेरिबेलम) शरीर की मुद्रा और संतुलन बनाए रखता है तथा ऐच्छिक गतियों का समन्वय करता है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "The atomic number of an element is equal to the number of:",
+          "q_hi": "किसी तत्व का परमाणु क्रमांक उसके नाभिक में किसकी संख्या के बराबर होता है?",
+          "opts": [
+            "Protons in its nucleus",
+            "Nucleons in its nucleus",
+            "Valence electrons",
+            "Neutrons in its nucleus"
+          ],
+          "opts_hi": [
+            "प्रोटॉन",
+            "न्यूक्लिऑन",
+            "संयोजी इलेक्ट्रॉन",
+            "न्यूट्रॉन"
+          ],
+          "ans": 0,
+          "subject": "General Science",
+          "exp": "Atomic number is defined as the number of protons in the nucleus.",
+          "exp_hi": "परमाणु क्रमांक नाभिक में प्रोटॉनों की संख्या होता है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following Missions arrived in India in March 1942 with proposals offering Dominion status after the Second World War?",
+          "q_hi": "मार्च 1942 में भारत आए किस मिशन ने द्वितीय विश्व युद्ध के बाद डोमिनियन स्टेटस का प्रस्ताव दिया?",
+          "opts": [
+            "Simon Commission",
+            "Cripps Mission",
+            "Mountbatten Plan",
+            "Cabinet Mission"
+          ],
+          "opts_hi": [
+            "साइमन कमीशन",
+            "क्रिप्स मिशन",
+            "माउंटबेटन योजना",
+            "कैबिनेट मिशन"
+          ],
+          "ans": 1,
+          "subject": "Indian National Movement",
+          "exp": "The Cripps Mission of March 1942, led by Sir Stafford Cripps, offered Dominion status after the war.",
+          "exp_hi": "सर स्टैफर्ड क्रिप्स के नेतृत्व में मार्च 1942 के क्रिप्स मिशन ने युद्ध के बाद डोमिनियन स्टेटस देने का प्रस्ताव रखा।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "The immediate cause of the outbreak of the Revolt of 1857 was:",
+          "q_hi": "1857 के विद्रोह का तात्कालिक कारण क्या था?",
+          "opts": [
+            "The introduction of the Enfield rifle with greased cartridges",
+            "The Subsidiary Alliance system",
+            "The Doctrine of Lapse",
+            "The Permanent Settlement of Bengal"
+          ],
+          "opts_hi": [
+            "चर्बी लगे कारतूस वाली एनफील्ड राइफल का प्रारंभ",
+            "सहायक संधि प्रणाली",
+            "व्यपगत का सिद्धांत",
+            "बंगाल का स्थायी बंदोबस्त"
+          ],
+          "ans": 0,
+          "subject": "Indian National Movement",
+          "exp": "Rumours that Enfield rifle cartridges were greased with cow and pig fat triggered the sepoys' revolt.",
+          "exp_hi": "गाय और सूअर की चर्बी लगे कारतूसों की अफवाह ने सिपाहियों के विद्रोह को भड़का दिया।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Bardoli Satyagraha of 1928 was led by:",
+          "q_hi": "1928 का बारदोली सत्याग्रह किसके नेतृत्व में हुआ?",
+          "opts": [
+            "Vallabhbhai Patel",
+            "Jawaharlal Nehru",
+            "Rajendra Prasad",
+            "C. Rajagopalachari"
+          ],
+          "opts_hi": [
+            "वल्लभभाई पटेल",
+            "जवाहरलाल नेहरू",
+            "राजेंद्र प्रसाद",
+            "सी. राजगोपालाचारी"
+          ],
+          "ans": 0,
+          "subject": "Indian National Movement",
+          "exp": "Vallabhbhai Patel led the Bardoli peasants' no-tax campaign in 1928.",
+          "exp_hi": "वल्लभभाई पटेल ने 1928 में बारदोली के किसानों के कर-बंदी आंदोलन का नेतृत्व किया।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Kakori train robbery of 1925 was carried out by members of which organisation?",
+          "q_hi": "1925 की काकोरी ट्रेन डकैती किस संगठन के सदस्यों ने की?",
+          "opts": [
+            "Anushilan Samiti",
+            "Indian National Army",
+            "Ghadar Party",
+            "Hindustan Republican Association"
+          ],
+          "opts_hi": [
+            "अनुशीलन समिति",
+            "आज़ाद हिंद फौज",
+            "ग़दर पार्टी",
+            "हिंदुस्तान रिपब्लिकन एसोसिएशन"
+          ],
+          "ans": 3,
+          "subject": "Indian National Movement",
+          "exp": "The Kakori action of August 1925 was carried out by the Hindustan Republican Association.",
+          "exp_hi": "अगस्त 1925 की काकोरी घटना हिंदुस्तान रिपब्लिकन एसोसिएशन ने की थी।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Chola king Rajaraja I defeated which of the following rulers to annex the northern part of Sri Lanka into the Chola empire?",
+          "q_hi": "चोल शासक राजराज प्रथम ने श्रीलंका के उत्तरी भाग को चोल साम्राज्य में मिलाने के लिए किसे पराजित किया?",
+          "opts": [
+            "The Chera king Bhaskara Ravi Varman",
+            "The Sinhalese king Mahinda V",
+            "The Pandya king Maravarman Sundara Pandya",
+            "The Hoysala king Vishnuvardhana"
+          ],
+          "opts_hi": [
+            "चेर राजा भास्कर रविवर्मन",
+            "सिंहली राजा महिंद पंचम",
+            "पांड्य राजा मारवर्मन सुंदर पांड्य",
+            "होयसल राजा विष्णुवर्धन"
+          ],
+          "ans": 1,
+          "subject": "History of India",
+          "exp": "Rajaraja I invaded Sri Lanka during Mahinda V's reign and annexed its northern part, later called Mummudi-Cholamandalam.",
+          "exp_hi": "राजराज प्रथम ने महिंद पंचम के समय श्रीलंका पर आक्रमण कर उसके उत्तरी भाग को मिला लिया, जिसे बाद में मुम्मुडि-चोलमंडलम कहा गया।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following metals is the best conductor of electricity among those listed?",
+          "q_hi": "सूचीबद्ध धातुओं में से विद्युत का सर्वोत्तम चालक कौन-सी है?",
+          "opts": [
+            "Mercury",
+            "Iron",
+            "Lead",
+            "Silver"
+          ],
+          "opts_hi": [
+            "पारा",
+            "लोहा",
+            "सीसा",
+            "चाँदी"
+          ],
+          "ans": 3,
+          "subject": "General Science",
+          "exp": "Among common metals, silver is the best conductor of electricity, better than iron, lead and mercury.",
+          "exp_hi": "सामान्य धातुओं में चाँदी विद्युत की सर्वोत्तम चालक है, जो लोहा, सीसा और पारे से बेहतर है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which cell organelle is known as the site of photosynthesis in plant cells?",
+          "q_hi": "पादप कोशिका में प्रकाश संश्लेषण का स्थल कौन-सा कोशिकांग है?",
+          "opts": [
+            "Nucleus",
+            "Ribosome",
+            "Mitochondrion",
+            "Chloroplast"
+          ],
+          "opts_hi": [
+            "केंद्रक",
+            "राइबोसोम",
+            "सूत्रकणिका",
+            "हरितलवक"
+          ],
+          "ans": 3,
+          "subject": "General Science",
+          "exp": "Chloroplasts contain chlorophyll and carry out photosynthesis.",
+          "exp_hi": "हरितलवक (क्लोरोप्लास्ट) में पर्णहरित होता है और यह प्रकाश संश्लेषण करता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "A ray of light passing through the optical centre of a thin convex lens:",
+          "q_hi": "पतले उत्तल लेंस के प्रकाशिक केंद्र से गुज़रने वाली प्रकाश किरण:",
+          "opts": [
+            "Is bent away from the principal axis",
+            "Is reflected back along the same path",
+            "Goes straight without deviation",
+            "Is bent towards the principal axis"
+          ],
+          "opts_hi": [
+            "मुख्य अक्ष से दूर मुड़ जाती है",
+            "उसी पथ पर वापस परावर्तित हो जाती है",
+            "बिना विचलन के सीधी निकल जाती है",
+            "मुख्य अक्ष की ओर मुड़ जाती है"
+          ],
+          "ans": 2,
+          "subject": "General Science",
+          "exp": "A ray through the optical centre of a thin lens emerges without deviation.",
+          "exp_hi": "पतले लेंस के प्रकाशिक केंद्र से गुज़रने वाली किरण बिना विचलन के निकल जाती है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which instrument is used to measure the temperature of the human body?",
+          "q_hi": "मानव शरीर का ताप मापने के लिए किस उपकरण का उपयोग होता है?",
+          "opts": [
+            "Stethoscope",
+            "Clinical thermometer",
+            "Barometer",
+            "Sphygmomanometer"
+          ],
+          "opts_hi": [
+            "स्टेथोस्कोप",
+            "क्लिनिकल थर्मामीटर",
+            "बैरोमीटर",
+            "स्फिग्मोमैनोमीटर"
+          ],
+          "ans": 1,
+          "subject": "General Science",
+          "exp": "A clinical thermometer measures body temperature; a sphygmomanometer measures blood pressure.",
+          "exp_hi": "क्लिनिकल थर्मामीटर शरीर का ताप मापता है; स्फिग्मोमैनोमीटर रक्तचाप मापता है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "The Partition of Bengal, announced in 1905 and implemented on 16 October 1905, was carried out during the Viceroyalty of:",
+          "q_hi": "1905 में घोषित और 16 अक्टूबर 1905 को लागू बंगाल विभाजन किस वायसराय के कार्यकाल में हुआ?",
+          "opts": [
+            "Lord Curzon",
+            "Lord Minto",
+            "Lord Hardinge",
+            "Lord Ripon"
+          ],
+          "opts_hi": [
+            "लॉर्ड कर्जन",
+            "लॉर्ड मिंटो",
+            "लॉर्ड हार्डिंग",
+            "लॉर्ड रिपन"
+          ],
+          "ans": 0,
+          "subject": "Indian National Movement",
+          "exp": "Lord Curzon was Viceroy when Bengal was partitioned in 1905; it was annulled in 1911 under Lord Hardinge.",
+          "exp_hi": "बंगाल विभाजन के समय लॉर्ड कर्जन वायसराय थे; 1911 में लॉर्ड हार्डिंग के समय इसे रद्द किया गया।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Separate electorates for Muslims were first introduced in India by which of the following Acts?",
+          "q_hi": "मुसलमानों के लिए पृथक निर्वाचन मंडल सर्वप्रथम किस अधिनियम द्वारा लागू किया गया?",
+          "opts": [
+            "Indian Councils Act, 1892",
+            "Indian Councils Act, 1909",
+            "Government of India Act, 1919",
+            "Government of India Act, 1935"
+          ],
+          "opts_hi": [
+            "भारतीय परिषद अधिनियम, 1892",
+            "भारतीय परिषद अधिनियम, 1909",
+            "भारत सरकार अधिनियम, 1919",
+            "भारत सरकार अधिनियम, 1935"
+          ],
+          "ans": 1,
+          "subject": "Indian National Movement",
+          "exp": "The Morley-Minto reforms of the Indian Councils Act, 1909 introduced separate electorates for Muslims.",
+          "exp_hi": "1909 के भारतीय परिषद अधिनियम (मॉर्ले-मिंटो सुधार) ने मुसलमानों के लिए पृथक निर्वाचन मंडल प्रारंभ किया।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Under the Constitution of India, the Comptroller and Auditor General of India can be removed from office in the same manner and on the same grounds as:",
+          "q_hi": "भारतीय संविधान के अंतर्गत नियंत्रक एवं महालेखा परीक्षक (CAG) को उसी रीति और उन्हीं आधारों पर पद से हटाया जा सकता है जैसे:",
+          "opts": [
+            "The Prime Minister",
+            "A Judge of the Supreme Court",
+            "The Attorney General of India",
+            "The Chief Election Commissioner's deputy"
           ],
           "opts_hi": [
             "प्रधानमंत्री",
-            "राष्ट्रपति",
-            "संसद",
-            "सर्वोच्च न्यायालय के न्यायाधीश"
+            "उच्चतम न्यायालय का न्यायाधीश",
+            "भारत का महान्यायवादी",
+            "मुख्य निर्वाचन आयुक्त का उपायुक्त"
           ],
           "ans": 1,
-          "subject": "Law & Constitution"
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Article 148(1) provides that the CAG is removable like a Supreme Court Judge.",
+          "exp_hi": "अनुच्छेद 148(1) के अनुसार CAG को सर्वोच्च न्यायालय के न्यायाधीश की भाँति हटाया जा सकता है।",
+          "difficulty": "Medium"
         },
         {
-          "q": "Which Committee recommended the Panchayati Raj system?",
-          "q_hi": "पंचायती राज व्यवस्था की सिफारिश किस समिति ने की थी?",
+          "q": "Which Article of the Constitution of India abolishes untouchability and forbids its practice in any form?",
+          "q_hi": "भारतीय संविधान का कौन-सा अनुच्छेद अस्पृश्यता का अंत करता है और उसके किसी भी रूप में आचरण को निषिद्ध करता है?",
           "opts": [
-            "Ashok Mehta Committee",
-            "Balwant Rai Mehta Committee",
-            "L.M. Singhvi Committee",
-            "Thungon Committee"
+            "Article 15",
+            "Article 16",
+            "Article 17",
+            "Article 18"
           ],
           "opts_hi": [
-            "अशोक मेहता समिति",
-            "बलवंत राय मेहता समिति",
-            "एल.एम. सिंघवी समिति",
-            "थुंगन समिति"
-          ],
-          "ans": 1,
-          "subject": "Law & Constitution"
-        },
-        {
-          "q": "Which of the following is the longest river in India?",
-          "q_hi": "भारत की सबसे लंबी नदी निम्नलिखित में से कौन सी है?",
-          "opts": [
-            "Ganga",
-            "Godavari",
-            "Brahmaputra",
-            "Yamuna"
-          ],
-          "opts_hi": [
-            "गंगा",
-            "गोदावरी",
-            "ब्रह्मपुत्र",
-            "यमुना"
-          ],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which river is known as the 'Sorrow of Bengal'?",
-          "q_hi": "किस नदी को 'बंगाल का शोक' कहा जाता है?",
-          "opts": [
-            "Ganga",
-            "Damodar",
-            "Brahmaputra",
-            "Mahanadi"
-          ],
-          "opts_hi": [
-            "गंगा",
-            "दामोदर",
-            "ब्रह्मपुत्र",
-            "महानदी"
-          ],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the highest mountain peak in India?",
-          "q_hi": "भारत की सबसे ऊँची पर्वत चोटी निम्नलिखित में से कौन सी है?",
-          "opts": [
-            "K2",
-            "Kanchenjunga",
-            "Mount Everest",
-            "Nanda Devi"
-          ],
-          "opts_hi": [
-            "के2",
-            "कंचनजंगा",
-            "माउंट एवरेस्ट",
-            "नंदा देवी"
-          ],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which state has the longest coastline in India?",
-          "q_hi": "भारत में सबसे लंबी तटर रेखा वाला राज्य कौन सा है?",
-          "opts": [
-            "Andhra Pradesh",
-            "Gujarat",
-            "Tamil Nadu",
-            "Maharashtra"
-          ],
-          "opts_hi": [
-            "आंध्र प्रदेश",
-            "गुजरात",
-            "तमिलनाडु",
-            "महाराष्ट्र"
-          ],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest freshwater lake in India?",
-          "q_hi": "भारत की सबसे बड़ी मीठे पानी की झील निम्नलिखित में से कौन सी है?",
-          "opts": [
-            "Chilika Lake",
-            "Wular Lake",
-            "Dal Lake",
-            "Loktak Lake"
-          ],
-          "opts_hi": [
-            "चिलिका झील",
-            "वुलर झील",
-            "डल झील",
-            "लोकतक झील"
-          ],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the first national park of India?",
-          "q_hi": "भारत का पहला राष्ट्रीय उद्यान निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "Kanha National Park",
-            "Jim Corbett National Park",
-            "Bandhavgarh National Park",
-            "Kaziranga National Park"
-          ],
-          "opts_hi": [
-            "कान्हा राष्ट्रीय उद्यान",
-            "जिम कॉर्बेट राष्ट्रीय उद्यान",
-            "बांधवगढ़ राष्ट्रीय उद्यान",
-            "काजीरंगा राष्ट्रीय उद्यान"
-          ],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest producer of sugarcane in India?",
-          "q_hi": "भारत में सबसे बड़ा गन्ना उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "Maharashtra",
-            "Uttar Pradesh",
-            "Karnataka",
-            "Tamil Nadu"
-          ],
-          "opts_hi": [
-            "महाराष्ट्र",
-            "उत्तर प्रदेश",
-            "कर्नाटक",
-            "तमिलनाडु"
-          ],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest producer of rice in India?",
-          "q_hi": "भारत में चावल का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "Uttar Pradesh",
-            "West Bengal",
-            "Punjab",
-            "Andhra Pradesh"
-          ],
-          "opts_hi": [
-            "उत्तर प्रदेश",
-            "पश्चिम बंगाल",
-            "पंजाब",
-            "आंध्र प्रदेश"
-          ],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest producer of wheat in India?",
-          "q_hi": "भारत में गेहूं का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "Punjab",
-            "Haryana",
-            "Uttar Pradesh",
-            "Madhya Pradesh"
-          ],
-          "opts_hi": [
-            "पंजाब",
-            "हरियाणा",
-            "उत्तर प्रदेश",
-            "मध्य प्रदेश"
+            "अनुच्छेद 15",
+            "अनुच्छेद 16",
+            "अनुच्छेद 17",
+            "अनुच्छेद 18"
           ],
           "ans": 2,
-          "subject": "General Knowledge"
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Article 17 abolishes untouchability; Article 15 prohibits discrimination on specified grounds.",
+          "exp_hi": "अनुच्छेद 17 अस्पृश्यता का अंत करता है; अनुच्छेद 15 निर्दिष्ट आधारों पर भेदभाव का निषेध करता है।",
+          "difficulty": "Medium"
         },
         {
-          "q": "Which of the following is the largest producer of coal in India?",
-          "q_hi": "भारत में कोयले का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
+          "q": "Who among the following is NOT an integral part of the Parliament of India?",
+          "q_hi": "निम्नलिखित में से कौन भारत की संसद का अभिन्न अंग नहीं है?",
+          "opts": [
+            "The President",
+            "The Vice-President of India",
+            "The Rajya Sabha",
+            "The Lok Sabha"
+          ],
+          "opts_hi": [
+            "राष्ट्रपति",
+            "भारत का उपराष्ट्रपति",
+            "राज्य सभा",
+            "लोक सभा"
+          ],
+          "ans": 1,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Parliament consists of the President, Lok Sabha and Rajya Sabha (Article 79); the Vice-President is the ex-officio Chairman of the Rajya Sabha but is not part of Parliament.",
+          "exp_hi": "संसद राष्ट्रपति, लोक सभा और राज्य सभा से मिलकर बनती है (अनुच्छेद 79); उपराष्ट्रपति राज्य सभा के पदेन सभापति हैं, परंतु संसद के अंग नहीं हैं।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "NITI Aayog, which replaced the Planning Commission, came into existence in which year?",
+          "q_hi": "योजना आयोग का स्थान लेने वाला नीति आयोग किस वर्ष अस्तित्व में आया?",
+          "opts": [
+            "2012",
+            "2014",
+            "2015",
+            "2016"
+          ],
+          "opts_hi": [
+            "2012",
+            "2014",
+            "2015",
+            "2016"
+          ],
+          "ans": 2,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "NITI Aayog was set up on 1 January 2015 replacing the Planning Commission.",
+          "exp_hi": "नीति आयोग की स्थापना 1 जनवरी 2015 को योजना आयोग के स्थान पर हुई।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following classical dance forms originated in the state of Kerala?",
+          "q_hi": "निम्नलिखित में से कौन-सा शास्त्रीय नृत्य केरल राज्य में उत्पन्न हुआ?",
+          "opts": [
+            "Kathakali",
+            "Odissi",
+            "Bharatanatyam",
+            "Kuchipudi"
+          ],
+          "opts_hi": [
+            "कथकली",
+            "ओडिसी",
+            "भरतनाट्यम",
+            "कुचिपुड़ी"
+          ],
+          "ans": 0,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Kathakali is the classical dance-drama of Kerala; Kuchipudi is from Andhra Pradesh, Odissi from Odisha, Manipuri from Manipur.",
+          "exp_hi": "कथकली केरल का शास्त्रीय नृत्य-नाटक है; कुचिपुड़ी आंध्र प्रदेश का, ओडिसी ओडिशा का और मणिपुरी मणिपुर का है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "In India, the rate at which the RBI lends short-term funds to commercial banks against government securities under the Liquidity Adjustment Facility is called the:",
+          "q_hi": "भारत में तरलता समायोजन सुविधा (LAF) के अंतर्गत RBI वाणिज्यिक बैंकों को सरकारी प्रतिभूतियों के बदले जिस दर पर अल्पकालिक धन उधार देता है, उसे कहते हैं:",
+          "opts": [
+            "Reverse repo rate",
+            "Bank rate",
+            "Repo rate",
+            "Cash Reserve Ratio"
+          ],
+          "opts_hi": [
+            "रिवर्स रेपो दर",
+            "बैंक दर",
+            "रेपो दर",
+            "नकद आरक्षित अनुपात"
+          ],
+          "ans": 2,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "The repo rate is the rate at which RBI lends to banks against government securities under the LAF.",
+          "exp_hi": "रेपो दर वह दर है जिस पर RBI LAF के अंतर्गत सरकारी प्रतिभूतियों के बदले बैंकों को उधार देता है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following is a harvest festival celebrated in Assam?",
+          "q_hi": "निम्नलिखित में से कौन-सा असम में मनाया जाने वाला फसल उत्सव है?",
+          "opts": [
+            "Bihu",
+            "Onam",
+            "Pongal",
+            "Baisakhi"
+          ],
+          "opts_hi": [
+            "बिहू",
+            "ओणम",
+            "पोंगल",
+            "बैसाखी"
+          ],
+          "ans": 0,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Bihu is the harvest festival of Assam; Onam is Kerala's, Baisakhi is Punjab's, Pongal is Tamil Nadu's.",
+          "exp_hi": "बिहू असम का फसल उत्सव है; ओणम केरल का, बैसाखी पंजाब का और पोंगल तमिलनाडु का है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "The Directive Principles of State Policy in the Constitution of India are contained in:",
+          "q_hi": "भारत के संविधान में राज्य की नीति के निदेशक तत्व किसमें समाहित हैं?",
+          "opts": [
+            "Part IVA",
+            "Part III",
+            "Part IV",
+            "Part V"
+          ],
+          "opts_hi": [
+            "भाग IVA",
+            "भाग III",
+            "भाग IV",
+            "भाग V"
+          ],
+          "ans": 2,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Articles 36 to 51 in Part IV contain the Directive Principles.",
+          "exp_hi": "भाग IV में अनुच्छेद 36 से 51 तक निदेशक तत्व हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The 73rd Constitutional Amendment Act, 1992 added which Schedule to the Constitution?",
+          "q_hi": "73वें संविधान संशोधन अधिनियम, 1992 द्वारा संविधान में कौन-सी अनुसूची जोड़ी गई?",
+          "opts": [
+            "Eleventh Schedule",
+            "Twelfth Schedule",
+            "Ninth Schedule",
+            "Tenth Schedule"
+          ],
+          "opts_hi": [
+            "ग्यारहवीं अनुसूची",
+            "बारहवीं अनुसूची",
+            "नौवीं अनुसूची",
+            "दसवीं अनुसूची"
+          ],
+          "ans": 0,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "The 73rd Amendment added the Eleventh Schedule listing 29 subjects for Panchayats.",
+          "exp_hi": "73वें संशोधन ने ग्यारहवीं अनुसूची जोड़ी, जिसमें पंचायतों के लिए 29 विषय सूचीबद्ध हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Under the Constitution of India, the Judges of a High Court are appointed by:",
+          "q_hi": "भारत के संविधान के अंतर्गत उच्च न्यायालय के न्यायाधीशों की नियुक्ति कौन करता है?",
+          "opts": [
+            "The Governor of the State",
+            "The Chief Minister of the State",
+            "The President of India",
+            "The Chief Justice of India"
+          ],
+          "opts_hi": [
+            "राज्य का राज्यपाल",
+            "राज्य का मुख्यमंत्री",
+            "भारत का राष्ट्रपति",
+            "भारत का मुख्य न्यायाधीश"
+          ],
+          "ans": 2,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Article 217 provides that the President appoints High Court Judges after consultation.",
+          "exp_hi": "अनुच्छेद 217 के अनुसार राष्ट्रपति परामर्श के बाद उच्च न्यायालय के न्यायाधीशों की नियुक्ति करता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is the correct statement about the structure of DNA?",
+          "q_hi": "DNA की संरचना के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+          "opts": [
+            "It is a double helix with base pairing of adenine with thymine",
+            "It is a single-stranded helix of ribose sugar",
+            "It is a triple helix held together by peptide bonds",
+            "It contains uracil in place of thymine"
+          ],
+          "opts_hi": [
+            "यह द्विकुंडली है जिसमें एडेनीन का थायमीन से युग्मन होता है",
+            "यह राइबोज़ शर्करा की एकल-रज्जुक कुंडली है",
+            "यह पेप्टाइड बंधों से जुड़ी त्रिकुंडली है",
+            "इसमें थायमीन के स्थान पर यूरेसिल होता है"
+          ],
+          "ans": 0,
+          "subject": "General Science",
+          "exp": "DNA is a double helix in which adenine pairs with thymine and guanine with cytosine.",
+          "exp_hi": "DNA द्विकुंडली है जिसमें एडेनीन थायमीन से और ग्वानीन साइटोसीन से जुड़ता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which organ of the human body produces bile?",
+          "q_hi": "मानव शरीर का कौन-सा अंग पित्त (बाइल) बनाता है?",
+          "opts": [
+            "Pancreas",
+            "Stomach",
+            "Gall bladder",
+            "Liver"
+          ],
+          "opts_hi": [
+            "अग्न्याशय",
+            "आमाशय",
+            "पित्ताशय",
+            "यकृत"
+          ],
+          "ans": 3,
+          "subject": "General Science",
+          "exp": "Bile is produced by the liver and stored in the gall bladder.",
+          "exp_hi": "पित्त यकृत में बनता है और पित्ताशय में संगृहीत होता है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "The pH of a solution is 3. If its pH is changed to 5, the hydrogen ion concentration becomes:",
+          "q_hi": "किसी विलयन का pH 3 है। यदि इसे 5 कर दिया जाए, तो हाइड्रोजन आयन की सांद्रता हो जाती है:",
+          "opts": [
+            "2 times greater",
+            "2 times smaller",
+            "100 times greater",
+            "100 times smaller"
+          ],
+          "opts_hi": [
+            "2 गुना अधिक",
+            "2 गुना कम",
+            "100 गुना अधिक",
+            "100 गुना कम"
+          ],
+          "ans": 3,
+          "subject": "General Science",
+          "exp": "[H+] = 10^(-pH), so going from pH 3 to 5 reduces [H+] from 10^-3 to 10^-5, i.e. 100 times smaller.",
+          "exp_hi": "[H+] = 10^(−pH); pH 3 से 5 होने पर [H+] 10⁻³ से 10⁻⁵ हो जाती है, यानी 100 गुना कम।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "The World Trade Organization (WTO) was established in which year?",
+          "q_hi": "विश्व व्यापार संगठन (WTO) की स्थापना किस वर्ष हुई?",
+          "opts": [
+            "1948",
+            "1991",
+            "1995",
+            "2001"
+          ],
+          "opts_hi": [
+            "1948",
+            "1991",
+            "1995",
+            "2001"
+          ],
+          "ans": 2,
+          "subject": "Indian Agriculture, Commerce & Trade",
+          "exp": "The WTO came into being on 1 January 1995, replacing GATT.",
+          "exp_hi": "WTO 1 जनवरी 1995 को GATT के स्थान पर अस्तित्व में आया।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is the largest item in India's import basket by value?",
+          "q_hi": "भारत की आयात टोकरी में मूल्य की दृष्टि से सबसे बड़ी वस्तु निम्नलिखित में से कौन-सी है?",
+          "opts": [
+            "Spices",
+            "Jute",
+            "Tea",
+            "Petroleum and crude oil"
+          ],
+          "opts_hi": [
+            "मसाले",
+            "जूट",
+            "चाय",
+            "पेट्रोलियम और कच्चा तेल"
+          ],
+          "ans": 3,
+          "subject": "Indian Agriculture, Commerce & Trade",
+          "exp": "Petroleum and crude oil is the major import item of India by value.",
+          "exp_hi": "पेट्रोलियम और कच्चा तेल मूल्य की दृष्टि से भारत की प्रमुख आयात वस्तु है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is the headquarters city of the Indian Council of Agricultural Research (ICAR)?",
+          "q_hi": "भारतीय कृषि अनुसंधान परिषद (ICAR) का मुख्यालय किस नगर में है?",
+          "opts": [
+            "Hyderabad",
+            "New Delhi",
+            "Pune",
+            "Mumbai"
+          ],
+          "opts_hi": [
+            "हैदराबाद",
+            "नई दिल्ली",
+            "पुणे",
+            "मुंबई"
+          ],
+          "ans": 1,
+          "subject": "Indian Agriculture, Commerce & Trade",
+          "exp": "ICAR is headquartered in New Delhi (Krishi Bhawan).",
+          "exp_hi": "ICAR का मुख्यालय नई दिल्ली (कृषि भवन) में है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "During mitosis, which of the following is the correct number of daughter cells formed from one parent cell, and their chromosome number compared to the parent cell?",
+          "q_hi": "समसूत्री विभाजन (माइटोसिस) में एक जनक कोशिका से कितनी पुत्री कोशिकाएँ बनती हैं और उनकी गुणसूत्र संख्या जनक कोशिका की तुलना में कैसी होती है?",
+          "opts": [
+            "Four daughter cells, with half the chromosome number",
+            "Two daughter cells, with half the chromosome number",
+            "Four daughter cells, with the same chromosome number",
+            "Two daughter cells, with the same chromosome number"
+          ],
+          "opts_hi": [
+            "चार पुत्री कोशिकाएँ, आधी गुणसूत्र संख्या",
+            "दो पुत्री कोशिकाएँ, आधी गुणसूत्र संख्या",
+            "चार पुत्री कोशिकाएँ, समान गुणसूत्र संख्या",
+            "दो पुत्री कोशिकाएँ, समान गुणसूत्र संख्या"
+          ],
+          "ans": 3,
+          "subject": "General Science",
+          "exp": "Mitosis produces two genetically identical daughter cells with the parent's chromosome number.",
+          "exp_hi": "माइटोसिस से जनक के समान गुणसूत्र संख्या वाली दो आनुवंशिक रूप से समान पुत्री कोशिकाएँ बनती हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following diseases is caused by a virus and spread by the bite of an infected female Aedes mosquito?",
+          "q_hi": "निम्नलिखित में से कौन-सा रोग विषाणु से होता है और संक्रमित मादा एडीज़ मच्छर के काटने से फैलता है?",
+          "opts": [
+            "Filariasis",
+            "Malaria",
+            "Typhoid",
+            "Dengue"
+          ],
+          "opts_hi": [
+            "फाइलेरिया",
+            "मलेरिया",
+            "टाइफाइड",
+            "डेंगू"
+          ],
+          "ans": 3,
+          "subject": "General Science",
+          "exp": "Dengue is a viral disease transmitted by Aedes mosquitoes, whereas malaria is protozoal, filariasis is a worm infection and typhoid is bacterial.",
+          "exp_hi": "डेंगू एडीज़ मच्छर से फैलने वाला विषाणुजनित रोग है, जबकि मलेरिया प्रोटोजोआ से, फाइलेरिया कृमि से और टाइफाइड जीवाणु से होता है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Under Article 112 of the Constitution of India, the statement of estimated receipts and expenditure of the Government of India for each financial year is known as the:",
+          "q_hi": "भारत के संविधान के अनुच्छेद 112 के अंतर्गत प्रत्येक वित्तीय वर्ष के लिए भारत सरकार की अनुमानित प्राप्तियों और व्यय का विवरण कहलाता है:",
+          "opts": [
+            "Vote on Account",
+            "Finance Bill",
+            "Appropriation Bill",
+            "Annual Financial Statement"
+          ],
+          "opts_hi": [
+            "लेखानुदान",
+            "वित्त विधेयक",
+            "विनियोग विधेयक",
+            "वार्षिक वित्तीय विवरण"
+          ],
+          "ans": 3,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Article 112 requires the President to lay the Annual Financial Statement, called the Budget, before Parliament.",
+          "exp_hi": "अनुच्छेद 112 के अनुसार राष्ट्रपति संसद के समक्ष वार्षिक वित्तीय विवरण (बजट) रखवाता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which Constitutional Amendment Act inserted the Tenth Schedule (anti-defection provisions) into the Constitution of India?",
+          "q_hi": "संविधान में दसवीं अनुसूची (दल-बदल विरोधी प्रावधान) किस संशोधन अधिनियम द्वारा जोड़ी गई?",
+          "opts": [
+            "42nd Amendment Act, 1976",
+            "44th Amendment Act, 1978",
+            "52nd Amendment Act, 1985",
+            "73rd Amendment Act, 1992"
+          ],
+          "opts_hi": [
+            "42वाँ संशोधन अधिनियम, 1976",
+            "44वाँ संशोधन अधिनियम, 1978",
+            "52वाँ संशोधन अधिनियम, 1985",
+            "73वाँ संशोधन अधिनियम, 1992"
+          ],
+          "ans": 2,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "The 52nd Amendment Act, 1985 added the Tenth Schedule dealing with disqualification on grounds of defection.",
+          "exp_hi": "52वें संशोधन अधिनियम, 1985 ने दल-बदल के आधार पर निरर्हता से संबंधित दसवीं अनुसूची जोड़ी।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which Article of the Constitution of India guarantees the right to constitutional remedies?",
+          "q_hi": "भारत के संविधान का कौन-सा अनुच्छेद संवैधानिक उपचारों के अधिकार की गारंटी देता है?",
+          "opts": [
+            "Article 14",
+            "Article 19",
+            "Article 21",
+            "Article 32"
+          ],
+          "opts_hi": [
+            "अनुच्छेद 14",
+            "अनुच्छेद 19",
+            "अनुच्छेद 21",
+            "अनुच्छेद 32"
+          ],
+          "ans": 3,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Article 32 gives the right to move the Supreme Court for enforcement of Fundamental Rights.",
+          "exp_hi": "अनुच्छेद 32 मौलिक अधिकारों के प्रवर्तन हेतु सर्वोच्च न्यायालय जाने का अधिकार देता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Who presides over a joint sitting of the two Houses of Parliament in India?",
+          "q_hi": "भारत में संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+          "opts": [
+            "The Speaker of the Lok Sabha",
+            "The Vice-President of India",
+            "The President of India",
+            "The Prime Minister"
+          ],
+          "opts_hi": [
+            "लोक सभा अध्यक्ष",
+            "भारत का उपराष्ट्रपति",
+            "भारत का राष्ट्रपति",
+            "प्रधानमंत्री"
+          ],
+          "ans": 0,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Under Article 108, the Speaker of the Lok Sabha presides over a joint sitting of the two Houses.",
+          "exp_hi": "अनुच्छेद 108 के अनुसार संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता लोक सभा अध्यक्ष करता है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Pongal is primarily a harvest festival celebrated in which state?",
+          "q_hi": "पोंगल मुख्यतः किस राज्य में मनाया जाने वाला फसल उत्सव है?",
+          "opts": [
+            "Tamil Nadu",
+            "Karnataka",
+            "Assam",
+            "Punjab"
+          ],
+          "opts_hi": [
+            "तमिलनाडु",
+            "कर्नाटक",
+            "असम",
+            "पंजाब"
+          ],
+          "ans": 0,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Pongal is the Tamil harvest festival celebrated in the month of Thai in mid-January.",
+          "exp_hi": "पोंगल तमिलों का फसल उत्सव है, जो जनवरी के मध्य में थाई माह में मनाया जाता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Who is the Chairperson of the GST Council of India?",
+          "q_hi": "भारत की GST परिषद का अध्यक्ष कौन होता है?",
+          "opts": [
+            "The Governor of the RBI",
+            "The Chief Justice of India",
+            "The Union Finance Minister",
+            "The Prime Minister"
+          ],
+          "opts_hi": [
+            "RBI का गवर्नर",
+            "भारत का मुख्य न्यायाधीश",
+            "केंद्रीय वित्त मंत्री",
+            "प्रधानमंत्री"
+          ],
+          "ans": 2,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "The GST Council, constituted under Article 279A, is chaired by the Union Finance Minister.",
+          "exp_hi": "अनुच्छेद 279A के अंतर्गत गठित GST परिषद की अध्यक्षता केंद्रीय वित्त मंत्री करता है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Which Article of the Constitution of India declares laws that violate Fundamental Rights to be void (the basis of judicial review)?",
+          "q_hi": "भारत के संविधान का कौन-सा अनुच्छेद मौलिक अधिकारों का उल्लंघन करने वाले कानूनों को शून्य घोषित करता है (न्यायिक पुनर्विलोकन का आधार)?",
+          "opts": [
+            "Article 12",
+            "Article 13",
+            "Article 15",
+            "Article 16"
+          ],
+          "opts_hi": [
+            "अनुच्छेद 12",
+            "अनुच्छेद 13",
+            "अनुच्छेद 15",
+            "अनुच्छेद 16"
+          ],
+          "ans": 1,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Article 13 declares laws inconsistent with Fundamental Rights void to the extent of the inconsistency.",
+          "exp_hi": "अनुच्छेद 13 मौलिक अधिकारों से असंगत कानूनों को असंगति की सीमा तक शून्य घोषित करता है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following is a major export item of India in recent years?",
+          "q_hi": "हाल के वर्षों में भारत की प्रमुख निर्यात वस्तु निम्नलिखित में से कौन-सी है?",
+          "opts": [
+            "Gold",
+            "Crude petroleum",
+            "Engineering goods",
+            "Coal"
+          ],
+          "opts_hi": [
+            "सोना",
+            "कच्चा पेट्रोलियम",
+            "इंजीनियरिंग वस्तुएँ",
+            "कोयला"
+          ],
+          "ans": 2,
+          "subject": "Indian Agriculture, Commerce & Trade",
+          "exp": "Engineering goods are among India's largest merchandise exports, while crude oil, gold and coal are major imports.",
+          "exp_hi": "इंजीनियरिंग वस्तुएँ भारत के सबसे बड़े वस्तु निर्यातों में हैं, जबकि कच्चा तेल, सोना और कोयला प्रमुख आयात हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Food Corporation of India (FCI) was set up primarily to perform which of the following functions?",
+          "q_hi": "भारतीय खाद्य निगम (FCI) की स्थापना मुख्यतः किस कार्य के लिए की गई?",
+          "opts": [
+            "Providing agricultural credit through cooperatives",
+            "Conducting agricultural research",
+            "Procuring foodgrains at MSP and maintaining buffer stocks",
+            "Providing crop insurance to farmers"
+          ],
+          "opts_hi": [
+            "सहकारी समितियों के माध्यम से कृषि ऋण देना",
+            "कृषि अनुसंधान करना",
+            "न्यूनतम समर्थन मूल्य पर खाद्यान्न की खरीद और बफर स्टॉक रखना",
+            "किसानों को फसल बीमा प्रदान करना"
+          ],
+          "ans": 2,
+          "subject": "Indian Agriculture, Commerce & Trade",
+          "exp": "FCI procures foodgrains at minimum support prices, stores them and distributes them, maintaining buffer stocks.",
+          "exp_hi": "FCI न्यूनतम समर्थन मूल्य पर खाद्यान्न खरीदता है, भंडारण और वितरण करता है तथा बफर स्टॉक बनाए रखता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Jamshedpur, a well-known centre of the iron and steel industry, is located in which state?",
+          "q_hi": "इस्पात उद्योग का प्रसिद्ध केंद्र जमशेदपुर किस राज्य में है?",
           "opts": [
             "Jharkhand",
             "Odisha",
-            "Chhattisgarh",
-            "West Bengal"
+            "West Bengal",
+            "Chhattisgarh"
           ],
           "opts_hi": [
             "झारखंड",
             "ओडिशा",
-            "छत्तीसगढ़",
-            "पश्चिम बंगाल"
+            "पश्चिम बंगाल",
+            "छत्तीसगढ़"
           ],
           "ans": 0,
-          "subject": "General Knowledge"
+          "subject": "Indian Agriculture, Commerce & Trade",
+          "exp": "Jamshedpur, home of Tata Steel, is in Jharkhand.",
+          "exp_hi": "टाटा स्टील का केंद्र जमशेदपुर झारखंड में है।",
+          "difficulty": "Easy"
         },
         {
-          "q": "Which of the following is the largest producer of milk in India?",
-          "q_hi": "भारत में दूध का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
+          "q": "Goods and services bought by a country from other countries are known as which of the following?",
+          "q_hi": "किसी देश द्वारा अन्य देशों से खरीदी गई वस्तुएँ और सेवाएँ क्या कहलाती हैं?",
           "opts": [
+            "Subsidies",
+            "Exports",
+            "Taxes",
+            "Imports"
+          ],
+          "opts_hi": [
+            "सब्सिडी",
+            "निर्यात",
+            "कर",
+            "आयात"
+          ],
+          "ans": 3,
+          "subject": "Indian Agriculture, Commerce & Trade",
+          "exp": "Imports are goods and services purchased from other countries.",
+          "exp_hi": "आयात अन्य देशों से खरीदी गई वस्तुएँ और सेवाएँ होती हैं।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Special Economic Zones (SEZs) in India are established under which of the following?",
+          "q_hi": "भारत में विशेष आर्थिक क्षेत्र (SEZ) किस अधिनियम के अंतर्गत स्थापित किए जाते हैं?",
+          "opts": [
+            "The Industrial Disputes Act, 1947",
+            "The Foreign Exchange Management Act, 1999",
+            "The Special Economic Zones Act, 2005",
+            "The Companies Act, 2013"
+          ],
+          "opts_hi": [
+            "औद्योगिक विवाद अधिनियम, 1947",
+            "विदेशी मुद्रा प्रबंधन अधिनियम, 1999",
+            "विशेष आर्थिक क्षेत्र अधिनियम, 2005",
+            "कंपनी अधिनियम, 2013"
+          ],
+          "ans": 2,
+          "subject": "Indian Agriculture, Commerce & Trade",
+          "exp": "The SEZ Act, 2005 provides the legal framework for setting up SEZs in India.",
+          "exp_hi": "SEZ अधिनियम, 2005 भारत में SEZ की स्थापना का विधिक ढाँचा प्रदान करता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is the term for the variety of life forms at the genetic, species and ecosystem levels?",
+          "q_hi": "आनुवंशिक, प्रजाति और पारितंत्र स्तर पर जीवन रूपों की विविधता के लिए कौन-सा शब्द प्रयुक्त होता है?",
+          "opts": [
+            "Biome",
+            "Biodiversity",
+            "Biomass",
+            "Biosphere"
+          ],
+          "opts_hi": [
+            "बायोम",
+            "जैव विविधता",
+            "जैवभार",
+            "जीवमंडल"
+          ],
+          "ans": 1,
+          "subject": "Population, Ecology & Urbanisation",
+          "exp": "Biodiversity refers to the variety of life at genetic, species and ecosystem levels.",
+          "exp_hi": "जैव विविधता आनुवंशिक, प्रजाति और पारितंत्र स्तरों पर जीवन की विविधता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which gas is the major contributor to the enhanced greenhouse effect leading to global warming?",
+          "q_hi": "ग्लोबल वार्मिंग का कारण बनने वाले बढ़े हुए ग्रीनहाउस प्रभाव में मुख्य योगदान किस गैस का है?",
+          "opts": [
+            "Carbon dioxide",
+            "Oxygen",
+            "Helium",
+            "Nitrogen"
+          ],
+          "opts_hi": [
+            "कार्बन डाइऑक्साइड",
+            "ऑक्सीजन",
+            "हीलियम",
+            "नाइट्रोजन"
+          ],
+          "ans": 0,
+          "subject": "Population, Ecology & Urbanisation",
+          "exp": "Carbon dioxide from burning fossil fuels is the main greenhouse gas added by human activity.",
+          "exp_hi": "जीवाश्म ईंधन जलाने से निकलने वाली कार्बन डाइऑक्साइड मानवीय गतिविधि से जुड़ने वाली मुख्य ग्रीनहाउस गैस है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "As per Census 2011, how often is the Census of India conducted?",
+          "q_hi": "भारत की जनगणना कितने वर्षों के अंतराल पर की जाती है?",
+          "opts": [
+            "Every 5 years",
+            "Every 10 years",
+            "Every 15 years",
+            "Every 20 years"
+          ],
+          "opts_hi": [
+            "हर 5 वर्ष",
+            "हर 10 वर्ष",
+            "हर 15 वर्ष",
+            "हर 20 वर्ष"
+          ],
+          "ans": 1,
+          "subject": "Population, Ecology & Urbanisation",
+          "exp": "The Census of India is a decennial exercise; the 2011 Census was the 15th.",
+          "exp_hi": "भारत की जनगणना दशकीय होती है; 2011 की जनगणना 15वीं थी।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "As per Census 2011, which of the following is the definition of an urban area that qualifies as a 'Census Town'?",
+          "q_hi": "जनगणना 2011 के अनुसार 'जनगणना नगर' (Census Town) के रूप में योग्य शहरी क्षेत्र की परिभाषा क्या है?",
+          "opts": [
+            "Minimum population of 10,000, at least 75% male main workers in non-agricultural pursuits, and density of at least 400 persons per sq km",
+            "Minimum population of 5,000, at least 75% male main workers in non-agricultural pursuits, and density of at least 400 persons per sq km",
+            "Minimum population of 10,000, at least 50% male main workers in non-agricultural pursuits, and density of at least 1,000 persons per sq km",
+            "Minimum population of 5,000, at least 50% male main workers in non-agricultural pursuits, and density of at least 400 persons per sq km"
+          ],
+          "opts_hi": [
+            "न्यूनतम जनसंख्या 10,000, कम से कम 75% पुरुष मुख्य कामगार गैर-कृषि कार्यों में, और जनसंख्या घनत्व कम से कम 400 व्यक्ति प्रति वर्ग किमी",
+            "न्यूनतम जनसंख्या 5,000, कम से कम 75% पुरुष मुख्य कामगार गैर-कृषि कार्यों में, और जनसंख्या घनत्व कम से कम 400 व्यक्ति प्रति वर्ग किमी",
+            "न्यूनतम जनसंख्या 10,000, कम से कम 50% पुरुष मुख्य कामगार गैर-कृषि कार्यों में, और जनसंख्या घनत्व कम से कम 1,000 व्यक्ति प्रति वर्ग किमी",
+            "न्यूनतम जनसंख्या 5,000, कम से कम 50% पुरुष मुख्य कामगार गैर-कृषि कार्यों में, और जनसंख्या घनत्व कम से कम 400 व्यक्ति प्रति वर्ग किमी"
+          ],
+          "ans": 1,
+          "subject": "Population, Ecology & Urbanisation",
+          "exp": "Census 2011 criteria for a Census Town: population 5,000, 75% male non-agricultural workers, density 400 per sq km.",
+          "exp_hi": "2011 की जनगणना में जनगणना नगर के मानदंड: जनसंख्या 5,000, 75% पुरुष गैर-कृषि कामगार, घनत्व 400 प्रति वर्ग किमी।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following is a Biosphere Reserve in India?",
+          "q_hi": "निम्नलिखित में से कौन-सा भारत का एक जीवमंडल आरक्षित क्षेत्र (बायोस्फीयर रिज़र्व) है?",
+          "opts": [
+            "Sariska",
+            "Nilgiri",
+            "Kaziranga",
+            "Ranthambore"
+          ],
+          "opts_hi": [
+            "सरिस्का",
+            "नीलगिरि",
+            "काज़ीरंगा",
+            "रणथंभौर"
+          ],
+          "ans": 1,
+          "subject": "Population, Ecology & Urbanisation",
+          "exp": "Nilgiri was India's first biosphere reserve (1986); the others are national parks or tiger reserves.",
+          "exp_hi": "नीलगिरि भारत का पहला जीवमंडल आरक्षित क्षेत्र (1986) था; शेष राष्ट्रीय उद्यान या बाघ अभयारण्य हैं।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following is a cyclone-prone coastal region of India?",
+          "q_hi": "निम्नलिखित में से कौन-सा भारत का चक्रवात-प्रवण तटीय क्षेत्र है?",
+          "opts": [
+            "Coast of Odisha",
+            "Malwa Plateau",
+            "Deccan Plateau interior",
+            "Thar Desert"
+          ],
+          "opts_hi": [
+            "ओडिशा तट",
+            "मालवा पठार",
+            "दक्कन पठार का आंतरिक भाग",
+            "थार मरुस्थल"
+          ],
+          "ans": 0,
+          "subject": "Population, Ecology & Urbanisation",
+          "exp": "Odisha's coast on the Bay of Bengal is frequently hit by tropical cyclones.",
+          "exp_hi": "बंगाल की खाड़ी पर स्थित ओडिशा का तट बार-बार उष्णकटिबंधीय चक्रवातों से प्रभावित होता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Montreal Protocol is an international agreement to protect which of the following?",
+          "q_hi": "मॉन्ट्रियल प्रोटोकॉल किसके संरक्षण से संबंधित अंतरराष्ट्रीय समझौता है?",
+          "opts": [
+            "Ozone layer",
+            "Wetlands",
+            "Deserts",
+            "Migratory birds"
+          ],
+          "opts_hi": [
+            "ओज़ोन परत",
+            "आर्द्रभूमि",
+            "मरुस्थल",
+            "प्रवासी पक्षी"
+          ],
+          "ans": 0,
+          "subject": "Population, Ecology & Urbanisation",
+          "exp": "The Montreal Protocol phases out ozone-depleting substances.",
+          "exp_hi": "मॉन्ट्रियल प्रोटोकॉल ओज़ोन क्षयकारी पदार्थों को चरणबद्ध ढंग से समाप्त करता है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "As per Census 2011, literacy rate is calculated for the population aged:",
+          "q_hi": "जनगणना 2011 के अनुसार साक्षरता दर की गणना किस आयु वर्ग की जनसंख्या के लिए की जाती है?",
+          "opts": [
+            "5 years and above",
+            "7 years and above",
+            "10 years and above",
+            "15 years and above"
+          ],
+          "opts_hi": [
+            "5 वर्ष और अधिक",
+            "7 वर्ष और अधिक",
+            "10 वर्ष और अधिक",
+            "15 वर्ष और अधिक"
+          ],
+          "ans": 1,
+          "subject": "Population, Ecology & Urbanisation",
+          "exp": "Census 2011 treats a person aged 7 or above who can read and write with understanding as literate.",
+          "exp_hi": "2011 की जनगणना में 7 वर्ष या अधिक आयु का वह व्यक्ति साक्षर माना गया जो समझकर पढ़-लिख सकता हो।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Which of the following is a national park in Uttarakhand?",
+          "q_hi": "निम्नलिखित में से कौन-सा उत्तराखंड में स्थित राष्ट्रीय उद्यान है?",
+          "opts": [
+            "Eravikulam National Park",
+            "Gir National Park",
+            "Kanha National Park",
+            "Jim Corbett National Park"
+          ],
+          "opts_hi": [
+            "एराविकुलम राष्ट्रीय उद्यान",
+            "गिर राष्ट्रीय उद्यान",
+            "कान्हा राष्ट्रीय उद्यान",
+            "जिम कॉर्बेट राष्ट्रीय उद्यान"
+          ],
+          "ans": 3,
+          "subject": "Population, Ecology & Urbanisation",
+          "exp": "Jim Corbett National Park is located in Uttarakhand; the others are in Madhya Pradesh, Gujarat and Kerala.",
+          "exp_hi": "जिम कॉर्बेट राष्ट्रीय उद्यान उत्तराखंड में है; शेष मध्य प्रदेश, गुजरात और केरल में हैं।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Which of the following is the rate at which commercial banks deposit their surplus funds with the RBI under the liquidity adjustment facility (LAF)?",
+          "q_hi": "तरलता समायोजन सुविधा (LAF) के अंतर्गत वाणिज्यिक बैंक अपना अधिशेष धन RBI के पास जिस दर पर जमा करते हैं, वह कौन-सी दर है?",
+          "opts": [
+            "Reverse repo rate",
+            "Cash Reserve Ratio",
+            "Bank rate",
+            "Repo rate"
+          ],
+          "opts_hi": [
+            "रिवर्स रेपो दर",
+            "नकद आरक्षित अनुपात",
+            "बैंक दर",
+            "रेपो दर"
+          ],
+          "ans": 0,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Reverse repo is the rate at which the RBI absorbs liquidity by borrowing from banks.",
+          "exp_hi": "रिवर्स रेपो वह दर है जिस पर RBI बैंकों से उधार लेकर तरलता सोखता है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Under the Constitution of India, who is empowered to summon and prorogue the Houses of Parliament?",
+          "q_hi": "भारत के संविधान के अंतर्गत संसद के सदनों को आहूत और सत्रावसान करने की शक्ति किसके पास है?",
+          "opts": [
+            "The Vice-President",
+            "The Prime Minister",
+            "The Speaker of the Lok Sabha",
+            "The President"
+          ],
+          "opts_hi": [
+            "उपराष्ट्रपति",
+            "प्रधानमंत्री",
+            "लोक सभा अध्यक्ष",
+            "राष्ट्रपति"
+          ],
+          "ans": 3,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Article 85 empowers the President to summon and prorogue the Houses.",
+          "exp_hi": "अनुच्छेद 85 राष्ट्रपति को सदनों को आहूत और सत्रावसान करने का अधिकार देता है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Kuchipudi, a classical dance form of India, originated in which state?",
+          "q_hi": "शास्त्रीय नृत्य कुचिपुड़ी की उत्पत्ति किस राज्य में हुई?",
+          "opts": [
+            "Tamil Nadu",
+            "Kerala",
+            "Odisha",
+            "Andhra Pradesh"
+          ],
+          "opts_hi": [
+            "तमिलनाडु",
+            "केरल",
+            "ओडिशा",
+            "आंध्र प्रदेश"
+          ],
+          "ans": 3,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Kuchipudi originated in a village of Andhra Pradesh.",
+          "exp_hi": "कुचिपुड़ी की उत्पत्ति आंध्र प्रदेश के एक गाँव में हुई।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Which of the following festivals is primarily associated with the state of Kerala?",
+          "q_hi": "निम्नलिखित में से कौन-सा त्योहार मुख्यतः केरल राज्य से जुड़ा है?",
+          "opts": [
+            "Ugadi",
+            "Bihu",
+            "Baisakhi",
+            "Onam"
+          ],
+          "opts_hi": [
+            "उगादि",
+            "बिहू",
+            "बैसाखी",
+            "ओणम"
+          ],
+          "ans": 3,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "Onam is the major harvest festival of Kerala; Bihu is Assam's, Baisakhi and Lohri are Punjab's.",
+          "exp_hi": "ओणम केरल का प्रमुख फसल उत्सव है; बिहू असम का, बैसाखी और लोहड़ी पंजाब के हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Fundamental Duties were added to the Constitution of India by which Amendment Act?",
+          "q_hi": "मौलिक कर्तव्य भारत के संविधान में किस संशोधन अधिनियम द्वारा जोड़े गए?",
+          "opts": [
+            "24th Amendment Act",
+            "42nd Amendment Act",
+            "44th Amendment Act",
+            "61st Amendment Act"
+          ],
+          "opts_hi": [
+            "24वाँ संशोधन अधिनियम",
+            "42वाँ संशोधन अधिनियम",
+            "44वाँ संशोधन अधिनियम",
+            "61वाँ संशोधन अधिनियम"
+          ],
+          "ans": 1,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "The 42nd Amendment Act, 1976 inserted Part IVA (Article 51A) on Fundamental Duties.",
+          "exp_hi": "42वें संशोधन अधिनियम, 1976 ने भाग IVA (अनुच्छेद 51A) में मौलिक कर्तव्य जोड़े।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following is a slow-onset (gradual) natural hazard rather than a sudden-onset one?",
+          "q_hi": "निम्नलिखित में से कौन-सी प्राकृतिक आपदा मंद-प्रारंभ (धीरे-धीरे विकसित होने वाली) है, आकस्मिक नहीं?",
+          "opts": [
+            "Drought",
+            "Tsunami",
+            "Earthquake",
+            "Avalanche"
+          ],
+          "opts_hi": [
+            "सूखा",
+            "सुनामी",
+            "भूकंप",
+            "हिमस्खलन"
+          ],
+          "ans": 0,
+          "subject": "Population, Ecology & Urbanisation",
+          "exp": "Drought develops gradually over a long period, whereas earthquakes, tsunamis and avalanches strike suddenly.",
+          "exp_hi": "सूखा लंबे समय में धीरे-धीरे विकसित होता है, जबकि भूकंप, सुनामी और हिमस्खलन अचानक आते हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following international agreements, adopted in 1997, set legally binding greenhouse gas emission reduction targets for developed countries?",
+          "q_hi": "1997 में अपनाया गया कौन-सा अंतरराष्ट्रीय समझौता विकसित देशों के लिए ग्रीनहाउस गैस उत्सर्जन में कमी के कानूनन बाध्यकारी लक्ष्य तय करता है?",
+          "opts": [
+            "Vienna Convention",
+            "Kyoto Protocol",
+            "Ramsar Convention",
+            "Montreal Protocol"
+          ],
+          "opts_hi": [
+            "वियना कन्वेंशन",
+            "क्योटो प्रोटोकॉल",
+            "रामसर कन्वेंशन",
+            "मॉन्ट्रियल प्रोटोकॉल"
+          ],
+          "ans": 1,
+          "subject": "Population, Ecology & Urbanisation",
+          "exp": "The Kyoto Protocol (adopted 1997) set binding emission reduction targets for developed countries under the UNFCCC.",
+          "exp_hi": "क्योटो प्रोटोकॉल (1997) ने UNFCCC के अंतर्गत विकसित देशों के लिए बाध्यकारी उत्सर्जन-कटौती लक्ष्य तय किए।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following crops is classified as a Rabi crop in India?",
+          "q_hi": "निम्नलिखित में से कौन-सी फसल भारत में रबी फसल है?",
+          "opts": [
+            "Rice",
+            "Cotton",
+            "Wheat",
+            "Jowar"
+          ],
+          "opts_hi": [
+            "चावल",
+            "कपास",
+            "गेहूँ",
+            "ज्वार"
+          ],
+          "ans": 2,
+          "subject": "Indian Agriculture, Commerce & Trade",
+          "exp": "Wheat is sown in winter (October-December) and harvested in spring, making it a Rabi crop, whereas rice, jowar and cotton are Kharif crops.",
+          "exp_hi": "गेहूँ सर्दियों (अक्टूबर-दिसंबर) में बोया जाकर वसंत में कटता है, इसलिए रबी फसल है; चावल, ज्वार और कपास खरीफ फसलें हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following soils, found mainly in the Deccan Plateau, is regarded as especially suitable for cotton cultivation?",
+          "q_hi": "दक्कन पठार में मुख्यतः पाई जाने वाली कौन-सी मिट्टी कपास की खेती के लिए विशेष रूप से उपयुक्त मानी जाती है?",
+          "opts": [
+            "Black soil",
+            "Laterite soil",
+            "Red soil",
+            "Alluvial soil"
+          ],
+          "opts_hi": [
+            "काली मिट्टी",
+            "लैटेराइट मिट्टी",
+            "लाल मिट्टी",
+            "जलोढ़ मिट्टी"
+          ],
+          "ans": 0,
+          "subject": "Indian Agriculture, Commerce & Trade",
+          "exp": "Black (regur) soil is rich in moisture-retentive clay and is ideal for cotton, hence also called black cotton soil.",
+          "exp_hi": "काली (रेगुर) मिट्टी नमी धारण करने वाली चिकनी मिट्टी से भरपूर है और कपास के लिए आदर्श है, इसलिए इसे काली कपास मिट्टी भी कहते हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which institution is the apex bank for agriculture and rural development in India?",
+          "q_hi": "भारत में कृषि और ग्रामीण विकास के लिए शीर्ष बैंक कौन-सा है?",
+          "opts": [
+            "NABARD",
+            "SIDBI",
+            "State Bank of India",
+            "Reserve Bank of India"
+          ],
+          "opts_hi": [
+            "नाबार्ड (NABARD)",
+            "सिडबी (SIDBI)",
+            "भारतीय स्टेट बैंक",
+            "भारतीय रिज़र्व बैंक"
+          ],
+          "ans": 0,
+          "subject": "Indian Agriculture, Commerce & Trade",
+          "exp": "NABARD, set up in 1982, is the apex development bank for agriculture and rural development.",
+          "exp_hi": "1982 में स्थापित नाबार्ड कृषि और ग्रामीण विकास का शीर्ष विकास बैंक है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Which Amendment to the Constitution of India added the Twelfth Schedule, which lists the functions of Municipalities?",
+          "q_hi": "संविधान की बारहवीं अनुसूची, जिसमें नगरपालिकाओं के कार्य सूचीबद्ध हैं, किस संशोधन द्वारा जोड़ी गई?",
+          "opts": [
+            "42nd Amendment Act, 1976",
+            "73rd Amendment Act, 1992",
+            "74th Amendment Act, 1992",
+            "86th Amendment Act, 2002"
+          ],
+          "opts_hi": [
+            "42वाँ संशोधन अधिनियम, 1976",
+            "73वाँ संशोधन अधिनियम, 1992",
+            "74वाँ संशोधन अधिनियम, 1992",
+            "86वाँ संशोधन अधिनियम, 2002"
+          ],
+          "ans": 2,
+          "subject": "Indian Polity, Economy & Culture",
+          "exp": "The 74th Amendment Act, 1992 added the Twelfth Schedule with 18 functional items for Municipalities.",
+          "exp_hi": "74वें संशोधन अधिनियम, 1992 ने नगरपालिकाओं के 18 कार्यात्मक विषयों वाली बारहवीं अनुसूची जोड़ी।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following countries has Canberra as its capital?",
+          "q_hi": "किस देश की राजधानी कैनबरा है?",
+          "opts": [
+            "New Zealand",
+            "Austria",
+            "Canada",
+            "Australia"
+          ],
+          "opts_hi": [
+            "न्यूज़ीलैंड",
+            "ऑस्ट्रिया",
+            "कनाडा",
+            "ऑस्ट्रेलिया"
+          ],
+          "ans": 3,
+          "subject": "World & Indian Geography",
+          "exp": "Canberra is the capital of Australia.",
+          "exp_hi": "कैनबरा ऑस्ट्रेलिया की राजधानी है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "The river Narmada flows into which water body?",
+          "q_hi": "नर्मदा नदी किस जलराशि में गिरती है?",
+          "opts": [
+            "Bay of Bengal",
+            "Palk Bay",
+            "Arabian Sea",
+            "Gulf of Mannar"
+          ],
+          "opts_hi": [
+            "बंगाल की खाड़ी",
+            "पाक खाड़ी",
+            "अरब सागर",
+            "मन्नार की खाड़ी"
+          ],
+          "ans": 2,
+          "subject": "World & Indian Geography",
+          "exp": "The Narmada flows westward through a rift valley and drains into the Arabian Sea.",
+          "exp_hi": "नर्मदा भ्रंश घाटी से होकर पश्चिम की ओर बहती है और अरब सागर में गिरती है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Which line of latitude passes through the middle of India, dividing it into almost two equal parts?",
+          "q_hi": "कौन-सी अक्षांश रेखा भारत के मध्य से गुजरकर उसे लगभग दो बराबर भागों में बाँटती है?",
+          "opts": [
+            "Tropic of Cancer",
+            "Equator",
+            "Tropic of Capricorn",
+            "Arctic Circle"
+          ],
+          "opts_hi": [
+            "कर्क रेखा",
+            "विषुवत रेखा",
+            "मकर रेखा",
+            "आर्कटिक वृत्त"
+          ],
+          "ans": 0,
+          "subject": "World & Indian Geography",
+          "exp": "The Tropic of Cancer (23°30′N) passes through the middle of India.",
+          "exp_hi": "कर्क रेखा (23°30′ उ.) भारत के मध्य से गुजरती है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is a west-flowing peninsular river that falls into the Arabian Sea?",
+          "q_hi": "निम्नलिखित में से कौन-सी प्रायद्वीपीय नदी पश्चिम की ओर बहकर अरब सागर में गिरती है?",
+          "opts": [
+            "Krishna",
+            "Mahanadi",
+            "Godavari",
+            "Tapi"
+          ],
+          "opts_hi": [
+            "कृष्णा",
+            "महानदी",
+            "गोदावरी",
+            "तापी"
+          ],
+          "ans": 3,
+          "subject": "World & Indian Geography",
+          "exp": "The Tapi flows westward into the Arabian Sea; the others drain into the Bay of Bengal.",
+          "exp_hi": "तापी पश्चिम की ओर बहकर अरब सागर में गिरती है; शेष बंगाल की खाड़ी में गिरती हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following countries has Nairobi as its capital?",
+          "q_hi": "किस देश की राजधानी नैरोबी है?",
+          "opts": [
+            "Ethiopia",
+            "Tanzania",
+            "Kenya",
+            "Uganda"
+          ],
+          "opts_hi": [
+            "इथियोपिया",
+            "तंज़ानिया",
+            "केन्या",
+            "युगांडा"
+          ],
+          "ans": 2,
+          "subject": "World & Indian Geography",
+          "exp": "Nairobi is the capital of Kenya.",
+          "exp_hi": "नैरोबी केन्या की राजधानी है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The University of Allahabad, one of the oldest modern universities in India, was established in which year?",
+          "q_hi": "इलाहाबाद विश्वविद्यालय, जो भारत के सबसे पुराने आधुनिक विश्वविद्यालयों में से एक है, की स्थापना किस वर्ष हुई?",
+          "opts": [
+            "1857",
+            "1916",
+            "1887",
+            "1920"
+          ],
+          "opts_hi": [
+            "1857",
+            "1916",
+            "1887",
+            "1920"
+          ],
+          "ans": 2,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "The University of Allahabad was established in 1887 at Prayagraj.",
+          "exp_hi": "इलाहाबाद विश्वविद्यालय की स्थापना 1887 में प्रयागराज में हुई।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is the One District One Product (ODOP) craft historically associated with Firozabad district of Uttar Pradesh?",
+          "q_hi": "फ़िरोज़ाबाद जनपद से ऐतिहासिक रूप से जुड़ा 'एक जनपद एक उत्पाद' (ODOP) शिल्प कौन-सा है?",
+          "opts": [
+            "Glassware",
+            "Brassware",
+            "Carpets",
+            "Leather goods"
+          ],
+          "opts_hi": [
+            "काँच के बर्तन",
+            "पीतल के बर्तन",
+            "कालीन",
+            "चमड़े का सामान"
+          ],
+          "ans": 0,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "Firozabad is known for its glass industry and glassware is its ODOP product.",
+          "exp_hi": "फ़िरोज़ाबाद अपने काँच उद्योग के लिए प्रसिद्ध है और काँच के बर्तन उसका ODOP उत्पाद हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is the author of the novel 'Godan', a classic of Hindi literature born near Varanasi?",
+          "q_hi": "हिंदी साहित्य की क्लासिक कृति 'गोदान' के लेखक कौन हैं, जिनका जन्म वाराणसी के पास हुआ?",
+          "opts": [
+            "Premchand",
+            "Harivansh Rai Bachchan",
+            "Jaishankar Prasad",
+            "Yashpal"
+          ],
+          "opts_hi": [
+            "प्रेमचंद",
+            "हरिवंश राय बच्चन",
+            "जयशंकर प्रसाद",
+            "यशपाल"
+          ],
+          "ans": 0,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "Godan was written by Munshi Premchand, who was born at Lamhi near Varanasi.",
+          "exp_hi": "गोदान मुंशी प्रेमचंद ने लिखा, जिनका जन्म वाराणसी के पास लमही में हुआ था।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following is the ODOP product of Moradabad district of Uttar Pradesh?",
+          "q_hi": "मुरादाबाद जनपद का ODOP उत्पाद कौन-सा है?",
+          "opts": [
+            "Zari-zardozi",
+            "Glassware",
+            "Chikankari",
+            "Brassware (metal handicrafts)"
+          ],
+          "opts_hi": [
+            "ज़रदोज़ी",
+            "काँच के बर्तन",
+            "चिकनकारी",
+            "पीतल के बर्तन (धातु हस्तशिल्प)"
+          ],
+          "ans": 3,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "Moradabad is known as the Brass City and brass handicrafts are its ODOP product.",
+          "exp_hi": "मुरादाबाद 'पीतल नगरी' के रूप में प्रसिद्ध है और पीतल हस्तशिल्प उसका ODOP उत्पाद है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Revolt of 1857 in Uttar Pradesh began at which cantonment, from where it spread to Delhi?",
+          "q_hi": "उत्तर प्रदेश में 1857 का विद्रोह किस छावनी से प्रारंभ होकर दिल्ली तक फैला?",
+          "opts": [
+            "Meerut",
+            "Agra",
+            "Jhansi",
+            "Kanpur"
+          ],
+          "opts_hi": [
+            "मेरठ",
+            "आगरा",
+            "झाँसी",
+            "कानपुर"
+          ],
+          "ans": 0,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "The revolt began at Meerut on 10 May 1857 and then spread to Delhi.",
+          "exp_hi": "विद्रोह 10 मई 1857 को मेरठ से शुरू होकर दिल्ली तक फैल गया।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following sites in Uttar Pradesh is associated with the first sermon of Gautama Buddha?",
+          "q_hi": "उत्तर प्रदेश का कौन-सा स्थल गौतम बुद्ध के प्रथम उपदेश से जुड़ा है?",
+          "opts": [
+            "Kushinagar",
+            "Shravasti",
+            "Kaushambi",
+            "Sarnath"
+          ],
+          "opts_hi": [
+            "कुशीनगर",
+            "श्रावस्ती",
+            "कौशांबी",
+            "सारनाथ"
+          ],
+          "ans": 3,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "Buddha delivered his first sermon at Sarnath near Varanasi.",
+          "exp_hi": "बुद्ध ने प्रथम उपदेश वाराणसी के निकट सारनाथ में दिया।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Chikankari, a traditional embroidery craft of Uttar Pradesh, is most closely associated with which city?",
+          "q_hi": "उत्तर प्रदेश की पारंपरिक कढ़ाई चिकनकारी मुख्यतः किस नगर से जुड़ी है?",
+          "opts": [
+            "Lucknow",
+            "Bareilly",
+            "Moradabad",
+            "Aligarh"
+          ],
+          "opts_hi": [
+            "लखनऊ",
+            "बरेली",
+            "मुरादाबाद",
+            "अलीगढ़"
+          ],
+          "ans": 0,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "Chikankari is the well-known embroidery of Lucknow and is its ODOP craft.",
+          "exp_hi": "चिकनकारी लखनऊ की प्रसिद्ध कढ़ाई है और वहाँ का ODOP शिल्प है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Kumbh Mela in Uttar Pradesh is held at which of the following places?",
+          "q_hi": "उत्तर प्रदेश में कुंभ मेला निम्नलिखित में से किस स्थान पर लगता है?",
+          "opts": [
+            "Ayodhya",
+            "Varanasi",
+            "Gorakhpur",
+            "Prayagraj"
+          ],
+          "opts_hi": [
+            "अयोध्या",
+            "वाराणसी",
+            "गोरखपुर",
+            "प्रयागराज"
+          ],
+          "ans": 3,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "In Uttar Pradesh, the Kumbh Mela is held at Prayagraj at the Sangam of Ganga and Yamuna.",
+          "exp_hi": "उत्तर प्रदेश में कुंभ मेला गंगा-यमुना के संगम पर प्रयागराज में लगता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Doctor : Hospital :: Teacher : ?",
+          "q_hi": "डॉक्टर : अस्पताल :: शिक्षक : ?",
+          "opts": [
+            "Market",
+            "Court",
+            "School",
+            "Farm"
+          ],
+          "opts_hi": [
+            "बाज़ार",
+            "न्यायालय",
+            "विद्यालय",
+            "खेत"
+          ],
+          "ans": 2,
+          "subject": "General Aptitude",
+          "exp": "A doctor works in a hospital, as a teacher works in a school.",
+          "exp_hi": "जैसे डॉक्टर अस्पताल में कार्य करता है, वैसे ही शिक्षक विद्यालय में कार्य करता है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "A man walks 5 km towards the north and then 12 km towards the east. How far is he from his starting point?",
+          "q_hi": "एक व्यक्ति 5 किमी उत्तर की ओर और फिर 12 किमी पूर्व की ओर चलता है। वह अपने प्रारंभिक बिंदु से कितनी दूर है?",
+          "opts": [
+            "7 km",
+            "13 km",
+            "15 km",
+            "17 km"
+          ],
+          "opts_hi": [
+            "7 किमी",
+            "13 किमी",
+            "15 किमी",
+            "17 किमी"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "Distance = √(5² + 12²) = √169 = 13 km.",
+          "exp_hi": "दूरी = √(5² + 12²) = √169 = 13 किमी।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "A car covers 180 km in 3 hours at a uniform speed. How much time will it take to cover 300 km at the same speed?",
+          "q_hi": "एक कार एकसमान चाल से 3 घंटे में 180 किमी चलती है। उसी चाल से 300 किमी चलने में कितना समय लगेगा?",
+          "opts": [
+            "4 hours",
+            "4.5 hours",
+            "5 hours",
+            "6 hours"
+          ],
+          "opts_hi": [
+            "4 घंटे",
+            "4.5 घंटे",
+            "5 घंटे",
+            "6 घंटे"
+          ],
+          "ans": 2,
+          "subject": "General Aptitude",
+          "exp": "Speed = 180/3 = 60 km/h, so time = 300/60 = 5 hours.",
+          "exp_hi": "चाल = 180/3 = 60 किमी/घंटा, अतः समय = 300/60 = 5 घंटे।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "An article has a marked price of Rs 1,000 and is sold at a 15% discount. If its cost price is Rs 800, what is the profit percentage?",
+          "q_hi": "एक वस्तु का अंकित मूल्य ₹1,000 है और उसे 15% छूट पर बेचा जाता है। यदि उसका क्रय मूल्य ₹800 है, तो लाभ प्रतिशत क्या है?",
+          "opts": [
+            "5%",
+            "6%",
+            "6.25%",
+            "7.5%"
+          ],
+          "opts_hi": [
+            "5%",
+            "6%",
+            "6.25%",
+            "7.5%"
+          ],
+          "ans": 2,
+          "subject": "General Aptitude",
+          "exp": "SP = 850, profit = 50, and 50/800 × 100 = 6.25%.",
+          "exp_hi": "विक्रय मूल्य = 850, लाभ = 50, 50/800 × 100 = 6.25%।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The number of books sold by a shop is: January = 120, February = 150, March = 180. What is the percentage increase in sales from January to March?",
+          "q_hi": "एक दुकान द्वारा बेची गई पुस्तकें: जनवरी = 120, फरवरी = 150, मार्च = 180। जनवरी से मार्च तक बिक्री में प्रतिशत वृद्धि क्या है?",
+          "opts": [
+            "25%",
+            "40%",
+            "50%",
+            "60%"
+          ],
+          "opts_hi": [
+            "25%",
+            "40%",
+            "50%",
+            "60%"
+          ],
+          "ans": 2,
+          "subject": "General Aptitude",
+          "exp": "Increase = 60, and 60/120 × 100 = 50%.",
+          "exp_hi": "वृद्धि = 60, 60/120 × 100 = 50%।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "The length and breadth of a rectangular field are 24 m and 10 m respectively. What is the length of its diagonal?",
+          "q_hi": "एक आयताकार खेत की लंबाई और चौड़ाई क्रमशः 24 मी और 10 मी है। उसके विकर्ण की लंबाई क्या है?",
+          "opts": [
+            "24 m",
+            "26 m",
+            "28 m",
+            "30 m"
+          ],
+          "opts_hi": [
+            "24 मी",
+            "26 मी",
+            "28 मी",
+            "30 मी"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "Diagonal = √(24² + 10²) = √676 = 26 m.",
+          "exp_hi": "विकर्ण = √(24² + 10²) = √676 = 26 मी।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Select the odd one out.",
+          "q_hi": "विषम (बेमेल) चुनिए।",
+          "opts": [
+            "73",
+            "79",
+            "83",
+            "91"
+          ],
+          "opts_hi": [
+            "73",
+            "79",
+            "83",
+            "91"
+          ],
+          "ans": 3,
+          "subject": "General Aptitude",
+          "exp": "73, 79 and 83 are prime, while 91 = 7 × 13 is composite.",
+          "exp_hi": "73, 79 और 83 अभाज्य हैं, जबकि 91 = 7 × 13 भाज्य है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Statements: Some cats are dogs. All dogs are animals. Conclusions: I. Some cats are animals. II. All cats are animals. Which conclusion(s) follow?",
+          "q_hi": "कथन: कुछ बिल्लियाँ कुत्ते हैं। सभी कुत्ते जानवर हैं। निष्कर्ष: I. कुछ बिल्लियाँ जानवर हैं। II. सभी बिल्लियाँ जानवर हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते हैं?",
+          "opts": [
+            "Only I follows",
+            "Only II follows",
+            "Both I and II follow",
+            "Neither I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल I",
+            "केवल II",
+            "I और II दोनों",
+            "न तो I और न ही II"
+          ],
+          "ans": 0,
+          "subject": "General Aptitude",
+          "exp": "The cats that are dogs are animals, so I follows, but nothing is stated about all cats.",
+          "exp_hi": "जो बिल्लियाँ कुत्ते हैं वे जानवर हैं, इसलिए I अनुसरण करता है; सभी बिल्लियों के बारे में कुछ नहीं कहा गया है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Which of the following states is the leading producer of bauxite in India, as per NCERT Class 12 Geography?",
+          "q_hi": "NCERT कक्षा 12 भूगोल के अनुसार भारत में बॉक्साइट का अग्रणी उत्पादक राज्य कौन-सा है?",
+          "opts": [
+            "Gujarat",
+            "Karnataka",
+            "Odisha",
+            "Jharkhand"
+          ],
+          "opts_hi": [
+            "गुजरात",
+            "कर्नाटक",
+            "ओडिशा",
+            "झारखंड"
+          ],
+          "ans": 2,
+          "subject": "World & Indian Geography",
+          "exp": "Odisha, especially the Kalahandi and Koraput areas, is the leading bauxite producing state in India.",
+          "exp_hi": "ओडिशा, विशेषकर कालाहांडी और कोरापुट क्षेत्र, भारत का अग्रणी बॉक्साइट उत्पादक राज्य है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The wind that blows from the subtropical high pressure belt towards the equatorial low pressure belt is known as:",
+          "q_hi": "उपोष्ण उच्च दाब पेटी से विषुवतीय निम्न दाब पेटी की ओर चलने वाली पवन कहलाती है:",
+          "opts": [
+            "Westerlies",
+            "Polar easterlies",
+            "Trade winds",
+            "Monsoon winds"
+          ],
+          "opts_hi": [
+            "पछुआ पवनें",
+            "ध्रुवीय पूर्वी पवनें",
+            "व्यापारिक पवनें",
+            "मानसूनी पवनें"
+          ],
+          "ans": 2,
+          "subject": "World & Indian Geography",
+          "exp": "Trade winds blow from subtropical highs toward the equatorial low.",
+          "exp_hi": "व्यापारिक पवनें उपोष्ण उच्च दाब से विषुवतीय निम्न दाब की ओर चलती हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Earth rotates 360 degrees in 24 hours. By how many minutes does local time change for each degree of longitude?",
+          "q_hi": "पृथ्वी 24 घंटे में 360 डिग्री घूमती है। प्रत्येक डिग्री देशांतर पर स्थानीय समय कितने मिनट बदलता है?",
+          "opts": [
+            "2 minutes",
+            "4 minutes",
+            "6 minutes",
+            "8 minutes"
+          ],
+          "opts_hi": [
+            "2 मिनट",
+            "4 मिनट",
+            "6 मिनट",
+            "8 मिनट"
+          ],
+          "ans": 1,
+          "subject": "World & Indian Geography",
+          "exp": "24 hours x 60 = 1440 minutes; 1440 / 360 = 4 minutes per degree.",
+          "exp_hi": "24 × 60 = 1440 मिनट; 1440 / 360 = 4 मिनट प्रति डिग्री।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Gulf Stream is an example of which type of ocean current?",
+          "q_hi": "गल्फ स्ट्रीम किस प्रकार की महासागरीय धारा का उदाहरण है?",
+          "opts": [
+            "Cold current of the South Atlantic Ocean",
+            "Cold current of the Indian Ocean",
+            "Warm current of the North Atlantic Ocean",
+            "Cold current of the Pacific Ocean"
+          ],
+          "opts_hi": [
+            "दक्षिणी अटलांटिक महासागर की ठंडी धारा",
+            "हिंद महासागर की ठंडी धारा",
+            "उत्तरी अटलांटिक महासागर की गर्म धारा",
+            "प्रशांत महासागर की ठंडी धारा"
+          ],
+          "ans": 2,
+          "subject": "World & Indian Geography",
+          "exp": "The Gulf Stream is a warm current in the North Atlantic.",
+          "exp_hi": "गल्फ स्ट्रीम उत्तरी अटलांटिक की गर्म धारा है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is the season of retreating monsoon in India?",
+          "q_hi": "भारत में निवर्तनी (लौटते) मानसून की ऋतु कौन-सी है?",
+          "opts": [
+            "March to May",
+            "June to September",
+            "October to November",
+            "December to February"
+          ],
+          "opts_hi": [
+            "मार्च से मई",
+            "जून से सितंबर",
+            "अक्टूबर से नवंबर",
+            "दिसंबर से फरवरी"
+          ],
+          "ans": 2,
+          "subject": "World & Indian Geography",
+          "exp": "October-November is the retreating monsoon season, also called the transition season.",
+          "exp_hi": "अक्टूबर-नवंबर लौटते मानसून की ऋतु है, जिसे संक्रमण ऋतु भी कहते हैं।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Which of the following countries has Ottawa as its capital?",
+          "q_hi": "किस देश की राजधानी ओटावा है?",
+          "opts": [
+            "Australia",
+            "Canada",
+            "New Zealand",
+            "Ireland"
+          ],
+          "opts_hi": [
+            "ऑस्ट्रेलिया",
+            "कनाडा",
+            "न्यूज़ीलैंड",
+            "आयरलैंड"
+          ],
+          "ans": 1,
+          "subject": "World & Indian Geography",
+          "exp": "Ottawa is the capital of Canada.",
+          "exp_hi": "ओटावा कनाडा की राजधानी है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which layer of the atmosphere contains most of the water vapour and where weather phenomena occur?",
+          "q_hi": "वायुमंडल की कौन-सी परत में अधिकांश जलवाष्प होता है और मौसम संबंधी घटनाएँ घटती हैं?",
+          "opts": [
+            "Mesosphere",
+            "Exosphere",
+            "Troposphere",
+            "Stratosphere"
+          ],
+          "opts_hi": [
+            "मध्यमंडल",
+            "बहिर्मंडल",
+            "क्षोभमंडल",
+            "समतापमंडल"
+          ],
+          "ans": 2,
+          "subject": "World & Indian Geography",
+          "exp": "The troposphere holds most water vapour and is where weather occurs.",
+          "exp_hi": "क्षोभमंडल में अधिकांश जलवाष्प होती है और यहीं मौसम की घटनाएँ होती हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Legislative Council (Vidhan Parishad) of Uttar Pradesh has how many members?",
+          "q_hi": "उत्तर प्रदेश की विधान परिषद में कुल कितने सदस्य होते हैं?",
+          "opts": [
+            "75",
+            "90",
+            "100",
+            "108"
+          ],
+          "opts_hi": [
+            "75",
+            "90",
+            "100",
+            "108"
+          ],
+          "ans": 2,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "UP Vidhan Parishad has 100 members.",
+          "exp_hi": "उत्तर प्रदेश विधान परिषद में 100 सदस्य हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Uttar Pradesh Legislative Assembly (Vidhan Sabha) has how many seats?",
+          "q_hi": "उत्तर प्रदेश विधान सभा में कुल कितनी सीटें हैं?",
+          "opts": [
+            "402",
+            "403",
+            "404",
+            "425"
+          ],
+          "opts_hi": [
+            "402",
+            "403",
+            "404",
+            "425"
+          ],
+          "ans": 1,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "The UP Vidhan Sabha has 403 seats (one nominated seat was abolished in 2020).",
+          "exp_hi": "यूपी विधान सभा में 403 सीटें हैं (2020 में एक मनोनीत सीट समाप्त की गई)।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Who led the revolt of 1857 at Jhansi?",
+          "q_hi": "1857 के विद्रोह में झाँसी में नेतृत्व किसने किया?",
+          "opts": [
+            "Rani Lakshmibai",
+            "Rani Chennamma",
+            "Begum Hazrat Mahal",
+            "Rani Durgavati"
+          ],
+          "opts_hi": [
+            "रानी लक्ष्मीबाई",
+            "रानी चेन्नम्मा",
+            "बेगम हज़रत महल",
+            "रानी दुर्गावती"
+          ],
+          "ans": 0,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "Rani Lakshmibai led the revolt at Jhansi in 1857.",
+          "exp_hi": "रानी लक्ष्मीबाई ने 1857 में झाँसी में विद्रोह का नेतृत्व किया।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which river flows through the city of Lucknow?",
+          "q_hi": "लखनऊ नगर से होकर कौन-सी नदी बहती है?",
+          "opts": [
+            "Ghaghara",
+            "Yamuna",
+            "Gomti",
+            "Ramganga"
+          ],
+          "opts_hi": [
+            "घाघरा",
+            "यमुना",
+            "गोमती",
+            "रामगंगा"
+          ],
+          "ans": 2,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "The Gomti river flows through Lucknow.",
+          "exp_hi": "गोमती नदी लखनऊ से होकर बहती है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is the author of the poem 'Madhushala', who was born in Uttar Pradesh?",
+          "q_hi": "'मधुशाला' काव्य के रचयिता कौन हैं, जिनका जन्म उत्तर प्रदेश में हुआ?",
+          "opts": [
+            "Mahadevi Verma",
+            "Jaishankar Prasad",
+            "Sumitranandan Pant",
+            "Harivansh Rai Bachchan"
+          ],
+          "opts_hi": [
+            "महादेवी वर्मा",
+            "जयशंकर प्रसाद",
+            "सुमित्रानंदन पंत",
+            "हरिवंश राय बच्चन"
+          ],
+          "ans": 3,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "Madhushala was written by Harivansh Rai Bachchan, born in Prayagraj.",
+          "exp_hi": "मधुशाला हरिवंश राय बच्चन ने लिखी, जिनका जन्म प्रयागराज में हुआ।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which is the largest state of India by area?",
+          "q_hi": "क्षेत्रफल की दृष्टि से भारत का सबसे बड़ा राज्य कौन-सा है?",
+          "opts": [
+            "Rajasthan",
             "Uttar Pradesh",
-            "Rajasthan",
-            "Gujarat",
-            "Punjab"
+            "Madhya Pradesh",
+            "Maharashtra"
           ],
           "opts_hi": [
+            "राजस्थान",
             "उत्तर प्रदेश",
-            "राजस्थान",
-            "गुजरात",
-            "पंजाब"
-          ],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest producer of tea in India?",
-          "q_hi": "भारत में चाय का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "West Bengal",
-            "Assam",
-            "Tamil Nadu",
-            "Kerala"
-          ],
-          "opts_hi": [
-            "पश्चिम बंगाल",
-            "असम",
-            "तमिलनाडु",
-            "केरल"
-          ],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest producer of jute in India?",
-          "q_hi": "भारत में जूट का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "West Bengal",
-            "Bihar",
-            "Assam",
-            "Andhra Pradesh"
-          ],
-          "opts_hi": [
-            "पश्चिम बंगाल",
-            "बिहार",
-            "असम",
-            "आंध्र प्रदेश"
-          ],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest producer of cotton in India?",
-          "q_hi": "भारत में कपास का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "Maharashtra",
-            "Gujarat",
-            "Tamil Nadu",
-            "Andhra Pradesh"
-          ],
-          "opts_hi": [
-            "महाराष्ट्र",
-            "गुजरात",
-            "तमिलनाडु",
-            "आंध्र प्रदेश"
-          ],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest producer of spices in India?",
-          "q_hi": "भारत में मसालों का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "Kerala",
-            "Andhra Pradesh",
-            "Karnataka",
-            "Tamil Nadu"
-          ],
-          "opts_hi": [
-            "केरल",
-            "आंध्र प्रदेश",
-            "कर्नाटक",
-            "तमिलनाडु"
-          ],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest producer of silk in India?",
-          "q_hi": "भारत में रेशम का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "Karnataka",
-            "Tamil Nadu",
-            "Andhra Pradesh",
-            "West Bengal"
-          ],
-          "opts_hi": [
-            "कर्नाटक",
-            "तमिलनाडु",
-            "आंध्र प्रदेश",
-            "पश्चिम बंगाल"
-          ],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest producer of rubber in India?",
-          "q_hi": "भारत में रबर का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "Kerala",
-            "Tamil Nadu",
-            "Karnataka",
-            "Tripura"
-          ],
-          "opts_hi": [
-            "केरल",
-            "तमिलनाडु",
-            "कर्नाटक",
-            "त्रिपुरा"
-          ],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest producer of coffee in India?",
-          "q_hi": "भारत में कॉफी का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "Karnataka",
-            "Kerala",
-            "Tamil Nadu",
-            "Andhra Pradesh"
-          ],
-          "opts_hi": [
-            "कर्नाटक",
-            "केरल",
-            "तमिलनाडु",
-            "आंध्र प्रदेश"
-          ],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest producer of oil in India?",
-          "q_hi": "भारत में तेल का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": [
-            "Assam",
-            "Gujarat",
-            "Rajasthan",
-            "Maharashtra"
-          ],
-          "opts_hi": [
-            "असम",
-            "गुजरात",
-            "राजस्थान",
+            "मध्य प्रदेश",
             "महाराष्ट्र"
           ],
-          "ans": 1,
-          "subject": "General Knowledge"
+          "ans": 0,
+          "subject": "World & Indian Geography",
+          "exp": "Rajasthan is the largest state of India by area (about 3.42 lakh sq km).",
+          "exp_hi": "राजस्थान क्षेत्रफल (लगभग 3.42 लाख वर्ग किमी) की दृष्टि से भारत का सबसे बड़ा राज्य है।",
+          "difficulty": "Easy"
         },
         {
-          "q": "Which of the following is the largest producer of natural gas in India?",
-          "q_hi": "भारत में प्राकृतिक गैस का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
+          "q": "The average of five numbers is 24. If one number is removed, the average of the remaining four numbers becomes 22. What is the number removed?",
+          "q_hi": "पाँच संख्याओं का औसत 24 है। यदि एक संख्या हटा दी जाए तो शेष चार संख्याओं का औसत 22 हो जाता है। हटाई गई संख्या कौन-सी है?",
           "opts": [
-            "Assam",
-            "Gujarat",
-            "Rajasthan",
-            "Maharashtra"
+            "30",
+            "32",
+            "34",
+            "36"
           ],
           "opts_hi": [
-            "असम",
-            "गुजरात",
-            "राजस्थान",
-            "महाराष्ट्र"
+            "30",
+            "32",
+            "34",
+            "36"
           ],
           "ans": 1,
-          "subject": "General Knowledge"
+          "subject": "General Aptitude",
+          "exp": "Sum of five = 120, sum of four = 88, so removed number = 120 − 88 = 32.",
+          "exp_hi": "पाँचों का योग = 120, चारों का योग = 88, अतः हटाई गई संख्या = 120 − 88 = 32।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Facing north, Ravi turns right and walks 6 m, then turns right again and walks 4 m, then turns left and walks 3 m. In which direction is Ravi now moving?",
+          "q_hi": "उत्तर की ओर मुख किए हुए रवि दाएँ मुड़कर 6 मी चलता है, फिर दाएँ मुड़कर 4 मी चलता है, फिर बाएँ मुड़कर 3 मी चलता है। अब रवि किस दिशा में चल रहा है?",
+          "opts": [
+            "West",
+            "East",
+            "South",
+            "North"
+          ],
+          "opts_hi": [
+            "पश्चिम",
+            "पूर्व",
+            "दक्षिण",
+            "उत्तर"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "North, right turn gives East, right gives South, left from South gives East.",
+          "exp_hi": "उत्तर से दाएँ मुड़ने पर पूर्व, फिर दाएँ मुड़ने पर दक्षिण, और दक्षिण से बाएँ मुड़ने पर पूर्व।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "A shopkeeper marks an article 40% above its cost price and allows a discount of 20%. If he sells it for Rs 2,240, what is the cost price?",
+          "q_hi": "एक दुकानदार किसी वस्तु का मूल्य क्रय मूल्य से 40% अधिक अंकित करता है और 20% की छूट देता है। यदि वह उसे ₹2,240 में बेचता है, तो क्रय मूल्य क्या है?",
+          "opts": [
+            "Rs 1,800",
+            "Rs 2,000",
+            "Rs 2,100",
+            "Rs 2,400"
+          ],
+          "opts_hi": [
+            "₹1,800",
+            "₹2,000",
+            "₹2,100",
+            "₹2,400"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "Selling price = CP × 1.4 × 0.8 = 1.12 CP = 2240, so CP = Rs 2,000.",
+          "exp_hi": "विक्रय मूल्य = क्रय मूल्य × 1.4 × 0.8 = 1.12 × क्रय मूल्य = 2240, अतः क्रय मूल्य = ₹2,000।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "What comes next in the series: 3, 6, 12, 24, 48, ?",
+          "q_hi": "श्रृंखला में अगला पद क्या होगा: 3, 6, 12, 24, 48, ?",
+          "opts": [
+            "72",
+            "84",
+            "96",
+            "98"
+          ],
+          "opts_hi": [
+            "72",
+            "84",
+            "96",
+            "98"
+          ],
+          "ans": 2,
+          "subject": "General Aptitude",
+          "exp": "Each term is double the previous term, so 48 × 2 = 96.",
+          "exp_hi": "प्रत्येक पद पिछले पद का दुगुना है, अतः 48 × 2 = 96।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "The table shows units produced by a factory: Year 1 = 400, Year 2 = 500, Year 3 = 600. Sold units: Year 1 = 300, Year 2 = 450, Year 3 = 420. In which year was the percentage of produced units that were sold the highest?",
+          "q_hi": "तालिका एक कारखाने द्वारा उत्पादित इकाइयाँ दर्शाती है: वर्ष 1 = 400, वर्ष 2 = 500, वर्ष 3 = 600। बिकी इकाइयाँ: वर्ष 1 = 300, वर्ष 2 = 450, वर्ष 3 = 420। किस वर्ष उत्पादित इकाइयों में से बिकी इकाइयों का प्रतिशत सर्वाधिक था?",
+          "opts": [
+            "Year 1",
+            "Year 2",
+            "Year 3",
+            "Cannot be determined"
+          ],
+          "opts_hi": [
+            "वर्ष 1",
+            "वर्ष 2",
+            "वर्ष 3",
+            "निर्धारित नहीं किया जा सकता"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "Sold percentages: 300/400 = 75%, 450/500 = 90%, 420/600 = 70%; the highest is Year 2.",
+          "exp_hi": "बिकी इकाइयों का प्रतिशत: 300/400 = 75%, 450/500 = 90%, 420/600 = 70%; सर्वाधिक वर्ष 2 में है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "The radius of a circular park is 14 m. What is its area? (Use π = 22/7)",
+          "q_hi": "एक वृत्ताकार पार्क की त्रिज्या 14 मी है। उसका क्षेत्रफल क्या है? (π = 22/7 लें)",
+          "opts": [
+            "516 sq m",
+            "596 sq m",
+            "616 sq m",
+            "716 sq m"
+          ],
+          "opts_hi": [
+            "516 वर्ग मी",
+            "596 वर्ग मी",
+            "616 वर्ग मी",
+            "716 वर्ग मी"
+          ],
+          "ans": 2,
+          "subject": "General Aptitude",
+          "exp": "Area = (22/7) × 14 × 14 = 22 × 2 × 14 = 616 sq m.",
+          "exp_hi": "क्षेत्रफल = (22/7) × 14 × 14 = 616 वर्ग मी।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Pen is to Write as Knife is to:",
+          "q_hi": "कलम : लिखना :: चाकू : ?",
+          "opts": [
+            "Steel",
+            "Kitchen",
+            "Cut",
+            "Sharp"
+          ],
+          "opts_hi": [
+            "इस्पात",
+            "रसोई",
+            "काटना",
+            "तेज़"
+          ],
+          "ans": 2,
+          "subject": "General Aptitude",
+          "exp": "A pen is used to write; a knife is used to cut.",
+          "exp_hi": "कलम का उपयोग लिखने के लिए होता है; चाकू का उपयोग काटने के लिए।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Two numbers are in the ratio 3 : 5 and their sum is 96. What is the difference between the numbers?",
+          "q_hi": "दो संख्याएँ 3 : 5 के अनुपात में हैं और उनका योग 96 है। उनके बीच अंतर कितना है?",
+          "opts": [
+            "20",
+            "24",
+            "28",
+            "32"
+          ],
+          "opts_hi": [
+            "20",
+            "24",
+            "28",
+            "32"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "Total parts = 8, one part = 12, numbers are 36 and 60, difference = 24.",
+          "exp_hi": "कुल भाग = 8, एक भाग = 12, संख्याएँ 36 और 60; अंतर = 24।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Bailadila iron ore deposits are located in which state?",
+          "q_hi": "बैलाडिला लौह-अयस्क भंडार किस राज्य में स्थित हैं?",
+          "opts": [
+            "Odisha",
+            "Jharkhand",
+            "Karnataka",
+            "Chhattisgarh"
+          ],
+          "opts_hi": [
+            "ओडिशा",
+            "झारखंड",
+            "कर्नाटक",
+            "छत्तीसगढ़"
+          ],
+          "ans": 3,
+          "subject": "World & Indian Geography",
+          "exp": "The Bailadila deposits are located in the Bastar (Dantewada) district of Chhattisgarh.",
+          "exp_hi": "बैलाडिला भंडार छत्तीसगढ़ के बस्तर (दंतेवाड़ा) जिले में स्थित हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is the highest mountain peak in peninsular India?",
+          "q_hi": "निम्नलिखित में से प्रायद्वीपीय भारत की सबसे ऊँची पर्वत चोटी कौन-सी है?",
+          "opts": [
+            "Mahendragiri",
+            "Anamudi",
+            "Doddabetta",
+            "Dhupgarh"
+          ],
+          "opts_hi": [
+            "महेंद्रगिरि",
+            "अनामुडी",
+            "दोड्डाबेट्टा",
+            "धूपगढ़"
+          ],
+          "ans": 1,
+          "subject": "World & Indian Geography",
+          "exp": "Anamudi (about 2,695 m) in the Western Ghats is the highest peak in peninsular India.",
+          "exp_hi": "पश्चिमी घाट की अनामुडी (लगभग 2,695 मी) प्रायद्वीपीय भारत की सबसे ऊँची चोटी है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following sites in Uttar Pradesh was inscribed as a UNESCO World Heritage Site in 1986?",
+          "q_hi": "उत्तर प्रदेश का कौन-सा स्थल 1986 में यूनेस्को विश्व धरोहर स्थल के रूप में अंकित किया गया?",
+          "opts": [
+            "Sarnath",
+            "Taj Mahal",
+            "Agra Fort",
+            "Fatehpur Sikri"
+          ],
+          "opts_hi": [
+            "सारनाथ",
+            "ताजमहल",
+            "आगरा का किला",
+            "फ़तेहपुर सीकरी"
+          ],
+          "ans": 3,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "Fatehpur Sikri was inscribed in 1986, while the Taj Mahal and Agra Fort were inscribed in 1983.",
+          "exp_hi": "फ़तेहपुर सीकरी 1986 में अंकित हुई, जबकि ताजमहल और आगरा का किला 1983 में अंकित हुए।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Apart from the principal seat at Prayagraj, at which city is a permanent bench of the Allahabad High Court located?",
+          "q_hi": "प्रयागराज स्थित मुख्य पीठ के अतिरिक्त इलाहाबाद उच्च न्यायालय की स्थायी पीठ किस नगर में है?",
+          "opts": [
+            "Kanpur",
+            "Agra",
+            "Varanasi",
+            "Lucknow"
+          ],
+          "opts_hi": [
+            "कानपुर",
+            "आगरा",
+            "वाराणसी",
+            "लखनऊ"
+          ],
+          "ans": 3,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "The Allahabad High Court has its principal seat at Prayagraj and a bench at Lucknow.",
+          "exp_hi": "इलाहाबाद उच्च न्यायालय की मुख्य पीठ प्रयागराज में और एक पीठ लखनऊ में है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Nizamabad in Azamgarh district of Uttar Pradesh is traditionally known for which craft?",
+          "q_hi": "आज़मगढ़ जनपद का निज़ामाबाद किस शिल्प के लिए पारंपरिक रूप से प्रसिद्ध है?",
+          "opts": [
+            "Black clay pottery",
+            "Glass bangles",
+            "Carpet weaving",
+            "Zardozi embroidery"
+          ],
+          "opts_hi": [
+            "काली मिट्टी के बर्तन",
+            "काँच की चूड़ियाँ",
+            "कालीन बुनाई",
+            "ज़रदोज़ी कढ़ाई"
+          ],
+          "ans": 0,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "Nizamabad is famous for its black clay pottery, which is Azamgarh's ODOP.",
+          "exp_hi": "निज़ामाबाद काली मिट्टी के बर्तनों के लिए प्रसिद्ध है, जो आज़मगढ़ का ODOP उत्पाद है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Choose the correct sentence: Neither the manager nor the employees ______ present at the meeting yesterday.",
+          "q_hi": "Choose the correct sentence: Neither the manager nor the employees ______ present at the meeting yesterday.",
+          "opts": [
+            "is",
+            "has been",
+            "was",
+            "were"
+          ],
+          "opts_hi": [
+            "is",
+            "has been",
+            "was",
+            "were"
+          ],
+          "ans": 3,
+          "subject": "General English",
+          "exp": "With neither...nor, the verb agrees with the nearer subject 'employees' (plural), so 'were'.",
+          "exp_hi": "With neither...nor, the verb agrees with the nearer subject 'employees' (plural), so 'were'.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Identify the part of the sentence that contains an error: 'He (A) is working in this office (B) since (C) 2015 (D).'",
+          "q_hi": "Identify the part of the sentence that contains an error: 'He (A) is working in this office (B) since (C) 2015 (D).'",
+          "opts": [
+            "in this office",
+            "since",
+            "2015",
+            "is working"
+          ],
+          "opts_hi": [
+            "in this office",
+            "since",
+            "2015",
+            "is working"
+          ],
+          "ans": 3,
+          "subject": "General English",
+          "exp": "'Since 2015' needs the present perfect continuous: 'has been working'.",
+          "exp_hi": "'Since 2015' needs the present perfect continuous: 'has been working'.",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "What does the idiom 'to burn the midnight oil' mean?",
+          "q_hi": "What does the idiom 'to burn the midnight oil' mean?",
+          "opts": [
+            "To waste resources",
+            "To work or study late into the night",
+            "To start a fire",
+            "To be afraid of the dark"
+          ],
+          "opts_hi": [
+            "To waste resources",
+            "To work or study late into the night",
+            "To start a fire",
+            "To be afraid of the dark"
+          ],
+          "ans": 1,
+          "subject": "General English",
+          "exp": "The idiom means to work or study late at night.",
+          "exp_hi": "The idiom means to work or study late at night.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Fill in the blank: She is senior ______ me by two years.",
+          "q_hi": "Fill in the blank: She is senior ______ me by two years.",
+          "opts": [
+            "from",
+            "to",
+            "over",
+            "than"
+          ],
+          "opts_hi": [
+            "from",
+            "to",
+            "over",
+            "than"
+          ],
+          "ans": 1,
+          "subject": "General English",
+          "exp": "'Senior' takes 'to', not 'than', when comparing.",
+          "exp_hi": "'Senior' takes 'to', not 'than', when comparing.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Read the passage: 'Regular exercise improves physical health and also helps reduce stress. Many doctors recommend at least thirty minutes of moderate activity on most days of the week.' According to the passage, what do many doctors recommend?",
+          "q_hi": "Read the passage: 'Regular exercise improves physical health and also helps reduce stress. Many doctors recommend at least thirty minutes of moderate activity on most days of the week.' According to the passage, what do many doctors recommend?",
+          "opts": [
+            "Thirty minutes of moderate activity on most days",
+            "Exercise only once a week",
+            "Complete rest on most days",
+            "Intense exercise daily for two hours"
+          ],
+          "opts_hi": [
+            "Thirty minutes of moderate activity on most days",
+            "Exercise only once a week",
+            "Complete rest on most days",
+            "Intense exercise daily for two hours"
+          ],
+          "ans": 0,
+          "subject": "General English",
+          "exp": "The passage states doctors recommend thirty minutes of moderate activity on most days.",
+          "exp_hi": "The passage states doctors recommend thirty minutes of moderate activity on most days.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Identify the error: 'Each of the boys (A) have (B) completed (C) his homework (D).'",
+          "q_hi": "Identify the error: 'Each of the boys (A) have (B) completed (C) his homework (D).'",
+          "opts": [
+            "Each of the boys",
+            "have",
+            "his homework",
+            "completed"
+          ],
+          "opts_hi": [
+            "Each of the boys",
+            "have",
+            "his homework",
+            "completed"
+          ],
+          "ans": 1,
+          "subject": "General English",
+          "exp": "'Each' is singular, so the verb should be 'has'.",
+          "exp_hi": "'Each' is singular, so the verb should be 'has'.",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "q_hi": "Choose the correct sentence.",
+          "opts": [
+            "The news are very encouraging.",
+            "The news were very encouraging.",
+            "The news have been very encouraging.",
+            "The news is very encouraging."
+          ],
+          "opts_hi": [
+            "The news are very encouraging.",
+            "The news were very encouraging.",
+            "The news have been very encouraging.",
+            "The news is very encouraging."
+          ],
+          "ans": 3,
+          "subject": "General English",
+          "exp": "'News' is an uncountable noun and takes a singular verb.",
+          "exp_hi": "'News' is an uncountable noun and takes a singular verb.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "The Ghaghara (Ghagra) river, flowing through Uttar Pradesh, joins which of the following rivers as a tributary?",
+          "q_hi": "उत्तर प्रदेश से बहने वाली घाघरा नदी किस नदी की सहायक नदी है?",
+          "opts": [
+            "Ganga",
+            "Yamuna",
+            "Gandak",
+            "Ramganga"
+          ],
+          "opts_hi": [
+            "गंगा",
+            "यमुना",
+            "गंडक",
+            "रामगंगा"
+          ],
+          "ans": 0,
+          "subject": "Uttar Pradesh Special Knowledge",
+          "exp": "The Ghaghara is a major left-bank tributary of the Ganga, joining it near Chhapra in Bihar.",
+          "exp_hi": "घाघरा गंगा की प्रमुख बाएँ तट की सहायक नदी है, जो बिहार में छपरा के पास उससे मिलती है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "A boat covers 24 km downstream in 3 hours and the same 24 km upstream in 6 hours. How much time will it take to row 40 km in still water?",
+          "q_hi": "एक नाव धारा के अनुकूल 24 किमी 3 घंटे में और धारा के प्रतिकूल उतनी ही दूरी 6 घंटे में तय करती है। स्थिर जल में 40 किमी चलने में उसे कितना समय लगेगा?",
+          "opts": [
+            "6 hours",
+            "6 hours 40 minutes",
+            "7 hours",
+            "7 hours 30 minutes"
+          ],
+          "opts_hi": [
+            "6 घंटे",
+            "6 घंटे 40 मिनट",
+            "7 घंटे",
+            "7 घंटे 30 मिनट"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "Downstream 8 km/h, upstream 4 km/h, so still-water speed = (8+4)/2 = 6 km/h and 40/6 = 6 h 40 min.",
+          "exp_hi": "धारा के अनुकूल 8 किमी/घं, प्रतिकूल 4 किमी/घं, अतः स्थिर जल में चाल = (8+4)/2 = 6 किमी/घं और 40/6 = 6 घंटे 40 मिनट।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "An article is sold for Rs 720 at a profit of 20%. What is its cost price?",
+          "q_hi": "एक वस्तु ₹720 में 20% लाभ पर बेची जाती है। उसका क्रय मूल्य कितना है?",
+          "opts": [
+            "Rs 580",
+            "Rs 600",
+            "Rs 620",
+            "Rs 640"
+          ],
+          "opts_hi": [
+            "₹580",
+            "₹600",
+            "₹620",
+            "₹640"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "Cost price = 720 / 1.20 = Rs 600.",
+          "exp_hi": "क्रय मूल्य = 720 / 1.20 = ₹600।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "The table shows marks of a student: Maths = 72, Science = 88, English = 64, Hindi = 76. By how many marks is the English score below the average score of the four subjects?",
+          "q_hi": "तालिका में एक छात्र के अंक: गणित = 72, विज्ञान = 88, अंग्रेज़ी = 64, हिंदी = 76। अंग्रेज़ी के अंक चारों विषयों के औसत अंकों से कितने कम हैं?",
+          "opts": [
+            "9",
+            "11",
+            "12",
+            "13"
+          ],
+          "opts_hi": [
+            "9",
+            "11",
+            "12",
+            "13"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "Total = 300, average = 75, and 75 - 64 = 11.",
+          "exp_hi": "कुल = 300, औसत = 75, 75 − 64 = 11।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "In a class, Rina ranks 9th from the top. Sita is 7 ranks below Rina and is 20th from the bottom. How many students are there in the class?",
+          "q_hi": "एक कक्षा में रीना ऊपर से 9वें स्थान पर है। सीता रीना से 7 स्थान नीचे है और नीचे से 20वें स्थान पर है। कक्षा में कुल कितने विद्यार्थी हैं?",
+          "opts": [
+            "34",
+            "35",
+            "36",
+            "37"
+          ],
+          "opts_hi": [
+            "34",
+            "35",
+            "36",
+            "37"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "Sita is 9 + 7 = 16th from top, so total = 16 + 20 - 1 = 35.",
+          "exp_hi": "सीता ऊपर से 9 + 7 = 16वें स्थान पर है, अतः कुल = 16 + 20 − 1 = 35।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "What comes next in the series: 2, 5, 10, 17, 26, ?",
+          "q_hi": "श्रृंखला में अगला पद क्या होगा: 2, 5, 10, 17, 26, ?",
+          "opts": [
+            "35",
+            "36",
+            "37",
+            "38"
+          ],
+          "opts_hi": [
+            "35",
+            "36",
+            "37",
+            "38"
+          ],
+          "ans": 2,
+          "subject": "General Aptitude",
+          "exp": "Terms are n squared + 1, so the next is 6 squared + 1 = 37.",
+          "exp_hi": "पद n² + 1 के रूप में हैं, अतः अगला 6² + 1 = 37।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "A cylindrical vessel of radius 7 cm and height 20 cm is full of water. All the water is poured into a rectangular tank with base 22 cm by 14 cm. What is the height of water in the tank? (Use pi = 22/7)",
+          "q_hi": "7 सेमी त्रिज्या और 20 सेमी ऊँचाई वाला एक बेलनाकार बर्तन पानी से भरा है। सारा पानी 22 सेमी × 14 सेमी आधार वाली आयताकार टंकी में उड़ेला जाता है। टंकी में पानी की ऊँचाई कितनी होगी? (π = 22/7 लें)",
+          "opts": [
+            "8 cm",
+            "10 cm",
+            "12 cm",
+            "14 cm"
+          ],
+          "opts_hi": [
+            "8 सेमी",
+            "10 सेमी",
+            "12 सेमी",
+            "14 सेमी"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "Volume = (22/7)(49)(20) = 3080 cm3; base = 308 cm2; height = 3080/308 = 10 cm.",
+          "exp_hi": "आयतन = (22/7)(49)(20) = 3080 सेमी³; आधार = 308 सेमी²; ऊँचाई = 3080/308 = 10 सेमी।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Statements: All pens are books. No book is a chair. Which of the following conclusions definitely follows?",
+          "q_hi": "कथन: सभी कलमें पुस्तकें हैं। कोई भी पुस्तक कुर्सी नहीं है। निम्नलिखित में से कौन-सा निष्कर्ष निश्चित रूप से अनुसरण करता है?",
+          "opts": [
+            "No pen is a chair.",
+            "Some pens are chairs.",
+            "Some chairs are pens.",
+            "All books are pens."
+          ],
+          "opts_hi": [
+            "कोई कलम कुर्सी नहीं है।",
+            "कुछ कलमें कुर्सियाँ हैं।",
+            "कुछ कुर्सियाँ कलमें हैं।",
+            "सभी पुस्तकें कलमें हैं।"
+          ],
+          "ans": 0,
+          "subject": "General Aptitude",
+          "exp": "Pens lie wholly within books, and books share nothing with chairs, so no pen is a chair.",
+          "exp_hi": "कलमें पूरी तरह पुस्तकों के अंदर हैं और पुस्तकों का कुर्सियों से कोई संबंध नहीं, अतः कोई कलम कुर्सी नहीं है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "A car travels 180 km at 60 km/h and returns the same distance at 90 km/h. What is its average speed for the whole journey?",
+          "q_hi": "एक कार 180 किमी 60 किमी/घं की चाल से जाती है और उतनी ही दूरी 90 किमी/घं की चाल से लौटती है। पूरी यात्रा की औसत चाल क्या है?",
+          "opts": [
+            "70 km/h",
+            "72 km/h",
+            "75 km/h",
+            "76 km/h"
+          ],
+          "opts_hi": [
+            "70 किमी/घं",
+            "72 किमी/घं",
+            "75 किमी/घं",
+            "76 किमी/घं"
+          ],
+          "ans": 1,
+          "subject": "General Aptitude",
+          "exp": "Total distance 360 km; time = 3 + 2 = 5 h; average = 360/5 = 72 km/h.",
+          "exp_hi": "कुल दूरी 360 किमी; समय = 3 + 2 = 5 घं; औसत = 360/5 = 72 किमी/घं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Bird : Fly :: Fish : ?",
+          "q_hi": "पक्षी : उड़ना :: मछली : ?",
+          "opts": [
+            "River",
+            "Water",
+            "Swim",
+            "Scales"
+          ],
+          "opts_hi": [
+            "नदी",
+            "पानी",
+            "तैरना",
+            "शल्क"
+          ],
+          "ans": 2,
+          "subject": "General Aptitude",
+          "exp": "A bird moves by flying, just as a fish moves by swimming.",
+          "exp_hi": "जैसे पक्षी उड़कर चलता है, वैसे ही मछली तैरकर चलती है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "One word for 'a person who does not believe in the existence of God':",
+          "q_hi": "One word for 'a person who does not believe in the existence of God':",
+          "opts": [
+            "Fanatic",
+            "Theist",
+            "Agnostic",
+            "Atheist"
+          ],
+          "opts_hi": [
+            "Fanatic",
+            "Theist",
+            "Agnostic",
+            "Atheist"
+          ],
+          "ans": 3,
+          "subject": "General English",
+          "exp": "An atheist is a person who believes that God does not exist.",
+          "exp_hi": "An atheist is a person who believes that God does not exist.",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Choose the word most nearly the SAME in meaning to 'EPHEMERAL'.",
+          "q_hi": "Choose the word most nearly the SAME in meaning to 'EPHEMERAL'.",
+          "opts": [
+            "Fleeting",
+            "Fragile",
+            "Durable",
+            "Eternal"
+          ],
+          "opts_hi": [
+            "Fleeting",
+            "Fragile",
+            "Durable",
+            "Eternal"
+          ],
+          "ans": 0,
+          "subject": "General English",
+          "exp": "Ephemeral means lasting for a very short time, i.e. fleeting.",
+          "exp_hi": "Ephemeral means lasting for a very short time, i.e. fleeting.",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "What does the idiom 'a piece of cake' mean?",
+          "q_hi": "What does the idiom 'a piece of cake' mean?",
+          "opts": [
+            "Something very easy to do",
+            "A sweet gift given to guests",
+            "A small portion of food",
+            "A rare opportunity"
+          ],
+          "opts_hi": [
+            "Something very easy to do",
+            "A sweet gift given to guests",
+            "A small portion of food",
+            "A rare opportunity"
+          ],
+          "ans": 0,
+          "subject": "General English",
+          "exp": "'A piece of cake' means something that is very easy to do.",
+          "exp_hi": "'A piece of cake' means something that is very easy to do.",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Read the passage: 'Honey bees live in colonies. Each colony has one queen, many workers and some drones. The workers collect nectar from flowers and make honey.' According to the passage, who collects nectar?",
+          "q_hi": "Read the passage: 'Honey bees live in colonies. Each colony has one queen, many workers and some drones. The workers collect nectar from flowers and make honey.' According to the passage, who collects nectar?",
+          "opts": [
+            "The flowers",
+            "The queen",
+            "The drones",
+            "The workers"
+          ],
+          "opts_hi": [
+            "The flowers",
+            "The queen",
+            "The drones",
+            "The workers"
+          ],
+          "ans": 3,
+          "subject": "General English",
+          "exp": "The passage states that the workers collect nectar from flowers.",
+          "exp_hi": "The passage states that the workers collect nectar from flowers.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Fill in the blank: 'He is accused ______ stealing a bicycle.'",
+          "q_hi": "Fill in the blank: 'He is accused ______ stealing a bicycle.'",
+          "opts": [
+            "with",
+            "from",
+            "of",
+            "for"
+          ],
+          "opts_hi": [
+            "with",
+            "from",
+            "of",
+            "for"
+          ],
+          "ans": 2,
+          "subject": "General English",
+          "exp": "The verb 'accuse' takes the preposition 'of' for the offence charged.",
+          "exp_hi": "The verb 'accuse' takes the preposition 'of' for the offence charged.",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "What does the idiom 'to spill the beans' mean?",
+          "q_hi": "What does the idiom 'to spill the beans' mean?",
+          "opts": [
+            "To reveal a secret",
+            "To waste food",
+            "To make a mess",
+            "To cook beans carefully"
+          ],
+          "opts_hi": [
+            "To reveal a secret",
+            "To waste food",
+            "To make a mess",
+            "To cook beans carefully"
+          ],
+          "ans": 0,
+          "subject": "General English",
+          "exp": "'To spill the beans' means to reveal secret information.",
+          "exp_hi": "'To spill the beans' means to reveal secret information.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Change into indirect speech: He said, \"I am busy now.\"",
+          "q_hi": "Change into indirect speech: He said, \"I am busy now.\"",
+          "opts": [
+            "He said that he is busy now.",
+            "He said that I was busy then.",
+            "He said that he had been busy then.",
+            "He said that he was busy then."
+          ],
+          "opts_hi": [
+            "He said that he is busy now.",
+            "He said that I was busy then.",
+            "He said that he had been busy then.",
+            "He said that he was busy then."
+          ],
+          "ans": 3,
+          "subject": "General English",
+          "exp": "In reported speech after a past reporting verb, 'am' becomes 'was' and 'now' becomes 'then'.",
+          "exp_hi": "In reported speech after a past reporting verb, 'am' becomes 'was' and 'now' becomes 'then'.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which type of malicious program replicates itself and spreads to other computers over a network without needing to attach itself to a host file?",
+          "q_hi": "कौन-सा हानिकारक प्रोग्राम स्वयं की प्रतिलिपि बनाकर किसी होस्ट फ़ाइल से जुड़े बिना नेटवर्क पर अन्य कंप्यूटरों में फैल जाता है?",
+          "opts": [
+            "Boot sector virus",
+            "Spyware",
+            "Worm",
+            "Macro virus"
+          ],
+          "opts_hi": [
+            "बूट सेक्टर वायरस",
+            "स्पायवेयर",
+            "वर्म",
+            "मैक्रो वायरस"
+          ],
+          "ans": 2,
+          "subject": "Elementary Knowledge of Computers",
+          "exp": "A worm is a standalone self-replicating program that spreads across networks.",
+          "exp_hi": "वर्म एक स्वतंत्र स्व-प्रतिकृति प्रोग्राम है जो नेटवर्क पर फैलता है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "In MS Excel, which function is used to add all the numbers in a range of cells?",
+          "q_hi": "MS Excel में सेलों की रेंज की सभी संख्याओं को जोड़ने के लिए कौन-सा फ़ंक्शन प्रयुक्त होता है?",
+          "opts": [
+            "SUM",
+            "TOTAL",
+            "AVERAGE",
+            "COUNT"
+          ],
+          "opts_hi": [
+            "SUM",
+            "TOTAL",
+            "AVERAGE",
+            "COUNT"
+          ],
+          "ans": 0,
+          "subject": "Elementary Knowledge of Computers",
+          "exp": "The SUM function adds the values in a range; there is no built-in TOTAL function.",
+          "exp_hi": "SUM फ़ंक्शन रेंज के मानों को जोड़ता है; कोई अंतर्निहित TOTAL फ़ंक्शन नहीं है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which device was used for the main electronic component in first generation computers?",
+          "q_hi": "प्रथम पीढ़ी के कंप्यूटरों में मुख्य इलेक्ट्रॉनिक घटक के रूप में किसका उपयोग हुआ?",
+          "opts": [
+            "Vacuum tubes",
+            "Transistors",
+            "Integrated circuits",
+            "Microprocessors"
+          ],
+          "opts_hi": [
+            "वैक्यूम ट्यूब",
+            "ट्रांजिस्टर",
+            "एकीकृत परिपथ",
+            "माइक्रोप्रोसेसर"
+          ],
+          "ans": 0,
+          "subject": "Elementary Knowledge of Computers",
+          "exp": "First generation computers used vacuum tubes.",
+          "exp_hi": "प्रथम पीढ़ी के कंप्यूटरों में वैक्यूम ट्यूब का उपयोग हुआ।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Fill in the blank: 'Hardly had he reached the station ______ the train left.'",
+          "q_hi": "Fill in the blank: 'Hardly had he reached the station ______ the train left.'",
+          "opts": [
+            "while",
+            "then",
+            "than",
+            "when"
+          ],
+          "opts_hi": [
+            "while",
+            "then",
+            "than",
+            "when"
+          ],
+          "ans": 3,
+          "subject": "General English",
+          "exp": "'Hardly' is followed by 'when', whereas 'no sooner' is followed by 'than'.",
+          "exp_hi": "'Hardly' is followed by 'when', whereas 'no sooner' is followed by 'than'.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Identify the part of the sentence that contains an error: 'The teacher (A) as well as (B) the students (C) were present (D) in the hall.'",
+          "q_hi": "Identify the part of the sentence that contains an error: 'The teacher (A) as well as (B) the students (C) were present (D) in the hall.'",
+          "opts": [
+            "The teacher",
+            "as well as",
+            "the students",
+            "were present"
+          ],
+          "opts_hi": [
+            "The teacher",
+            "as well as",
+            "the students",
+            "were present"
+          ],
+          "ans": 3,
+          "subject": "General English",
+          "exp": "With 'as well as', the verb agrees with the first subject 'The teacher', so it should be 'was present'.",
+          "exp_hi": "With 'as well as', the verb agrees with the first subject 'The teacher', so it should be 'was present'.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Read the passage and answer.\n'Honey is made by bees from the nectar of flowers. The bees store it in wax cells inside the hive. People have used honey as food for centuries.'\nFrom what do bees make honey?",
+          "q_hi": "Read the passage and answer.\n'Honey is made by bees from the nectar of flowers. The bees store it in wax cells inside the hive. People have used honey as food for centuries.'\nFrom what do bees make honey?",
+          "opts": [
+            "Wax",
+            "Leaves",
+            "Pollen",
+            "Nectar of flowers"
+          ],
+          "opts_hi": [
+            "Wax",
+            "Leaves",
+            "Pollen",
+            "Nectar of flowers"
+          ],
+          "ans": 3,
+          "subject": "General English",
+          "exp": "The passage states that honey is made by bees from the nectar of flowers.",
+          "exp_hi": "The passage states that honey is made by bees from the nectar of flowers.",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Identify the part of the sentence that contains an error: 'He gave me (A) an advice (B) which I (C) have never forgotten (D).'",
+          "q_hi": "Identify the part of the sentence that contains an error: 'He gave me (A) an advice (B) which I (C) have never forgotten (D).'",
+          "opts": [
+            "He gave me",
+            "have never forgotten",
+            "which I",
+            "an advice"
+          ],
+          "opts_hi": [
+            "He gave me",
+            "have never forgotten",
+            "which I",
+            "an advice"
+          ],
+          "ans": 3,
+          "subject": "General English",
+          "exp": "'Advice' is uncountable and cannot take 'an'; it should be 'a piece of advice' or just 'advice'.",
+          "exp_hi": "'Advice' is uncountable and cannot take 'an'; it should be 'a piece of advice' or just 'advice'.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Choose the word most OPPOSITE in meaning to 'BENEVOLENT'.",
+          "q_hi": "Choose the word most OPPOSITE in meaning to 'BENEVOLENT'.",
+          "opts": [
+            "Charitable",
+            "Kind",
+            "Malevolent",
+            "Generous"
+          ],
+          "opts_hi": [
+            "Charitable",
+            "Kind",
+            "Malevolent",
+            "Generous"
+          ],
+          "ans": 2,
+          "subject": "General English",
+          "exp": "'Benevolent' means well-meaning and kind; its antonym is 'malevolent', meaning wishing harm to others.",
+          "exp_hi": "'Benevolent' means well-meaning and kind; its antonym is 'malevolent', meaning wishing harm to others.",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following words is correctly spelt?",
+          "q_hi": "Which of the following words is correctly spelt?",
+          "opts": [
+            "Occurrence",
+            "Ocurrence",
+            "Occurence",
+            "Occurrance"
+          ],
+          "opts_hi": [
+            "Occurrence",
+            "Ocurrence",
+            "Occurence",
+            "Occurrance"
+          ],
+          "ans": 0,
+          "subject": "General English",
+          "exp": "The correct spelling is 'occurrence' (double c, double r).",
+          "exp_hi": "The correct spelling is 'occurrence' (double c, double r).",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "In MS Word, which shortcut key combination is used to make selected text bold?",
+          "q_hi": "MS Word में चयनित पाठ को बोल्ड करने के लिए कौन-सा शॉर्टकट प्रयुक्त होता है?",
+          "opts": [
+            "Ctrl + B",
+            "Ctrl + U",
+            "Ctrl + P",
+            "Ctrl + I"
+          ],
+          "opts_hi": [
+            "Ctrl + B",
+            "Ctrl + U",
+            "Ctrl + P",
+            "Ctrl + I"
+          ],
+          "ans": 0,
+          "subject": "Elementary Knowledge of Computers",
+          "exp": "Ctrl + B applies bold formatting to selected text.",
+          "exp_hi": "Ctrl + B चयनित पाठ पर बोल्ड फ़ॉर्मेटिंग लगाता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following memories is the fastest?",
+          "q_hi": "निम्नलिखित में से कौन-सी मेमोरी सबसे तेज़ है?",
+          "opts": [
+            "CPU registers",
+            "Cache memory",
+            "Main memory (RAM)",
+            "Hard disk"
+          ],
+          "opts_hi": [
+            "CPU रजिस्टर",
+            "कैश मेमोरी",
+            "मुख्य मेमोरी (RAM)",
+            "हार्ड डिस्क"
+          ],
+          "ans": 0,
+          "subject": "Elementary Knowledge of Computers",
+          "exp": "Registers are inside the CPU and have the fastest access among these options.",
+          "exp_hi": "रजिस्टर CPU के भीतर होते हैं और इन विकल्पों में उनकी पहुँच-गति सबसे तेज़ होती है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "In Windows, which key combination is used to switch between open programs?",
+          "q_hi": "विंडोज़ में खुले हुए प्रोग्रामों के बीच स्विच करने के लिए कौन-सा कुंजी-संयोजन प्रयुक्त होता है?",
+          "opts": [
+            "Alt + Tab",
+            "Ctrl + Tab",
+            "Alt + F4",
+            "Shift + Tab"
+          ],
+          "opts_hi": [
+            "Alt + Tab",
+            "Ctrl + Tab",
+            "Alt + F4",
+            "Shift + Tab"
+          ],
+          "ans": 0,
+          "subject": "Elementary Knowledge of Computers",
+          "exp": "Alt + Tab switches between open windows; Alt + F4 closes the active window.",
+          "exp_hi": "Alt + Tab खुली विंडो के बीच स्विच करता है; Alt + F4 सक्रिय विंडो बंद करता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "What is the binary equivalent of the decimal number 37?",
+          "q_hi": "दशमलव संख्या 37 का बाइनरी समतुल्य क्या है?",
+          "opts": [
+            "100011",
+            "100101",
+            "100111",
+            "101001"
+          ],
+          "opts_hi": [
+            "100011",
+            "100101",
+            "100111",
+            "101001"
+          ],
+          "ans": 1,
+          "subject": "Elementary Knowledge of Computers",
+          "exp": "37 = 32+4+1, which gives 100101.",
+          "exp_hi": "37 = 32+4+1, जिससे 100101 बनता है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "'जिसका कोई शत्रु उत्पन्न न हुआ हो' के लिए एक शब्द है:",
+          "q_hi": "'जिसका कोई शत्रु उत्पन्न न हुआ हो' के लिए एक शब्द है:",
+          "opts": [
+            "निर्विरोध",
+            "अजातशत्रु",
+            "अजेय",
+            "मितभाषी"
+          ],
+          "opts_hi": [
+            "निर्विरोध",
+            "अजातशत्रु",
+            "अजेय",
+            "मितभाषी"
+          ],
+          "ans": 1,
+          "subject": "General Hindi",
+          "exp": "The word is formed from अजात (not born) + शत्रु (enemy) = अजातशत्रु.",
+          "exp_hi": "अजात (उत्पन्न न हुआ) + शत्रु = अजातशत्रु।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "'चरन-कमल बंदौं हरि राई' में कौन-सा अलंकार है?",
+          "q_hi": "'चरन-कमल बंदौं हरि राई' में कौन-सा अलंकार है?",
+          "opts": [
+            "उपमा",
+            "रूपक",
+            "अनुप्रास",
+            "उत्प्रेक्षा"
+          ],
+          "opts_hi": [
+            "उपमा",
+            "रूपक",
+            "अनुप्रास",
+            "उत्प्रेक्षा"
+          ],
+          "ans": 1,
+          "subject": "General Hindi",
+          "exp": "The lotus is identified with the feet without any word of comparison, so it is Rupak alankar.",
+          "exp_hi": "चरणों पर कमल का अभेद आरोप है, अतः रूपक अलंकार।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "'अत्याचार' का सही संधि-विच्छेद है:",
+          "q_hi": "'अत्याचार' का सही संधि-विच्छेद है:",
+          "opts": [
+            "अति + चार",
+            "अत + आचार",
+            "अत्य + आचार",
+            "अति + आचार"
+          ],
+          "opts_hi": [
+            "अति + चार",
+            "अत + आचार",
+            "अत्य + आचार",
+            "अति + आचार"
+          ],
+          "ans": 3,
+          "subject": "General Hindi",
+          "exp": "अति + आचार = अत्याचार by Yan sandhi (इ + आ = य् + आ).",
+          "exp_hi": "इ + आ = य् + आ (यण संधि), इसलिए अति + आचार = अत्याचार।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "'ईश्वर में विश्वास रखने वाला' के लिए एक शब्द है:",
+          "q_hi": "'ईश्वर में विश्वास रखने वाला' के लिए एक शब्द है:",
+          "opts": [
+            "साधु",
+            "वैरागी",
+            "नास्तिक",
+            "आस्तिक"
+          ],
+          "opts_hi": [
+            "साधु",
+            "वैरागी",
+            "नास्तिक",
+            "आस्तिक"
+          ],
+          "ans": 3,
+          "subject": "General Hindi",
+          "exp": "One who believes in God is called आस्तिक.",
+          "exp_hi": "ईश्वर में विश्वास रखने वाले को आस्तिक कहते हैं।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "Read the passage and answer the question.\n\nA library is a collection of books and other materials kept for reading, study or reference. Some libraries are open to everyone, while others are meant only for members of a school, college or organisation. Besides lending books, many libraries now offer computers and quiet spaces for study.\n\nAccording to the passage, which of the following is true?",
+          "q_hi": "Read the passage and answer the question.\n\nA library is a collection of books and other materials kept for reading, study or reference. Some libraries are open to everyone, while others are meant only for members of a school, college or organisation. Besides lending books, many libraries now offer computers and quiet spaces for study.\n\nAccording to the passage, which of the following is true?",
+          "opts": [
+            "Libraries no longer provide study spaces.",
+            "Some libraries are meant only for members of an organisation.",
+            "All libraries are open to everyone.",
+            "Libraries do not lend books."
+          ],
+          "opts_hi": [
+            "Libraries no longer provide study spaces.",
+            "Some libraries are meant only for members of an organisation.",
+            "All libraries are open to everyone.",
+            "Libraries do not lend books."
+          ],
+          "ans": 1,
+          "subject": "General English",
+          "exp": "The passage states that some libraries are meant only for members of a school, college or organisation.",
+          "exp_hi": "The passage states that some libraries are meant only for members of a school, college or organisation.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Choose the one word that can be substituted for: 'A person who can speak two languages fluently'",
+          "q_hi": "Choose the one word that can be substituted for: 'A person who can speak two languages fluently'",
+          "opts": [
+            "Linguist",
+            "Bilingual",
+            "Orator",
+            "Polyglot"
+          ],
+          "opts_hi": [
+            "Linguist",
+            "Bilingual",
+            "Orator",
+            "Polyglot"
+          ],
+          "ans": 1,
+          "subject": "General English",
+          "exp": "'Bilingual' describes a person able to speak two languages fluently; a polyglot knows many languages.",
+          "exp_hi": "'Bilingual' describes a person able to speak two languages fluently; a polyglot knows many languages.",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is an attack in which a fraudulent email or website imitates a trusted organisation to trick users into revealing sensitive information such as passwords or card numbers?",
+          "q_hi": "वह कौन-सा आक्रमण है जिसमें किसी विश्वसनीय संस्था की नकल करने वाले फ़र्जी ईमेल या वेबसाइट द्वारा उपयोगकर्ताओं से पासवर्ड या कार्ड नंबर जैसी संवेदनशील जानकारी ठगी जाती है?",
+          "opts": [
+            "Compiling",
+            "Spooling",
+            "Phishing",
+            "Booting"
+          ],
+          "opts_hi": [
+            "कंपाइलिंग",
+            "स्पूलिंग",
+            "फ़िशिंग",
+            "बूटिंग"
+          ],
+          "ans": 2,
+          "subject": "Elementary Knowledge of Computers",
+          "exp": "Phishing uses deceptive emails or websites that impersonate trusted entities to steal confidential information.",
+          "exp_hi": "फ़िशिंग में विश्वसनीय संस्थाओं की नकल करने वाले धोखे के ईमेल या वेबसाइट से गोपनीय जानकारी चुराई जाती है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which network topology connects all devices to a single central device such as a hub or switch?",
+          "q_hi": "कौन-सी नेटवर्क टोपोलॉजी सभी उपकरणों को हब या स्विच जैसे एक केंद्रीय उपकरण से जोड़ती है?",
+          "opts": [
+            "Ring topology",
+            "Bus topology",
+            "Mesh topology",
+            "Star topology"
+          ],
+          "opts_hi": [
+            "रिंग टोपोलॉजी",
+            "बस टोपोलॉजी",
+            "मेश टोपोलॉजी",
+            "स्टार टोपोलॉजी"
+          ],
+          "ans": 3,
+          "subject": "Elementary Knowledge of Computers",
+          "exp": "In a star topology every node connects to a central hub or switch.",
+          "exp_hi": "स्टार टोपोलॉजी में प्रत्येक नोड केंद्रीय हब या स्विच से जुड़ा होता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "Which of the following is a non-volatile memory whose contents are normally written by the manufacturer and are not erased when power is switched off?",
+          "q_hi": "निम्नलिखित में से कौन-सी अस्थायी न होने वाली (नॉन-वोलेटाइल) मेमोरी है, जिसकी सामग्री सामान्यतः निर्माता द्वारा लिखी जाती है और बिजली बंद होने पर नहीं मिटती?",
+          "opts": [
+            "Registers",
+            "RAM",
+            "Cache memory",
+            "ROM"
+          ],
+          "opts_hi": [
+            "रजिस्टर",
+            "RAM",
+            "कैश मेमोरी",
+            "ROM"
+          ],
+          "ans": 3,
+          "subject": "Elementary Knowledge of Computers",
+          "exp": "ROM is non-volatile and holds permanent instructions, while RAM, cache and registers lose contents without power.",
+          "exp_hi": "ROM नॉन-वोलेटाइल है और स्थायी निर्देश रखती है, जबकि RAM, कैश और रजिस्टर बिजली जाने पर सामग्री खो देते हैं।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Fill in the blank with the correct preposition: 'The committee has been deliberating ______ the proposal since morning.'",
+          "q_hi": "Fill in the blank with the correct preposition: 'The committee has been deliberating ______ the proposal since morning.'",
+          "opts": [
+            "with",
+            "to",
+            "on",
+            "at"
+          ],
+          "opts_hi": [
+            "with",
+            "to",
+            "on",
+            "at"
+          ],
+          "ans": 2,
+          "subject": "General English",
+          "exp": "The verb 'deliberate' is followed by 'on' or 'over' when it means to consider a matter carefully.",
+          "exp_hi": "The verb 'deliberate' is followed by 'on' or 'over' when it means to consider a matter carefully.",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "Which of the following is the main function of the operating system's memory management module?",
+          "q_hi": "ऑपरेटिंग सिस्टम के मेमोरी मैनेजमेंट मॉड्यूल का मुख्य कार्य निम्नलिखित में से कौन-सा है?",
+          "opts": [
+            "Typing and formatting documents",
+            "Allocating and deallocating main memory to processes",
+            "Translating a high-level program into machine code",
+            "Detecting and removing computer viruses from files"
+          ],
+          "opts_hi": [
+            "दस्तावेज़ टाइप और फ़ॉर्मेट करना",
+            "प्रक्रियाओं को मुख्य मेमोरी आवंटित और मुक्त करना",
+            "उच्च-स्तरीय प्रोग्राम को मशीन कोड में अनूदित करना",
+            "फ़ाइलों से कंप्यूटर वायरस खोजकर हटाना"
+          ],
+          "ans": 1,
+          "subject": "Elementary Knowledge of Computers",
+          "exp": "Memory management keeps track of memory and allocates and frees it for processes, whereas translation is done by compilers.",
+          "exp_hi": "मेमोरी प्रबंधन मेमोरी का हिसाब रखता है और प्रक्रियाओं के लिए उसे आवंटित व मुक्त करता है, जबकि अनुवाद कंपाइलर करता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "निम्नलिखित में से कौन-सा वाक्य व्याकरण की दृष्टि से शुद्ध है?",
+          "q_hi": "निम्नलिखित में से कौन-सा वाक्य व्याकरण की दृष्टि से शुद्ध है?",
+          "opts": [
+            "मैंने रोटी खाया।",
+            "मोहन ने कहानी सुना।",
+            "उसने मुझे पुस्तक दिया।",
+            "राम ने पत्र लिखा।"
+          ],
+          "opts_hi": [
+            "मैंने रोटी खाया।",
+            "मोहन ने कहानी सुना।",
+            "उसने मुझे पुस्तक दिया।",
+            "राम ने पत्र लिखा।"
+          ],
+          "ans": 3,
+          "subject": "General Hindi",
+          "exp": "The verb agrees with the gender of the object; 'पत्र' is masculine so 'लिखा' is correct, while the others should be 'दी', 'खाई' and 'सुनी'.",
+          "exp_hi": "क्रिया कर्म के लिंग के अनुसार चलती है; 'पत्र' पुल्लिंग है, अतः 'लिखा' सही है, बाकी में 'दी', 'खाई', 'सुनी' होना चाहिए।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "गीतिनाट्य 'अंधा युग' के रचनाकार कौन हैं?",
+          "q_hi": "गीतिनाट्य 'अंधा युग' के रचनाकार कौन हैं?",
+          "opts": [
+            "मोहन राकेश",
+            "धर्मवीर भारती",
+            "भुवनेश्वर",
+            "जगदीशचंद्र माथुर"
+          ],
+          "opts_hi": [
+            "मोहन राकेश",
+            "धर्मवीर भारती",
+            "भुवनेश्वर",
+            "जगदीशचंद्र माथुर"
+          ],
+          "ans": 1,
+          "subject": "General Hindi",
+          "exp": "'Andha Yug' is the famous verse play (geetinatya) by Dharamvir Bharati.",
+          "exp_hi": "'अंधा युग' धर्मवीर भारती की प्रसिद्ध गीतिनाट्य रचना है।",
+          "difficulty": "Hard"
+        },
+        {
+          "q": "'जिसे क्षमा न किया जा सके' के लिए एक शब्द कौन-सा है?",
+          "q_hi": "'जिसे क्षमा न किया जा सके' के लिए एक शब्द कौन-सा है?",
+          "opts": [
+            "अक्षुण्ण",
+            "अक्षम्य",
+            "अक्षय",
+            "अक्षम"
+          ],
+          "opts_hi": [
+            "अक्षुण्ण",
+            "अक्षम्य",
+            "अक्षय",
+            "अक्षम"
+          ],
+          "ans": 1,
+          "subject": "General Hindi",
+          "exp": "That which cannot be forgiven is called 'अक्षम्य'.",
+          "exp_hi": "क्षमा के अयोग्य के लिए 'अक्षम्य' शब्द प्रयुक्त होता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "'उत्साह' किस रस का स्थायी भाव है?",
+          "q_hi": "'उत्साह' किस रस का स्थायी भाव है?",
+          "opts": [
+            "करुण",
+            "वीर",
+            "भयानक",
+            "रौद्र"
+          ],
+          "opts_hi": [
+            "करुण",
+            "वीर",
+            "भयानक",
+            "रौद्र"
+          ],
+          "ans": 1,
+          "subject": "General Hindi",
+          "exp": "The sthayi bhava of Veer ras is utsah.",
+          "exp_hi": "वीर रस का स्थायी भाव उत्साह है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "'आँखों का तारा' मुहावरे का अर्थ है-",
+          "q_hi": "'आँखों का तारा' मुहावरे का अर्थ है-",
+          "opts": [
+            "बहुत रोने वाला",
+            "दूर चला जाने वाला",
+            "बहुत प्यारा",
+            "अंधा"
+          ],
+          "opts_hi": [
+            "बहुत रोने वाला",
+            "दूर चला जाने वाला",
+            "बहुत प्यारा",
+            "अंधा"
+          ],
+          "ans": 2,
+          "subject": "General Hindi",
+          "exp": "'आँखों का तारा' means a very dear person.",
+          "exp_hi": "'आँखों का तारा' का अर्थ अत्यंत प्रिय व्यक्ति है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "'जिसका कोई आकार न हो' के लिए एक शब्द है-",
+          "q_hi": "'जिसका कोई आकार न हो' के लिए एक शब्द है-",
+          "opts": [
+            "निर्विकार",
+            "निरामय",
+            "निराकार",
+            "निर्गुण"
+          ],
+          "opts_hi": [
+            "निर्विकार",
+            "निरामय",
+            "निराकार",
+            "निर्गुण"
+          ],
+          "ans": 2,
+          "subject": "General Hindi",
+          "exp": "One that has no form is called 'निराकार'.",
+          "exp_hi": "आकार से रहित को 'निराकार' कहते हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "'तारसप्तक' का सम्पादन किसने किया?",
+          "q_hi": "'तारसप्तक' का सम्पादन किसने किया?",
+          "opts": [
+            "नागार्जुन",
+            "अज्ञेय",
+            "मुक्तिबोध",
+            "धर्मवीर भारती"
+          ],
+          "opts_hi": [
+            "नागार्जुन",
+            "अज्ञेय",
+            "मुक्तिबोध",
+            "धर्मवीर भारती"
+          ],
+          "ans": 1,
+          "subject": "General Hindi",
+          "exp": "'Tarsaptak' (1943) was edited by Agyeya.",
+          "exp_hi": "'तारसप्तक' (1943) का सम्पादन अज्ञेय ने किया था।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "'विद्यालय' (विद्या + आलय) में कौन-सी संधि है?",
+          "q_hi": "'विद्यालय' (विद्या + आलय) में कौन-सी संधि है?",
+          "opts": [
+            "यण स्वर संधि",
+            "गुण स्वर संधि",
+            "वृद्धि स्वर संधि",
+            "दीर्घ स्वर संधि"
+          ],
+          "opts_hi": [
+            "यण स्वर संधि",
+            "गुण स्वर संधि",
+            "वृद्धि स्वर संधि",
+            "दीर्घ स्वर संधि"
+          ],
+          "ans": 3,
+          "subject": "General Hindi",
+          "exp": "आ + आ = आ, so it is Dirgha swar sandhi.",
+          "exp_hi": "आ + आ मिलकर 'आ' बनता है, इसलिए दीर्घ स्वर संधि है।",
+          "difficulty": "Easy"
+        },
+        {
+          "q": "निम्नलिखित में से किस वाक्य में 'ने' का प्रयोग शुद्ध है?",
+          "q_hi": "निम्नलिखित में से किस वाक्य में 'ने' का प्रयोग शुद्ध है?",
+          "opts": [
+            "राम ने आया।",
+            "राम ने रोटी खाई।",
+            "राम ने हँसा।",
+            "राम ने घर गया।"
+          ],
+          "opts_hi": [
+            "राम ने आया।",
+            "राम ने रोटी खाई।",
+            "राम ने हँसा।",
+            "राम ने घर गया।"
+          ],
+          "ans": 1,
+          "subject": "General Hindi",
+          "exp": "'ने' is used with transitive verbs in the past tense, and the verb agrees with the object (रोटी → खाई); गया, हँसा and आया are intransitive.",
+          "exp_hi": "'ने' आता है सकर्मक क्रिया के भूतकाल में, और क्रिया कर्म (रोटी) के अनुसार 'खाई' होती है; गया, हँसा, आया अकर्मक हैं।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "'मुख चंद्रमा है' जैसे वाक्य में उपमेय और उपमान को एक ही मान लिया जाता है, यहाँ कौन-सा अलंकार है?",
+          "q_hi": "'मुख चंद्रमा है' जैसे वाक्य में उपमेय और उपमान को एक ही मान लिया जाता है, यहाँ कौन-सा अलंकार है?",
+          "opts": [
+            "अनुप्रास",
+            "रूपक",
+            "उपमा",
+            "यमक"
+          ],
+          "opts_hi": [
+            "अनुप्रास",
+            "रूपक",
+            "उपमा",
+            "यमक"
+          ],
+          "ans": 1,
+          "subject": "General Hindi",
+          "exp": "When the upamey is identified with the upaman, the figure is Rupak alankar.",
+          "exp_hi": "उपमेय पर उपमान का अभेद आरोप होने पर रूपक अलंकार होता है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "'राम की शक्ति पूजा' के रचयिता कौन हैं?",
+          "q_hi": "'राम की शक्ति पूजा' के रचयिता कौन हैं?",
+          "opts": [
+            "सूर्यकांत त्रिपाठी 'निराला'",
+            "महादेवी वर्मा",
+            "सुमित्रानंदन पंत",
+            "जयशंकर प्रसाद"
+          ],
+          "opts_hi": [
+            "सूर्यकांत त्रिपाठी 'निराला'",
+            "महादेवी वर्मा",
+            "सुमित्रानंदन पंत",
+            "जयशंकर प्रसाद"
+          ],
+          "ans": 0,
+          "subject": "General Hindi",
+          "exp": "'राम की शक्ति पूजा' is by the Chhayavadi poet Suryakant Tripathi 'Nirala'.",
+          "exp_hi": "'राम की शक्ति पूजा' छायावादी कवि सूर्यकांत त्रिपाठी 'निराला' की रचना है।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "'सूर्योदय' शब्द का सही संधि-विच्छेद कौन-सा है?",
+          "q_hi": "'सूर्योदय' शब्द का सही संधि-विच्छेद कौन-सा है?",
+          "opts": [
+            "सूर + योदय",
+            "सूर्य + ओदय",
+            "सूर्य + उदय",
+            "सूर्यो + दय"
+          ],
+          "opts_hi": [
+            "सूर + योदय",
+            "सूर्य + ओदय",
+            "सूर्य + उदय",
+            "सूर्यो + दय"
+          ],
+          "ans": 2,
+          "subject": "General Hindi",
+          "exp": "अ + उ = ओ (Guna sandhi), so सूर्य + उदय = सूर्योदय.",
+          "exp_hi": "अ + उ मिलकर 'ओ' बनता है (गुण संधि), इसलिए सूर्य + उदय = सूर्योदय।",
+          "difficulty": "Medium"
+        },
+        {
+          "q": "'पीपर पात सरिस मन डोला' – इस पंक्ति में 'सरिस' वाचक शब्द के प्रयोग से किस अलंकार का बोध होता है?",
+          "q_hi": "'पीपर पात सरिस मन डोला' – इस पंक्ति में 'सरिस' वाचक शब्द के प्रयोग से किस अलंकार का बोध होता है?",
+          "opts": [
+            "अतिशयोक्ति",
+            "अनुप्रास",
+            "उपमा",
+            "रूपक"
+          ],
+          "opts_hi": [
+            "अतिशयोक्ति",
+            "अनुप्रास",
+            "उपमा",
+            "रूपक"
+          ],
+          "ans": 2,
+          "subject": "General Hindi",
+          "exp": "The upamey (mind) is compared with the upaman (peepal leaf) using the word 'सरिस', so it is Upama alankar.",
+          "exp_hi": "उपमेय (मन) की उपमान (पीपल का पत्ता) से वाचक शब्द 'सरिस' के साथ समानता बताई गई है, इसलिए उपमा अलंकार है।",
+          "difficulty": "Easy"
         }
       ]
     },
