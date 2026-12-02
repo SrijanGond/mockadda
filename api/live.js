@@ -1,8 +1,12 @@
 // One serverless function for the whole live test. DB: Turso (free). No SMS/OTP needed.
-const { createClient } = require('@libsql/client/web');
 const crypto = require('crypto');
-const db = createClient({ url: process.env.TURSO_URL, authToken: process.env.TURSO_TOKEN });
-const SECRET = process.env.LIVE_SECRET;
+const SECRET = process.env.LIVE_SECRET || 'missing';
+let _db;
+const getDb = () => {            // created lazily so a config mistake shows a message instead of a crash
+  if (!_db) { const { createClient } = require('@libsql/client/web'); _db = createClient({ url: (process.env.TURSO_URL || '').trim(), authToken: (process.env.TURSO_TOKEN || '').trim() }); }
+  return _db;
+};
+const db = { execute: (x) => getDb().execute(x), batch: (a, m) => getDb().batch(a, m) };
 const h = (s) => crypto.createHmac('sha256', SECRET).update(s).digest('base64url');
 const sign = (p) => { const b = Buffer.from(JSON.stringify(p)).toString('base64url'); return b + '.' + h(b); };
 const verify = (t) => { const [b, s] = (t || '').split('.'); if (!b || s !== h(b)) return null; const p = JSON.parse(Buffer.from(b, 'base64url')); return p.exp > Date.now() ? p : null; };
@@ -16,6 +20,11 @@ const SCHEMA = [
  'create table if not exists results(test_id text,phone text,name text,score real,correct int,wrong int,time_sec int,submitted_at int,primary key(test_id,phone))'];
 
 module.exports = async (req, res) => {
+  if (req.method === 'GET') {       // open /api/live in the browser to check setup
+    const e = process.env, ok = (v) => (v ? 'OK' : 'MISSING');
+    let pkg = 'OK'; try { require.resolve('@libsql/client/web'); } catch (x) { pkg = 'NOT INSTALLED - check package.json'; }
+    return res.status(200).json({ TURSO_URL: ok(e.TURSO_URL) + (e.TURSO_URL && !/^https?:\/\//.test(e.TURSO_URL.trim()) ? ' - must start with https://' : ''), TURSO_TOKEN: ok(e.TURSO_TOKEN), LIVE_SECRET: ok(e.LIVE_SECRET), ADMIN_KEY: ok(e.ADMIN_KEY), libsql_package: pkg });
+  }
   try {
     const b = req.body || {}, a = b.action;
     const user = verify((req.headers.authorization || '').replace('Bearer ', ''));
@@ -62,5 +71,5 @@ module.exports = async (req, res) => {
       return res.json({ score, correct: c, wrong: w, total: key.length, rank, key });
     }
     res.status(400).json({ error: 'Unknown action' });
-  } catch (e) { console.error(e); res.status(500).json({ error: 'Server error' }); }
+  } catch (e) { console.error(e); res.status(500).json({ error: 'Server error: ' + String(e.message || e).slice(0, 200) }); }
 };
