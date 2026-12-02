@@ -1661,6 +1661,24 @@ function homeScreen(){
   });
   hi.appendChild(stats);heroInner.appendChild(hi);hero.appendChild(heroInner);root.appendChild(hero);
 
+  // Live test banner: appears only when a live test is coming up, running, or ended in the last 24 hours
+  const liveWrap=el('div',{css:'padding:14px 20px 0;max-width:800px;margin:0 auto;display:none;'});
+  root.appendChild(liveWrap);
+  fetch('/api/live',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'current'})})
+    .then(r=>r.json()).then(c=>{
+      const t=c&&c.test; if(!t) return;
+      const st=+new Date(t.starts_at),en=+new Date(t.ends_at),now=c.now;
+      let tag,sub,bg;
+      if(now<st){ if(st-now>36*36e5) return; tag='📝 LIVE TEST TODAY';sub='Starts '+new Date(st).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short'})+' · Tap to see details';bg='linear-gradient(135deg,#7c3aed,#4f46e5)'; }
+      else if(now<=en){ tag='🔴 LIVE NOW — Join the test';sub='Everyone takes it together · result & ranking right after you submit';bg='linear-gradient(135deg,#dc2626,#f97316)'; }
+      else if(now-en<24*36e5){ tag='🏆 Live test result & ranking';sub='See the leaderboard';bg='linear-gradient(135deg,#0ea5e9,#0284c7)'; }
+      else return;
+      const card=el('div',{css:'cursor:pointer;border-radius:14px;padding:14px 16px;color:#fff;background:'+bg+';box-shadow:0 6px 18px rgba(0,0,0,0.18);',onClick:()=>{location.href='/live/';}},[
+        el('div',{css:'font-family:Syne,sans-serif;font-weight:800;font-size:15px;',text:tag}),
+        el('div',{css:'font-size:12px;opacity:0.95;margin-top:3px;',text:t.title+' — '+sub})]);
+      liveWrap.appendChild(card);liveWrap.style.display='block';
+    }).catch(()=>{});
+
   // Quick-launch cards — placed right after the hero so students see them without scrolling
   const quickWrap=el('div',{css:'padding:16px 20px 4px;max-width:800px;margin:0 auto;'});
   const quickGrid=el('div',{class:'quick-grid'});
