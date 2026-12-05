@@ -1,0 +1,855 @@
+{
+ "tests": [
+  {
+   "id": "uptet_p1_1",
+   "title": "UPTET Paper 1 Practice Set 1 (Classes 1-5)",
+   "duration": 60,
+   "difficulty": "Medium",
+   "questionCount": 50,
+   "correctMarks": 1,
+   "negativeMarks": 0,
+   "questions": [
+    {
+     "q": "The concept of the 'Zone of Proximal Development' was given by:",
+     "opts": [
+      "Vygotsky",
+      "Piaget",
+      "Skinner",
+      "Bruner"
+     ],
+     "ans": 0,
+     "exp_en": "ZPD is the gap between what a child can do alone and what they can do with guidance. It is Vygotsky's idea.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "'समीपस्थ विकास का क्षेत्र' (ZPD) की अवधारणा किसने दी?",
+     "opts_hi": [
+      "वाइगोत्स्की",
+      "पियाजे",
+      "स्किनर",
+      "ब्रूनर"
+     ],
+     "exp_hi": "ZPD वह अंतर है जो बच्चा अकेले कर सकता है और मार्गदर्शन से कर सकता है। यह वाइगोत्स्की की अवधारणा है।"
+    },
+    {
+     "q": "According to Piaget, a child aged 7 to 11 years is in the ______ stage.",
+     "opts": [
+      "Formal operational",
+      "Concrete operational",
+      "Sensorimotor",
+      "Pre-operational"
+     ],
+     "ans": 1,
+     "exp_en": "Piaget's four stages: sensorimotor (0-2), pre-operational (2-7), concrete operational (7-11), formal operational (11+).",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "पियाजे के अनुसार 7 से 11 वर्ष का बच्चा ______ अवस्था में होता है।",
+     "opts_hi": [
+      "अमूर्त संक्रियात्मक",
+      "मूर्त संक्रियात्मक",
+      "संवेदी-गामक",
+      "पूर्व-संक्रियात्मक"
+     ],
+     "exp_hi": "पियाजे की चार अवस्थाएँ: संवेदी-गामक (0-2), पूर्व-संक्रियात्मक (2-7), मूर्त संक्रियात्मक (7-11), अमूर्त संक्रियात्मक (11+)।"
+    },
+    {
+     "q": "Kohlberg's theory is related to:",
+     "opts": [
+      "Language development",
+      "Emotional development",
+      "Moral development",
+      "Cognitive development"
+     ],
+     "ans": 2,
+     "exp_en": "Kohlberg proposed three levels of moral development: pre-conventional, conventional and post-conventional.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "कोहलबर्ग का सिद्धांत किससे संबंधित है?",
+     "opts_hi": [
+      "भाषा विकास",
+      "संवेगात्मक विकास",
+      "नैतिक विकास",
+      "संज्ञानात्मक विकास"
+     ],
+     "exp_hi": "कोहलबर्ग ने नैतिक विकास के तीन स्तर बताए: पूर्व-परंपरागत, परंपरागत और उत्तर-परंपरागत।"
+    },
+    {
+     "q": "The theory of Multiple Intelligences was proposed by:",
+     "opts": [
+      "Spearman",
+      "Thurstone",
+      "Binet",
+      "Howard Gardner"
+     ],
+     "ans": 3,
+     "exp_en": "Howard Gardner (1983) proposed multiple intelligences such as linguistic, logical-mathematical, spatial and musical.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "बहु-बुद्धि सिद्धांत किसने प्रतिपादित किया?",
+     "opts_hi": [
+      "स्पीयरमैन",
+      "थर्स्टन",
+      "बिने",
+      "हॉवर्ड गार्डनर"
+     ],
+     "exp_hi": "हॉवर्ड गार्डनर (1983) ने भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक आदि बहु-बुद्धियाँ बताईं।"
+    },
+    {
+     "q": "The theory of 'Trial and Error' learning was given by:",
+     "opts": [
+      "Thorndike",
+      "Pavlov",
+      "Kohler",
+      "Bandura"
+     ],
+     "ans": 0,
+     "exp_en": "Thorndike experimented with a cat in a puzzle box and gave the Law of Effect, Law of Exercise and Law of Readiness.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "'प्रयास और त्रुटि' द्वारा सीखने का सिद्धांत किसने दिया?",
+     "opts_hi": [
+      "थॉर्नडाइक",
+      "पावलोव",
+      "कोहलर",
+      "बंडूरा"
+     ],
+     "exp_hi": "थॉर्नडाइक ने पहेली-पिंजरे में बिल्ली पर प्रयोग किया और प्रभाव, अभ्यास व तत्परता के नियम दिए।"
+    },
+    {
+     "q": "Dyslexia is a learning difficulty related to:",
+     "opts": [
+      "Walking",
+      "Reading",
+      "Writing numbers",
+      "Hearing"
+     ],
+     "ans": 1,
+     "exp_en": "Dyslexia is difficulty in reading and decoding words; dysgraphia relates to writing and dyscalculia to maths.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "डिस्लेक्सिया किस अधिगम कठिनाई से संबंधित है?",
+     "opts_hi": [
+      "चलने",
+      "पढ़ने",
+      "संख्याएँ लिखने",
+      "सुनने"
+     ],
+     "exp_hi": "डिस्लेक्सिया पढ़ने और शब्दों को पहचानने की कठिनाई है; डिसग्राफिया लेखन और डिस्कैलकुलिया गणित से जुड़ी है।"
+    },
+    {
+     "q": "Inclusive education means:",
+     "opts": [
+      "Separate schools for disabled children",
+      "Home schooling for all",
+      "Educating all children together irrespective of their abilities",
+      "Educating only gifted children"
+     ],
+     "ans": 2,
+     "exp_en": "Inclusive education brings children with diverse needs into the same classroom with appropriate support.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "समावेशी शिक्षा का अर्थ है:",
+     "opts_hi": [
+      "दिव्यांग बच्चों के लिए अलग विद्यालय",
+      "सभी के लिए घर पर शिक्षा",
+      "सभी बच्चों को उनकी क्षमताओं की परवाह किए बिना साथ पढ़ाना",
+      "केवल प्रतिभाशाली बच्चों को पढ़ाना"
+     ],
+     "exp_hi": "समावेशी शिक्षा में विविध आवश्यकताओं वाले बच्चे उचित सहयोग के साथ एक ही कक्षा में पढ़ते हैं।"
+    },
+    {
+     "q": "The Right to Education Act, 2009 provides free and compulsory education to children of the age group:",
+     "opts": [
+      "3 to 10 years",
+      "5 to 12 years",
+      "6 to 18 years",
+      "6 to 14 years"
+     ],
+     "ans": 3,
+     "exp_en": "The RTE Act 2009 (in force from 1 April 2010) covers children aged 6-14 under Article 21A.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "शिक्षा का अधिकार अधिनियम, 2009 किस आयु वर्ग के बच्चों को निःशुल्क एवं अनिवार्य शिक्षा देता है?",
+     "opts_hi": [
+      "3 से 10 वर्ष",
+      "5 से 12 वर्ष",
+      "6 से 18 वर्ष",
+      "6 से 14 वर्ष"
+     ],
+     "exp_hi": "RTE अधिनियम 2009 (1 अप्रैल 2010 से लागू) अनुच्छेद 21A के अंतर्गत 6-14 वर्ष के बच्चों को शामिल करता है।"
+    },
+    {
+     "q": "Formative assessment is carried out:",
+     "opts": [
+      "Continuously during the teaching-learning process",
+      "Only at the end of the year",
+      "Only before admission",
+      "Only through board exams"
+     ],
+     "ans": 0,
+     "exp_en": "Formative assessment gives ongoing feedback so that teaching can be improved while learning is still happening.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "रचनात्मक (formative) मूल्यांकन कब किया जाता है?",
+     "opts_hi": [
+      "शिक्षण-अधिगम प्रक्रिया के दौरान लगातार",
+      "केवल वर्ष के अंत में",
+      "केवल प्रवेश से पहले",
+      "केवल बोर्ड परीक्षा द्वारा"
+     ],
+     "exp_hi": "रचनात्मक मूल्यांकन सीखने के दौरान निरंतर प्रतिपुष्टि देता है जिससे शिक्षण में सुधार हो सके।"
+    },
+    {
+     "q": "According to Erikson, the main conflict in adolescence is:",
+     "opts": [
+      "Initiative vs Guilt",
+      "Identity vs Role confusion",
+      "Trust vs Mistrust",
+      "Industry vs Inferiority"
+     ],
+     "ans": 1,
+     "exp_en": "Erikson's fifth psychosocial stage (about 12-18 years) is Identity vs Role confusion.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "एरिक्सन के अनुसार किशोरावस्था का मुख्य द्वंद्व है:",
+     "opts_hi": [
+      "पहल बनाम अपराधबोध",
+      "पहचान बनाम भूमिका भ्रम",
+      "विश्वास बनाम अविश्वास",
+      "उद्यमिता बनाम हीनता"
+     ],
+     "exp_hi": "एरिक्सन की पाँचवीं मनोसामाजिक अवस्था (लगभग 12-18 वर्ष) पहचान बनाम भूमिका भ्रम है।"
+    },
+    {
+     "q": "'सूर्य' का पर्यायवाची शब्द है:",
+     "opts": [
+      "जलद",
+      "पवन",
+      "दिनकर",
+      "शशि"
+     ],
+     "ans": 2,
+     "exp_en": "दिनकर, भास्कर, दिवाकर, रवि - सूर्य के पर्याय हैं।",
+     "subject": "Hindi (Language I)"
+    },
+    {
+     "q": "'अंधकार' का विलोम शब्द है:",
+     "opts": [
+      "तम",
+      "रात्रि",
+      "छाया",
+      "प्रकाश"
+     ],
+     "ans": 3,
+     "exp_en": "अंधकार का विलोम प्रकाश है।",
+     "subject": "Hindi (Language I)"
+    },
+    {
+     "q": "'विद्यालय' शब्द में कौन-सी संधि है?",
+     "opts": [
+      "दीर्घ संधि",
+      "गुण संधि",
+      "यण संधि",
+      "वृद्धि संधि"
+     ],
+     "ans": 0,
+     "exp_en": "विद्या + आलय = विद्यालय (आ + आ = आ), यह दीर्घ स्वर संधि है।",
+     "subject": "Hindi (Language I)"
+    },
+    {
+     "q": "'को' विभक्ति चिह्न किस कारक का है?",
+     "opts": [
+      "अपादान कारक",
+      "कर्म कारक",
+      "कर्ता कारक",
+      "करण कारक"
+     ],
+     "ans": 1,
+     "exp_en": "'को' कर्म तथा संप्रदान दोनों का चिह्न है; 'राम ने रावण को मारा' में कर्म कारक है।",
+     "subject": "Hindi (Language I)"
+    },
+    {
+     "q": "'आँखों का तारा' मुहावरे का अर्थ है:",
+     "opts": [
+      "अंधा व्यक्ति",
+      "क्रोधित व्यक्ति",
+      "अत्यंत प्रिय",
+      "बहुत सुंदर"
+     ],
+     "ans": 2,
+     "exp_en": "'आँखों का तारा' का अर्थ अत्यंत प्यारा होता है।",
+     "subject": "Hindi (Language I)"
+    },
+    {
+     "q": "'कामायनी' के रचयिता कौन हैं?",
+     "opts": [
+      "सुमित्रानंदन पंत",
+      "महादेवी वर्मा",
+      "सूर्यकांत त्रिपाठी 'निराला'",
+      "जयशंकर प्रसाद"
+     ],
+     "ans": 3,
+     "exp_en": "कामायनी (1936) जयशंकर प्रसाद का प्रसिद्ध महाकाव्य है।",
+     "subject": "Hindi (Language I)"
+    },
+    {
+     "q": "'अपमान' शब्द में उपसर्ग है:",
+     "opts": [
+      "अप",
+      "अपम",
+      "मान",
+      "अ"
+     ],
+     "ans": 0,
+     "exp_en": "अप + मान = अपमान; यहाँ उपसर्ग 'अप' है।",
+     "subject": "Hindi (Language I)"
+    },
+    {
+     "q": "'नदी' शब्द का बहुवचन रूप है:",
+     "opts": [
+      "नदियों",
+      "नदियाँ",
+      "नदीयाँ",
+      "नदिया"
+     ],
+     "ans": 1,
+     "exp_en": "ईकारांत स्त्रीलिंग शब्द 'नदी' का बहुवचन 'नदियाँ' होता है।",
+     "subject": "Hindi (Language I)"
+    },
+    {
+     "q": "'गोदान' उपन्यास के लेखक कौन हैं?",
+     "opts": [
+      "यशपाल",
+      "फणीश्वरनाथ रेणु",
+      "प्रेमचंद",
+      "जैनेंद्र कुमार"
+     ],
+     "ans": 2,
+     "exp_en": "गोदान (1936) प्रेमचंद का प्रसिद्ध उपन्यास है।",
+     "subject": "Hindi (Language I)"
+    },
+    {
+     "q": "हिंदी भाषा की लिपि कौन-सी है?",
+     "opts": [
+      "ब्राह्मी",
+      "गुरुमुखी",
+      "रोमन",
+      "देवनागरी"
+     ],
+     "ans": 3,
+     "exp_en": "हिंदी देवनागरी लिपि में लिखी जाती है।",
+     "subject": "Hindi (Language I)"
+    },
+    {
+     "q": "Choose the synonym of 'Rapid'.",
+     "opts": [
+      "Quick",
+      "Slow",
+      "Weak",
+      "Silent"
+     ],
+     "ans": 0,
+     "exp_en": "'Rapid' means fast, so 'Quick' is the synonym.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Choose the antonym of 'Ancient'.",
+     "opts": [
+      "Antique",
+      "Modern",
+      "Old",
+      "Historic"
+     ],
+     "ans": 1,
+     "exp_en": "Ancient means very old; its opposite is modern.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "She ______ to school every day.",
+     "opts": [
+      "going",
+      "gone",
+      "goes",
+      "go"
+     ],
+     "ans": 2,
+     "exp_en": "A singular third-person subject takes 'goes' in the simple present.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "What is the plural of 'child'?",
+     "opts": [
+      "childs",
+      "childes",
+      "childrens",
+      "children"
+     ],
+     "ans": 3,
+     "exp_en": "'Child' has an irregular plural: children.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Fill in the blank: He waited for ______ hour.",
+     "opts": [
+      "an",
+      "a",
+      "the",
+      "no article"
+     ],
+     "ans": 0,
+     "exp_en": "'Hour' begins with a vowel sound, so 'an' is used.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "What is the past tense of 'write'?",
+     "opts": [
+      "writes",
+      "wrote",
+      "written",
+      "writed"
+     ],
+     "ans": 1,
+     "exp_en": "write - wrote - written.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "The idiom 'a piece of cake' means:",
+     "opts": [
+      "a small gift",
+      "a difficult task",
+      "something very easy",
+      "a sweet dish"
+     ],
+     "ans": 2,
+     "exp_en": "'A piece of cake' means a task that is very easy.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "The book is ______ the table.",
+     "opts": [
+      "at",
+      "by",
+      "to",
+      "on"
+     ],
+     "ans": 3,
+     "exp_en": "'On' shows position on a surface.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Choose the correctly spelt word.",
+     "opts": [
+      "Necessary",
+      "Neccessary",
+      "Necesary",
+      "Necessery"
+     ],
+     "ans": 0,
+     "exp_en": "The correct spelling is N-e-c-e-s-s-a-r-y.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Change into passive voice: 'The teacher praised the student.'",
+     "opts": [
+      "The teacher was praised by the student.",
+      "The student was praised by the teacher.",
+      "The student is praised by the teacher.",
+      "The student has praised the teacher."
+     ],
+     "ans": 1,
+     "exp_en": "Simple past active becomes 'was/were + past participle' in passive voice.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "What is 25% of 480?",
+     "opts": [
+      "125",
+      "140",
+      "120",
+      "100"
+     ],
+     "ans": 2,
+     "exp_en": "25% = 1/4, and 480 / 4 = 120.",
+     "subject": "Mathematics",
+     "q_hi": "480 का 25% कितना होता है?",
+     "opts_hi": [
+      "125",
+      "140",
+      "120",
+      "100"
+     ],
+     "exp_hi": "25% = 1/4, and 480 / 4 = 120."
+    },
+    {
+     "q": "What is the LCM of 12 and 18?",
+     "opts": [
+      "6",
+      "72",
+      "54",
+      "36"
+     ],
+     "ans": 3,
+     "exp_en": "12 = 2^2 x 3, 18 = 2 x 3^2, so LCM = 2^2 x 3^2 = 36.",
+     "subject": "Mathematics",
+     "q_hi": "12 और 18 का ल.स.प. (LCM) क्या है?",
+     "opts_hi": [
+      "6",
+      "72",
+      "54",
+      "36"
+     ],
+     "exp_hi": "12 = 2^2 x 3, 18 = 2 x 3^2, so LCM = 2^2 x 3^2 = 36."
+    },
+    {
+     "q": "3/4 + 1/8 = ?",
+     "opts": [
+      "7/8",
+      "4/12",
+      "1/2",
+      "5/8"
+     ],
+     "ans": 0,
+     "exp_en": "3/4 = 6/8, so 6/8 + 1/8 = 7/8.",
+     "subject": "Mathematics",
+     "q_hi": "3/4 + 1/8 = ?",
+     "opts_hi": [
+      "7/8",
+      "4/12",
+      "1/2",
+      "5/8"
+     ],
+     "exp_hi": "3/4 = 6/8, so 6/8 + 1/8 = 7/8."
+    },
+    {
+     "q": "Area of a rectangle of length 12 cm and breadth 5 cm is:",
+     "opts": [
+      "120 cm²",
+      "60 cm²",
+      "34 cm²",
+      "17 cm²"
+     ],
+     "ans": 1,
+     "exp_en": "Area = length x breadth = 12 x 5 = 60 cm².",
+     "subject": "Mathematics",
+     "q_hi": "लंबाई 12 सेमी और चौड़ाई 5 सेमी वाले आयत का क्षेत्रफल है:",
+     "opts_hi": [
+      "120 cm²",
+      "60 cm²",
+      "34 cm²",
+      "17 cm²"
+     ],
+     "exp_hi": "Area = length x breadth = 12 x 5 = 60 cm²."
+    },
+    {
+     "q": "What is the HCF of 24 and 36?",
+     "opts": [
+      "8",
+      "72",
+      "12",
+      "6"
+     ],
+     "ans": 2,
+     "exp_en": "Common factors of 24 and 36: 1, 2, 3, 4, 6, 12. The highest is 12.",
+     "subject": "Mathematics",
+     "q_hi": "24 और 36 का म.स.प. (HCF) क्या है?",
+     "opts_hi": [
+      "8",
+      "72",
+      "12",
+      "6"
+     ],
+     "exp_hi": "Common factors of 24 and 36: 1, 2, 3, 4, 6, 12. The highest is 12."
+    },
+    {
+     "q": "Simplify: 15 x 4 - 10 / 2",
+     "opts": [
+      "25",
+      "50",
+      "60",
+      "55"
+     ],
+     "ans": 3,
+     "exp_en": "By BODMAS: 60 - 5 = 55.",
+     "subject": "Mathematics",
+     "q_hi": "सरल कीजिए: 15 x 4 - 10 / 2",
+     "opts_hi": [
+      "25",
+      "50",
+      "60",
+      "55"
+     ],
+     "exp_hi": "By BODMAS: 60 - 5 = 55."
+    },
+    {
+     "q": "The perimeter of a square of side 9 cm is:",
+     "opts": [
+      "36 cm",
+      "18 cm",
+      "81 cm",
+      "27 cm"
+     ],
+     "ans": 0,
+     "exp_en": "Perimeter = 4 x side = 4 x 9 = 36 cm.",
+     "subject": "Mathematics",
+     "q_hi": "भुजा 9 सेमी वाले वर्ग का परिमाप है:",
+     "opts_hi": [
+      "36 cm",
+      "18 cm",
+      "81 cm",
+      "27 cm"
+     ],
+     "exp_hi": "Perimeter = 4 x side = 4 x 9 = 36 cm."
+    },
+    {
+     "q": "Which is the greatest fraction?",
+     "opts": [
+      "1/2",
+      "4/5",
+      "3/5",
+      "2/3"
+     ],
+     "ans": 1,
+     "exp_en": "In decimals: 0.8, 0.6, 0.67 and 0.5, so 4/5 is the greatest.",
+     "subject": "Mathematics",
+     "q_hi": "सबसे बड़ी भिन्न कौन-सी है?",
+     "opts_hi": [
+      "1/2",
+      "4/5",
+      "3/5",
+      "2/3"
+     ],
+     "exp_hi": "In decimals: 0.8, 0.6, 0.67 and 0.5, so 4/5 is the greatest."
+    },
+    {
+     "q": "A car covers 60 km in 2 hours. Its speed is:",
+     "opts": [
+      "20 km/h",
+      "62 km/h",
+      "30 km/h",
+      "120 km/h"
+     ],
+     "ans": 2,
+     "exp_en": "Speed = distance / time = 60 / 2 = 30 km/h.",
+     "subject": "Mathematics",
+     "q_hi": "एक कार 2 घंटे में 60 किमी चलती है। उसकी चाल है:",
+     "opts_hi": [
+      "20 km/h",
+      "62 km/h",
+      "30 km/h",
+      "120 km/h"
+     ],
+     "exp_hi": "Speed = distance / time = 60 / 2 = 30 km/h."
+    },
+    {
+     "q": "The sum of the angles of a triangle is:",
+     "opts": [
+      "90°",
+      "270°",
+      "360°",
+      "180°"
+     ],
+     "ans": 3,
+     "exp_en": "The interior angles of any triangle add up to 180°.",
+     "subject": "Mathematics",
+     "q_hi": "त्रिभुज के तीनों कोणों का योग होता है:",
+     "opts_hi": [
+      "90°",
+      "270°",
+      "360°",
+      "180°"
+     ],
+     "exp_hi": "The interior angles of any triangle add up to 180°."
+    },
+    {
+     "q": "The process by which green plants make their food is called:",
+     "opts": [
+      "Photosynthesis",
+      "Respiration",
+      "Transpiration",
+      "Digestion"
+     ],
+     "ans": 0,
+     "exp_en": "Plants use sunlight, water and carbon dioxide to make glucose; this is photosynthesis.",
+     "subject": "Environmental Studies",
+     "q_hi": "हरे पौधे जिस प्रक्रिया से अपना भोजन बनाते हैं उसे कहते हैं:",
+     "opts_hi": [
+      "प्रकाश संश्लेषण",
+      "श्वसन",
+      "वाष्पोत्सर्जन",
+      "पाचन"
+     ],
+     "exp_hi": "पौधे सूर्य के प्रकाश, जल और कार्बन डाइऑक्साइड से ग्लूकोज बनाते हैं; यही प्रकाश संश्लेषण है।"
+    },
+    {
+     "q": "Which gas do we inhale for respiration?",
+     "opts": [
+      "Hydrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen"
+     ],
+     "ans": 1,
+     "exp_en": "We inhale oxygen and exhale carbon dioxide.",
+     "subject": "Environmental Studies",
+     "q_hi": "श्वसन के लिए हम कौन-सी गैस अंदर लेते हैं?",
+     "opts_hi": [
+      "हाइड्रोजन",
+      "ऑक्सीजन",
+      "कार्बन डाइऑक्साइड",
+      "नाइट्रोजन"
+     ],
+     "exp_hi": "हम ऑक्सीजन अंदर लेते हैं और कार्बन डाइऑक्साइड बाहर छोड़ते हैं।"
+    },
+    {
+     "q": "Which of the following is a renewable source of energy?",
+     "opts": [
+      "Petroleum",
+      "Natural gas",
+      "Solar energy",
+      "Coal"
+     ],
+     "ans": 2,
+     "exp_en": "Solar energy is renewable; coal, petroleum and natural gas are fossil fuels.",
+     "subject": "Environmental Studies",
+     "q_hi": "निम्नलिखित में से कौन नवीकरणीय ऊर्जा स्रोत है?",
+     "opts_hi": [
+      "पेट्रोलियम",
+      "प्राकृतिक गैस",
+      "सौर ऊर्जा",
+      "कोयला"
+     ],
+     "exp_hi": "सौर ऊर्जा नवीकरणीय है; कोयला, पेट्रोलियम और प्राकृतिक गैस जीवाश्म ईंधन हैं।"
+    },
+    {
+     "q": "Which is the largest planet of the Solar System?",
+     "opts": [
+      "Saturn",
+      "Earth",
+      "Neptune",
+      "Jupiter"
+     ],
+     "ans": 3,
+     "exp_en": "Jupiter is the largest planet of the Solar System.",
+     "subject": "Environmental Studies",
+     "q_hi": "सौरमंडल का सबसे बड़ा ग्रह कौन-सा है?",
+     "opts_hi": [
+      "शनि",
+      "पृथ्वी",
+      "वरुण",
+      "बृहस्पति"
+     ],
+     "exp_hi": "बृहस्पति सौरमंडल का सबसे बड़ा ग्रह है।"
+    },
+    {
+     "q": "Which organ is mainly used for breathing in humans?",
+     "opts": [
+      "Lungs",
+      "Heart",
+      "Kidney",
+      "Liver"
+     ],
+     "ans": 0,
+     "exp_en": "Lungs exchange oxygen and carbon dioxide with the blood.",
+     "subject": "Environmental Studies",
+     "q_hi": "मनुष्य में श्वसन के लिए मुख्यतः कौन-सा अंग उपयोग होता है?",
+     "opts_hi": [
+      "फेफड़े",
+      "हृदय",
+      "गुर्दा",
+      "यकृत"
+     ],
+     "exp_hi": "फेफड़े रक्त के साथ ऑक्सीजन और कार्बन डाइऑक्साइड का आदान-प्रदान करते हैं।"
+    },
+    {
+     "q": "Which of these is a rich source of Vitamin C?",
+     "opts": [
+      "Wheat flour",
+      "Orange",
+      "Rice",
+      "Butter"
+     ],
+     "ans": 1,
+     "exp_en": "Citrus fruits like orange, lemon and amla are rich in Vitamin C.",
+     "subject": "Environmental Studies",
+     "q_hi": "इनमें से विटामिन C का समृद्ध स्रोत कौन-सा है?",
+     "opts_hi": [
+      "गेहूँ का आटा",
+      "संतरा",
+      "चावल",
+      "मक्खन"
+     ],
+     "exp_hi": "संतरा, नींबू और आँवला जैसे फल विटामिन C से भरपूर होते हैं।"
+    },
+    {
+     "q": "The conversion of water vapour into water droplets is called:",
+     "opts": [
+      "Melting",
+      "Sublimation",
+      "Condensation",
+      "Evaporation"
+     ],
+     "ans": 2,
+     "exp_en": "Condensation is when vapour cools and turns into liquid droplets, forming clouds.",
+     "subject": "Environmental Studies",
+     "q_hi": "जलवाष्प का जल की बूँदों में बदलना कहलाता है:",
+     "opts_hi": [
+      "गलन",
+      "उर्ध्वपातन",
+      "संघनन",
+      "वाष्पीकरण"
+     ],
+     "exp_hi": "संघनन में वाष्प ठंडी होकर तरल बूँदों में बदलती है, जिससे बादल बनते हैं।"
+    },
+    {
+     "q": "Which gas is mainly responsible for global warming?",
+     "opts": [
+      "Oxygen",
+      "Nitrogen",
+      "Helium",
+      "Carbon dioxide"
+     ],
+     "ans": 3,
+     "exp_en": "Carbon dioxide is the major greenhouse gas from human activities.",
+     "subject": "Environmental Studies",
+     "q_hi": "ग्लोबल वार्मिंग के लिए मुख्यतः कौन-सी गैस उत्तरदायी है?",
+     "opts_hi": [
+      "ऑक्सीजन",
+      "नाइट्रोजन",
+      "हीलियम",
+      "कार्बन डाइऑक्साइड"
+     ],
+     "exp_hi": "कार्बन डाइऑक्साइड मानवीय गतिविधियों से निकलने वाली प्रमुख ग्रीनहाउस गैस है।"
+    },
+    {
+     "q": "The national animal of India is:",
+     "opts": [
+      "Tiger",
+      "Lion",
+      "Elephant",
+      "Leopard"
+     ],
+     "ans": 0,
+     "exp_en": "The Bengal tiger is India's national animal.",
+     "subject": "Environmental Studies",
+     "q_hi": "भारत का राष्ट्रीय पशु है:",
+     "opts_hi": [
+      "बाघ",
+      "शेर",
+      "हाथी",
+      "तेंदुआ"
+     ],
+     "exp_hi": "बंगाल टाइगर भारत का राष्ट्रीय पशु है।"
+    },
+    {
+     "q": "The river Ganga originates from:",
+     "opts": [
+      "Nashik",
+      "Gangotri Glacier",
+      "Yamunotri",
+      "Amarkantak"
+     ],
+     "ans": 1,
+     "exp_en": "The Ganga begins as the Bhagirathi at Gangotri Glacier in Uttarakhand.",
+     "subject": "Environmental Studies",
+     "q_hi": "गंगा नदी का उद्गम स्थल है:",
+     "opts_hi": [
+      "नासिक",
+      "गंगोत्री हिमनद",
+      "यमुनोत्री",
+      "अमरकंटक"
+     ],
+     "exp_hi": "गंगा उत्तराखंड में गंगोत्री हिमनद से भागीरथी के रूप में निकलती है।"
+    }
+   ]
+  }
+ ]
+}
