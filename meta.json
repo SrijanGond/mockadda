@@ -573,6 +573,21 @@
           }
         ]
       },
+      "uptet": {
+        "name": "UPTET",
+        "fullname": "Uttar Pradesh Teacher Eligibility Test (Paper 1 & Paper 2)",
+        "tests": [
+          {
+            "id": "uptet_p1_1",
+            "title": "UPTET Paper 1 Practice Set 1 (Classes 1-5)",
+            "duration": 60,
+            "difficulty": "Medium",
+            "questionCount": 50,
+            "correctMarks": 1,
+            "negativeMarks": 0
+          }
+        ]
+      },
       "bpsc_tre": {
         "name": "BPSC TRE 4.0",
         "fullname": "Bihar Public Service Commission Teacher Recruitment Examination 4.0 (Prelims)",
