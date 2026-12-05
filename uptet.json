@@ -3,851 +3,2771 @@
   {
    "id": "uptet_p1_1",
    "title": "UPTET Paper 1 Practice Set 1 (Classes 1-5)",
-   "duration": 60,
+   "duration": 150,
    "difficulty": "Medium",
-   "questionCount": 50,
+   "questionCount": 150,
    "correctMarks": 1,
    "negativeMarks": 0,
    "questions": [
     {
-     "q": "The concept of the 'Zone of Proximal Development' was given by:",
+     "q": "Which of the following is an inborn, unlearned tendency that drives an organism towards a goal, according to McDougall?",
      "opts": [
-      "Vygotsky",
-      "Piaget",
+      "Instinct",
+      "Habit",
+      "Attitude",
+      "Interest"
+     ],
+     "ans": 0,
+     "exp_en": "William McDougall explained behaviour through instincts, which are inborn tendencies that energise an organism towards a goal. Habits, attitudes and interests are learned.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "मैकडूगल के अनुसार निम्नलिखित में से कौन-सी जन्मजात, अर्जित न की गई प्रवृत्ति है जो प्राणी को लक्ष्य की ओर प्रेरित करती है?",
+     "opts_hi": [
+      "मूल प्रवृत्ति",
+      "आदत",
+      "अभिवृत्ति",
+      "रुचि"
+     ],
+     "exp_hi": "विलियम मैकडूगल ने व्यवहार की व्याख्या मूल प्रवृत्तियों से की, जो जन्मजात होती हैं और प्राणी को लक्ष्य की ओर प्रेरित करती हैं। आदत, अभिवृत्ति और रुचि सीखी जाती हैं।"
+    },
+    {
+     "q": "A person's responses to inkblot cards reveal hidden aspects of personality. Which test is based on this principle?",
+     "opts": [
+      "Thematic Apperception Test",
+      "Rorschach Test",
+      "Children's Apperception Test",
+      "Sentence Completion Test"
+     ],
+     "ans": 1,
+     "exp_en": "The Rorschach Inkblot Test is a projective test in which responses to ambiguous inkblots are interpreted to understand personality. TAT and CAT use pictures, not inkblots.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "स्याही के धब्बों वाले कार्डों पर व्यक्ति की प्रतिक्रियाएँ उसके व्यक्तित्व के छिपे पक्षों को प्रकट करती हैं। यह सिद्धांत किस परीक्षण पर आधारित है?",
+     "opts_hi": [
+      "थीमैटिक एपरसेप्शन टेस्ट",
+      "रोर्शा परीक्षण",
+      "चिल्ड्रन्स एपरसेप्शन टेस्ट",
+      "वाक्य पूर्ति परीक्षण"
+     ],
+     "exp_hi": "रोर्शा स्याही-धब्बा परीक्षण एक प्रक्षेपी परीक्षण है, जिसमें अस्पष्ट धब्बों पर दी गई प्रतिक्रियाओं से व्यक्तित्व को समझा जाता है। TAT और CAT में चित्रों का प्रयोग होता है।"
+    },
+    {
+     "q": "Which of the following is NOT a characteristic of adolescence?",
+     "opts": [
+      "Rapid physical and sexual maturation",
+      "Search for identity",
+      "Development of abstract thinking",
+      "Complete dependence on parents for all decisions"
+     ],
+     "ans": 3,
+     "exp_en": "Adolescence is marked by rapid physical changes, a search for identity and growth of abstract thought. Adolescents seek independence, so complete dependence on parents is not a characteristic.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "निम्नलिखित में से कौन-सी किशोरावस्था की विशेषता नहीं है?",
+     "opts_hi": [
+      "तीव्र शारीरिक एवं यौन परिपक्वता",
+      "पहचान की खोज",
+      "अमूर्त चिंतन का विकास",
+      "सभी निर्णयों के लिए माता-पिता पर पूर्ण निर्भरता"
+     ],
+     "exp_hi": "किशोरावस्था में तीव्र शारीरिक परिवर्तन, पहचान की खोज और अमूर्त चिंतन का विकास होता है। किशोर स्वतंत्रता चाहते हैं, इसलिए माता-पिता पर पूर्ण निर्भरता इसकी विशेषता नहीं है।"
+    },
+    {
+     "q": "Wilhelm Wundt established the first psychological laboratory in 1879 at ______.",
+     "opts": [
+      "Vienna",
+      "Leipzig",
+      "London",
+      "Harvard"
+     ],
+     "ans": 1,
+     "exp_en": "Wundt founded the first experimental psychology laboratory at the University of Leipzig, Germany, in 1879, which is regarded as the beginning of psychology as a separate science.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "विल्हेम वुण्ट ने 1879 में ______ में पहली मनोवैज्ञानिक प्रयोगशाला स्थापित की।",
+     "opts_hi": [
+      "वियना",
+      "लीपज़िग",
+      "लंदन",
+      "हार्वर्ड"
+     ],
+     "exp_hi": "वुण्ट ने 1879 में जर्मनी के लीपज़िग विश्वविद्यालय में प्रथम प्रायोगिक मनोविज्ञान प्रयोगशाला स्थापित की, जिसे मनोविज्ञान के स्वतंत्र विज्ञान के रूप में आरंभ माना जाता है।"
+    },
+    {
+     "q": "A teacher draws the board work in bright coloured chalk and the students immediately notice it. Which factor of attention is mainly responsible?",
+     "opts": [
+      "Habit of the students",
+      "Intensity and colour of the stimulus",
+      "Past experience of the students",
+      "Fatigue of the students"
+     ],
+     "ans": 1,
+     "exp_en": "Bright colour and intensity are external (objective) factors that attract attention. The students' attention is drawn by the nature of the stimulus itself.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "एक शिक्षक श्यामपट पर चटख रंगीन चॉक से चित्र बनाता है और विद्यार्थी तुरंत उसकी ओर ध्यान देते हैं। ध्यान का कौन-सा कारक मुख्य रूप से उत्तरदायी है?",
+     "opts_hi": [
+      "विद्यार्थियों की आदत",
+      "उद्दीपक की तीव्रता एवं रंग",
+      "विद्यार्थियों का पूर्व अनुभव",
+      "विद्यार्थियों की थकान"
+     ],
+     "exp_hi": "चटख रंग और तीव्रता ध्यान आकर्षित करने वाले बाह्य (वस्तुगत) कारक हैं। विद्यार्थियों का ध्यान उद्दीपक की प्रकृति के कारण ही आकृष्ट होता है।"
+    },
+    {
+     "q": "A Class 3 student often sits silent and withdrawn after his parents' separation. What should the teacher do first?",
+     "opts": [
+      "Punish him for inattention",
+      "Talk to him kindly and try to understand his problem",
+      "Seat him at the back of the class",
+      "Ignore him until he improves"
+     ],
+     "ans": 1,
+     "exp_en": "Guidance and counselling begin with empathy and understanding the child's problem; punishment or neglect worsens emotional distress.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "कक्षा 3 का एक छात्र माता-पिता के अलग होने के बाद अक्सर चुप और अलग-थलग बैठा रहता है। शिक्षक को सबसे पहले क्या करना चाहिए?",
+     "opts_hi": [
+      "ध्यान न देने पर उसे दंडित करना",
+      "उससे स्नेहपूर्वक बात करके उसकी समस्या समझने का प्रयास करना",
+      "उसे कक्षा में पीछे बैठाना",
+      "सुधरने तक उसे अनदेखा करना"
+     ],
+     "exp_hi": "निर्देशन एवं परामर्श सहानुभूति और बच्चे की समस्या को समझने से शुरू होता है; दंड या उपेक्षा से तनाव बढ़ता है।"
+    },
+    {
+     "q": "A Class 2 child reads 'b' as 'd' and 'was' as 'saw', though he is otherwise intelligent. This difficulty is called:",
+     "opts": [
+      "Dyscalculia",
+      "Dysgraphia",
+      "Dyslexia",
+      "Dyspraxia"
+     ],
+     "ans": 2,
+     "exp_en": "Dyslexia is a specific learning disability in reading, involving letter reversals and decoding difficulty. Dyscalculia concerns mathematics, dysgraphia writing, dyspraxia motor coordination.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "कक्षा 2 का एक बच्चा 'b' को 'd' और 'was' को 'saw' पढ़ता है, जबकि वह अन्यथा बुद्धिमान है। इस कठिनाई को कहते हैं:",
+     "opts_hi": [
+      "डिस्कैल्कुलिया",
+      "डिस्ग्राफिया",
+      "डिस्लेक्सिया",
+      "डिस्प्रेक्सिया"
+     ],
+     "exp_hi": "डिस्लेक्सिया पढ़ने से संबंधित विशिष्ट अधिगम अक्षमता है। डिस्कैल्कुलिया गणित, डिस्ग्राफिया लेखन और डिस्प्रेक्सिया गामक समन्वय से संबंधित है।"
+    },
+    {
+     "q": "A teacher says, 'Learning is a response to a stimulus; we should study only observable behaviour.' Which school of psychology does this view represent, and who founded it?",
+     "opts": [
+      "Structuralism – Wundt",
+      "Behaviourism – J.B. Watson",
+      "Gestalt – Koffka",
+      "Psychoanalysis – Freud"
+     ],
+     "ans": 1,
+     "exp_en": "Behaviourism, founded by J.B. Watson, studies observable behaviour as stimulus-response.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "एक शिक्षक कहता है, 'अधिगम उद्दीपक के प्रति अनुक्रिया है; हमें केवल देखे जा सकने वाले व्यवहार का अध्ययन करना चाहिए।' यह किस मनोविज्ञान संप्रदाय का मत है और इसके संस्थापक कौन हैं?",
+     "opts_hi": [
+      "संरचनावाद – वुंट",
+      "व्यवहारवाद – जे.बी. वॉटसन",
+      "गेस्टाल्ट – कोफ्का",
+      "मनोविश्लेषणवाद – फ्रायड"
+     ],
+     "exp_hi": "व्यवहारवाद के संस्थापक जे.बी. वॉटसन हैं, जो देखे जा सकने वाले व्यवहार (उद्दीपक-अनुक्रिया) का अध्ययन करता है।"
+    },
+    {
+     "q": "Which of the following pairs is INCORRECT?",
+     "opts": [
+      "G. Stanley Hall – Child study movement",
+      "Comenius – Emphasis on learning through senses and 'Orbis Pictus'",
+      "Leta Hollingworth – Study of gifted children",
+      "Comenius – Founder of the Psychoanalytic school"
+     ],
+     "ans": 3,
+     "exp_en": "Psychoanalysis was founded by Sigmund Freud, not Comenius. The other pairs are correct.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "निम्नलिखित में कौन-सा युग्म असत्य है?",
+     "opts_hi": [
+      "जी. स्टैनली हॉल – बाल अध्ययन आंदोलन",
+      "कॉमेनियस – इंद्रियों द्वारा सीखने पर बल एवं 'ऑरबिस पिक्टस'",
+      "लेटा हॉलिंगवर्थ – प्रतिभाशाली बालकों का अध्ययन",
+      "कॉमेनियस – मनोविश्लेषण संप्रदाय के संस्थापक"
+     ],
+     "exp_hi": "मनोविश्लेषण के संस्थापक सिगमंड फ्रायड हैं, कॉमेनियस नहीं। अन्य युग्म सही हैं।"
+    },
+    {
+     "q": "If a constant number is added to every score in a distribution, which of the following will remain unchanged?",
+     "opts": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Standard deviation"
+     ],
+     "ans": 3,
+     "exp_en": "Adding a constant shifts mean, median and mode by that constant, but spread of scores does not change, so standard deviation stays the same.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "यदि किसी वितरण के प्रत्येक प्राप्तांक में एक अचर संख्या जोड़ दी जाए, तो निम्न में से क्या अपरिवर्तित रहेगा?",
+     "opts_hi": [
+      "माध्य",
+      "माध्यिका",
+      "बहुलक",
+      "मानक विचलन"
+     ],
+     "exp_hi": "अचर जोड़ने पर माध्य, माध्यिका और बहुलक उसी अचर से बढ़ जाते हैं, परंतु प्राप्तांकों का बिखराव नहीं बदलता, इसलिए मानक विचलन अपरिवर्तित रहता है।"
+    },
+    {
+     "q": "Which of the following statements about theories of intelligence is NOT correct?",
+     "opts": [
+      "Spearman proposed the two-factor theory of intelligence consisting of 'g' and 's' factors",
+      "Thurstone proposed that intelligence consists of several primary mental abilities",
+      "Guilford proposed the Structure of Intellect model with operations, contents and products",
+      "Cattell's fluid intelligence increases steadily with experience and education throughout life"
+     ],
+     "ans": 3,
+     "exp_en": "Crystallized intelligence grows with experience and education. Fluid intelligence depends on biological factors and tends to decline with age. The other statements are correct.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "बुद्धि के सिद्धांतों के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+     "opts_hi": [
+      "स्पीयरमैन ने बुद्धि का द्वि-कारक सिद्धांत दिया, जिसमें 'g' और 's' कारक होते हैं",
+      "थर्स्टन ने बताया कि बुद्धि कई प्राथमिक मानसिक योग्यताओं से मिलकर बनी है",
+      "गिलफोर्ड ने संक्रियाओं, विषयवस्तु और उत्पादों वाला बुद्धि-संरचना मॉडल दिया",
+      "कैटेल की तरल बुद्धि अनुभव और शिक्षा के साथ जीवन भर लगातार बढ़ती रहती है"
+     ],
+     "exp_hi": "मूर्त (क्रिस्टलीकृत) बुद्धि अनुभव और शिक्षा से बढ़ती है, जबकि तरल बुद्धि जैविक कारकों पर निर्भर होती है और उम्र के साथ घटती है। अन्य कथन सही हैं."
+    },
+    {
+     "q": "Which of the following is NOT a cause of forgetting?",
+     "opts": [
+      "Lack of use of learned material",
+      "Interference from other learning",
+      "Proper revision and rehearsal",
+      "Repression of unpleasant experiences"
+     ],
+     "ans": 2,
+     "exp_en": "Disuse, interference and repression are accepted explanations of forgetting. Revision and rehearsal help retention and so reduce forgetting.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "निम्नलिखित में से कौन-सा विस्मरण का कारण नहीं है?",
+     "opts_hi": [
+      "सीखी हुई सामग्री का उपयोग न होना",
+      "अन्य सीखने का व्यवधान",
+      "उचित पुनरावृत्ति और अभ्यास",
+      "अप्रिय अनुभवों का दमन"
+     ],
+     "exp_hi": "अनुपयोग, व्यवधान और दमन विस्मरण के कारण माने जाते हैं। पुनरावृत्ति और अभ्यास धारण में सहायक हैं, इसलिए वे विस्मरण का कारण नहीं हैं।"
+    },
+    {
+     "q": "The study of twins reared apart is mainly used to find the relative influence of:",
+     "opts": [
+      "Heredity and environment",
+      "Motivation and emotion",
+      "Attention and interest",
+      "Memory and imagination"
+     ],
+     "ans": 0,
+     "exp_en": "Identical twins share the same genes, so differences between twins reared apart are attributed to environment. This helps separate the effects of heredity and environment.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "अलग-अलग पाले गए जुड़वाँ बच्चों का अध्ययन मुख्यतः किसके सापेक्ष प्रभाव को जानने के लिए किया जाता है?",
+     "opts_hi": [
+      "वंशानुक्रम और वातावरण",
+      "अभिप्रेरणा और संवेग",
+      "ध्यान और रुचि",
+      "स्मृति और कल्पना"
+     ],
+     "exp_hi": "समरूप जुड़वाँ बच्चों के जीन समान होते हैं, इसलिए अलग पालन-पोषण में अंतर वातावरण के कारण माना जाता है। इससे वंशानुक्रम और वातावरण के प्रभाव को अलग करने में मदद मिलती है।"
+    },
+    {
+     "q": "A teacher gives a sticker every time a pupil completes homework, and the pupils begin to complete homework regularly. This is based on the principle of:",
+     "opts": [
+      "Insight learning of Kohler",
+      "Classical conditioning of Pavlov",
+      "Reinforcement of Skinner",
+      "Trial and error of Hull"
+     ],
+     "ans": 2,
+     "exp_en": "The sticker is a reward that strengthens the desired behaviour. This is positive reinforcement in Skinner's operant conditioning.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "एक शिक्षक गृहकार्य पूरा करने पर हर बार छात्र को स्टिकर देता है और छात्र नियमित रूप से गृहकार्य पूरा करने लगते हैं। यह किस सिद्धांत पर आधारित है?",
+     "opts_hi": [
+      "कोहलर का अंतर्दृष्टि अधिगम",
+      "पावलोव का शास्त्रीय अनुबंधन",
+      "स्किनर का पुनर्बलन",
+      "हल का प्रयास एवं त्रुटि"
+     ],
+     "exp_hi": "स्टिकर एक पुरस्कार है जो वांछित व्यवहार को मजबूत करता है। यह स्किनर के क्रियाप्रसूत अनुबंधन में सकारात्मक पुनर्बलन है।"
+    },
+    {
+     "q": "During a surprise test, a child's heart starts pounding and her palms sweat. She says she feels afraid because she is trembling. Which theory of emotion does this view support?",
+     "opts": [
+      "Cannon-Bard theory",
+      "James-Lange theory",
+      "Schachter-Singer two-factor theory",
+      "Lazarus cognitive appraisal theory"
+     ],
+     "ans": 1,
+     "exp_en": "The James-Lange theory holds that bodily changes come first and the emotion is the perception of those changes. Cannon-Bard says the bodily response and the emotional experience occur simultaneously.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "अचानक परीक्षा के दौरान एक बच्ची का दिल तेज़ धड़कने लगता है और हथेलियाँ पसीने से भीग जाती हैं। वह कहती है कि मैं काँप रही हूँ, इसलिए मुझे डर लग रहा है। यह दृष्टिकोण संवेग के किस सिद्धांत का समर्थन करता है?",
+     "opts_hi": [
+      "कैनन-बार्ड सिद्धांत",
+      "जेम्स-लैंग सिद्धांत",
+      "शैक्टर-सिंगर द्वि-कारक सिद्धांत",
+      "लाज़ारस का संज्ञानात्मक मूल्यांकन सिद्धांत"
+     ],
+     "exp_hi": "जेम्स-लैंग सिद्धांत के अनुसार पहले शारीरिक परिवर्तन होते हैं और संवेग उन परिवर्तनों का अनुभव है। कैनन-बार्ड के अनुसार शारीरिक प्रतिक्रिया और संवेगात्मक अनुभव एक साथ होते हैं।"
+    },
+    {
+     "q": "Which psychologist is associated with the frustration-aggression hypothesis (1939)?",
+     "opts": [
+      "Dollard and Miller",
       "Skinner",
-      "Bruner"
+      "Piaget",
+      "Kohler"
      ],
      "ans": 0,
-     "exp_en": "ZPD is the gap between what a child can do alone and what they can do with guidance. It is Vygotsky's idea.",
+     "exp_en": "The frustration-aggression hypothesis was proposed in 1939 by Dollard, Miller and their colleagues at Yale (Dollard, Doob, Miller, Mowrer and Sears). It states that aggression is a result of frustration.",
      "subject": "Child Development & Pedagogy",
-     "q_hi": "'समीपस्थ विकास का क्षेत्र' (ZPD) की अवधारणा किसने दी?",
+     "q_hi": "निराशा-आक्रामकता परिकल्पना (1939) किस मनोवैज्ञानिक/समूह से संबंधित है?",
      "opts_hi": [
-      "वाइगोत्स्की",
-      "पियाजे",
+      "डोलार्ड एवं मिलर",
       "स्किनर",
-      "ब्रूनर"
+      "पियाजे",
+      "कोहलर"
      ],
-     "exp_hi": "ZPD वह अंतर है जो बच्चा अकेले कर सकता है और मार्गदर्शन से कर सकता है। यह वाइगोत्स्की की अवधारणा है।"
+     "exp_hi": "निराशा-आक्रामकता परिकल्पना 1939 में येल के डोलार्ड, मिलर एवं उनके सहयोगियों ने दी। इसके अनुसार आक्रामकता निराशा का परिणाम होती है।"
     },
     {
-     "q": "According to Piaget, a child aged 7 to 11 years is in the ______ stage.",
+     "q": "Which of the following statements about individual differences is NOT correct?",
      "opts": [
-      "Formal operational",
-      "Concrete operational",
-      "Sensorimotor",
-      "Pre-operational"
-     ],
-     "ans": 1,
-     "exp_en": "Piaget's four stages: sensorimotor (0-2), pre-operational (2-7), concrete operational (7-11), formal operational (11+).",
-     "subject": "Child Development & Pedagogy",
-     "q_hi": "पियाजे के अनुसार 7 से 11 वर्ष का बच्चा ______ अवस्था में होता है।",
-     "opts_hi": [
-      "अमूर्त संक्रियात्मक",
-      "मूर्त संक्रियात्मक",
-      "संवेदी-गामक",
-      "पूर्व-संक्रियात्मक"
-     ],
-     "exp_hi": "पियाजे की चार अवस्थाएँ: संवेदी-गामक (0-2), पूर्व-संक्रियात्मक (2-7), मूर्त संक्रियात्मक (7-11), अमूर्त संक्रियात्मक (11+)।"
-    },
-    {
-     "q": "Kohlberg's theory is related to:",
-     "opts": [
-      "Language development",
-      "Emotional development",
-      "Moral development",
-      "Cognitive development"
+      "Individual differences are found in both boys and girls",
+      "Heredity and environment both cause individual differences",
+      "All children of the same age have the same abilities",
+      "Teachers should consider individual differences while teaching"
      ],
      "ans": 2,
-     "exp_en": "Kohlberg proposed three levels of moral development: pre-conventional, conventional and post-conventional.",
+     "exp_en": "Children of the same age differ in abilities, interests and personality. Hence the statement that they all have the same abilities is incorrect.",
      "subject": "Child Development & Pedagogy",
-     "q_hi": "कोहलबर्ग का सिद्धांत किससे संबंधित है?",
+     "q_hi": "वैयक्तिक भिन्नता के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
      "opts_hi": [
-      "भाषा विकास",
-      "संवेगात्मक विकास",
-      "नैतिक विकास",
-      "संज्ञानात्मक विकास"
+      "वैयक्तिक भिन्नताएँ बालक और बालिका दोनों में पाई जाती हैं",
+      "वंशानुक्रम और वातावरण दोनों वैयक्तिक भिन्नता के कारण हैं",
+      "एक ही आयु के सभी बालकों की योग्यताएँ समान होती हैं",
+      "शिक्षण में शिक्षक को वैयक्तिक भिन्नताओं का ध्यान रखना चाहिए"
      ],
-     "exp_hi": "कोहलबर्ग ने नैतिक विकास के तीन स्तर बताए: पूर्व-परंपरागत, परंपरागत और उत्तर-परंपरागत।"
+     "exp_hi": "एक ही आयु के बालकों में योग्यता, रुचि और व्यक्तित्व में भिन्नता होती है। अतः सभी में समान योग्यता का कथन गलत है।"
     },
     {
-     "q": "The theory of Multiple Intelligences was proposed by:",
+     "q": "The formula for Intelligence Quotient (IQ) is:",
      "opts": [
-      "Spearman",
-      "Thurstone",
-      "Binet",
-      "Howard Gardner"
-     ],
-     "ans": 3,
-     "exp_en": "Howard Gardner (1983) proposed multiple intelligences such as linguistic, logical-mathematical, spatial and musical.",
-     "subject": "Child Development & Pedagogy",
-     "q_hi": "बहु-बुद्धि सिद्धांत किसने प्रतिपादित किया?",
-     "opts_hi": [
-      "स्पीयरमैन",
-      "थर्स्टन",
-      "बिने",
-      "हॉवर्ड गार्डनर"
-     ],
-     "exp_hi": "हॉवर्ड गार्डनर (1983) ने भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक आदि बहु-बुद्धियाँ बताईं।"
-    },
-    {
-     "q": "The theory of 'Trial and Error' learning was given by:",
-     "opts": [
-      "Thorndike",
-      "Pavlov",
-      "Kohler",
-      "Bandura"
+      "(Mental Age ÷ Chronological Age) × 100",
+      "(Chronological Age ÷ Mental Age) × 100",
+      "(Mental Age × Chronological Age) ÷ 100",
+      "(Mental Age − Chronological Age) × 100"
      ],
      "ans": 0,
-     "exp_en": "Thorndike experimented with a cat in a puzzle box and gave the Law of Effect, Law of Exercise and Law of Readiness.",
+     "exp_en": "William Stern introduced the IQ concept, and Terman popularised the formula IQ = (MA/CA) × 100. For example, MA 10 and CA 8 gives IQ 125.",
      "subject": "Child Development & Pedagogy",
-     "q_hi": "'प्रयास और त्रुटि' द्वारा सीखने का सिद्धांत किसने दिया?",
+     "q_hi": "बुद्धि-लब्धि (IQ) ज्ञात करने का सूत्र है:",
      "opts_hi": [
-      "थॉर्नडाइक",
-      "पावलोव",
-      "कोहलर",
-      "बंडूरा"
+      "(मानसिक आयु ÷ शारीरिक आयु) × 100",
+      "(शारीरिक आयु ÷ मानसिक आयु) × 100",
+      "(मानसिक आयु × शारीरिक आयु) ÷ 100",
+      "(मानसिक आयु − शारीरिक आयु) × 100"
      ],
-     "exp_hi": "थॉर्नडाइक ने पहेली-पिंजरे में बिल्ली पर प्रयोग किया और प्रभाव, अभ्यास व तत्परता के नियम दिए।"
+     "exp_hi": "बुद्धि-लब्धि की अवधारणा स्टर्न ने दी तथा टरमन ने सूत्र IQ = (मानसिक आयु/शारीरिक आयु) × 100 को प्रचलित किया। उदाहरण: MA 10, CA 8 पर IQ 125 होगी।"
     },
     {
-     "q": "Dyslexia is a learning difficulty related to:",
+     "q": "A person's natural capacity or potential to learn a particular skill is called:",
      "opts": [
-      "Walking",
-      "Reading",
-      "Writing numbers",
-      "Hearing"
+      "Aptitude",
+      "Attitude",
+      "Habit",
+      "Interest"
+     ],
+     "ans": 0,
+     "exp_en": "Aptitude is the inborn or acquired potential to learn or perform a specific type of task in the future. Attitude is a tendency to respond to objects or situations, and interest is a liking for an activity.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "किसी विशेष कौशल को सीखने की व्यक्ति की स्वाभाविक क्षमता या संभावना कहलाती है:",
+     "opts_hi": [
+      "अभिक्षमता",
+      "अभिवृत्ति",
+      "आदत",
+      "रुचि"
+     ],
+     "exp_hi": "अभिक्षमता किसी विशेष कार्य को भविष्य में सीखने या करने की क्षमता है। अभिवृत्ति किसी वस्तु या स्थिति के प्रति प्रतिक्रिया की प्रवृत्ति है, और रुचि किसी कार्य के प्रति लगाव है।"
+    },
+    {
+     "q": "Creative thinking in which a person produces many different ideas for a single problem is called ______ thinking.",
+     "opts": [
+      "Divergent",
+      "Convergent",
+      "Concrete",
+      "Critical"
+     ],
+     "ans": 0,
+     "exp_en": "Guilford described divergent thinking as the production of many varied answers to a problem, and it is regarded as the basis of creativity. Convergent thinking leads to a single correct answer.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "जब व्यक्ति किसी एक समस्या के अनेक विभिन्न समाधान या विचार प्रस्तुत करता है, तो उसे ______ चिंतन कहते हैं।",
+     "opts_hi": [
+      "अपसारी",
+      "अभिसारी",
+      "मूर्त",
+      "आलोचनात्मक"
+     ],
+     "exp_hi": "गिल्फोर्ड के अनुसार अपसारी चिंतन में एक समस्या के अनेक उत्तर खोजे जाते हैं और यह सृजनात्मकता का आधार माना जाता है। अभिसारी चिंतन एक ही सही उत्तर की ओर ले जाता है।"
+    },
+    {
+     "q": "Who is associated with the concept of 'imitation' as a basis of learning through observation of models (Social Learning Theory)?",
+     "opts": [
+      "Albert Bandura",
+      "B. F. Skinner",
+      "Ivan Pavlov",
+      "Edward Thorndike"
+     ],
+     "ans": 0,
+     "exp_en": "Albert Bandura gave Social Learning Theory, in which children learn by observing and imitating models (Bobo doll experiment).",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "मॉडल के अवलोकन द्वारा सीखने के आधार के रूप में 'अनुकरण' (सामाजिक अधिगम सिद्धांत) की अवधारणा किससे संबंधित है?",
+     "opts_hi": [
+      "अल्बर्ट बंडूरा",
+      "बी. एफ. स्किनर",
+      "इवान पावलोव",
+      "एडवर्ड थॉर्नडाइक"
+     ],
+     "exp_hi": "अल्बर्ट बंडूरा ने सामाजिक अधिगम सिद्धांत दिया, जिसमें बच्चे मॉडल को देखकर और उसका अनुकरण करके सीखते हैं (बोबो डॉल प्रयोग)."
+    },
+    {
+     "q": "When learning in one situation helps learning in another situation, it is called:",
+     "opts": [
+      "Positive transfer of training",
+      "Negative transfer of training",
+      "Zero transfer of training",
+      "Forgetting"
+     ],
+     "ans": 0,
+     "exp_en": "Positive transfer occurs when earlier learning facilitates new learning; negative transfer hinders it.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "जब एक परिस्थिति में किया गया सीखना दूसरी परिस्थिति में सीखने में सहायक होता है, तो उसे कहते हैं:",
+     "opts_hi": [
+      "सकारात्मक प्रशिक्षण अंतरण",
+      "नकारात्मक प्रशिक्षण अंतरण",
+      "शून्य प्रशिक्षण अंतरण",
+      "विस्मरण"
+     ],
+     "exp_hi": "सकारात्मक अंतरण तब होता है जब पूर्व अधिगम नए अधिगम में सहायक होता है; नकारात्मक अंतरण उसमें बाधा डालता है."
+    },
+    {
+     "q": "A teacher gives a child plenty of practice in writing the letter 'a' again and again until the child writes it correctly. Which law of learning is being applied?",
+     "opts": [
+      "Law of Exercise",
+      "Law of Readiness",
+      "Law of Effect",
+      "Law of Primacy"
+     ],
+     "ans": 0,
+     "exp_en": "Repetition and practice strengthen the stimulus-response bond, which is Thorndike's Law of Exercise (use).",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "एक शिक्षक बच्चे से अक्षर 'अ' बार-बार लिखवाता है जब तक वह उसे सही नहीं लिखने लगता। यहाँ सीखने का कौन-सा नियम लागू हो रहा है?",
+     "opts_hi": [
+      "अभ्यास का नियम",
+      "तत्परता का नियम",
+      "प्रभाव का नियम",
+      "प्राथमिकता का नियम"
+     ],
+     "exp_hi": "पुनरावृत्ति और अभ्यास उद्दीपक-अनुक्रिया संबंध को मजबूत करते हैं; यह थॉर्नडाइक का अभ्यास (उपयोग) का नियम है."
+    },
+    {
+     "q": "Which of the following is NOT associated with the theory of cognitive development?",
+     "opts": [
+      "Stages of psychosocial crises",
+      "Sensorimotor stage",
+      "Concrete operational stage",
+      "Enactive, iconic and symbolic modes"
+     ],
+     "ans": 0,
+     "exp_en": "Psychosocial crises belong to Erikson's theory of personality/social development, whereas the other options relate to cognitive theories of Piaget and Bruner.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "निम्नलिखित में से कौन-सा संज्ञानात्मक विकास के सिद्धांत से संबंधित नहीं है?",
+     "opts_hi": [
+      "मनोसामाजिक संकटों की अवस्थाएँ",
+      "संवेदी-गामक अवस्था",
+      "मूर्त संक्रियात्मक अवस्था",
+      "क्रियात्मक, प्रतिबिंबात्मक और सांकेतिक विधियाँ"
+     ],
+     "exp_hi": "मनोसामाजिक संकट एरिक्सन के व्यक्तित्व/सामाजिक विकास सिद्धांत से संबंधित हैं, जबकि अन्य विकल्प पियाजे और ब्रूनर के संज्ञानात्मक सिद्धांतों से संबंधित हैं."
+    },
+    {
+     "q": "Which of the following is a main cause of forgetting according to the interference theory?",
+     "opts": [
+      "Old and new learning disturbing each other",
+      "Increase in the child's height",
+      "Too much sleep",
+      "Good teaching method"
+     ],
+     "ans": 0,
+     "exp_en": "Interference theory says forgetting occurs when old learning interferes with new learning (proactive) or new learning interferes with old (retroactive).",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "हस्तक्षेप सिद्धांत के अनुसार विस्मरण का मुख्य कारण कौन-सा है?",
+     "opts_hi": [
+      "पुराने और नए सीखे हुए का एक-दूसरे में बाधा डालना",
+      "बच्चे की लंबाई बढ़ना",
+      "अधिक नींद",
+      "अच्छी शिक्षण विधि"
+     ],
+     "exp_hi": "हस्तक्षेप सिद्धांत के अनुसार विस्मरण तब होता है जब पुराना सीखा हुआ नए में (अग्रोन्मुख) या नया सीखा हुआ पुराने में (पश्चोन्मुख) बाधा डालता है."
+    },
+    {
+     "q": "The theory of emotion which states that bodily changes first occur and then the emotion is felt is known as:",
+     "opts": [
+      "Cannon-Bard theory",
+      "James-Lange theory",
+      "Schachter-Singer theory",
+      "Lazarus theory"
      ],
      "ans": 1,
-     "exp_en": "Dyslexia is difficulty in reading and decoding words; dysgraphia relates to writing and dyscalculia to maths.",
+     "exp_en": "The James-Lange theory holds that we feel emotion because we perceive our bodily changes (e.g., we feel afraid because we tremble). Cannon-Bard holds that bodily changes and emotional experience occur simultaneously.",
      "subject": "Child Development & Pedagogy",
-     "q_hi": "डिस्लेक्सिया किस अधिगम कठिनाई से संबंधित है?",
+     "q_hi": "संवेग का वह सिद्धांत जिसके अनुसार पहले शारीरिक परिवर्तन होते हैं और उसके बाद संवेग की अनुभूति होती है, कहलाता है:",
      "opts_hi": [
-      "चलने",
-      "पढ़ने",
-      "संख्याएँ लिखने",
-      "सुनने"
+      "कैनन-बार्ड सिद्धांत",
+      "जेम्स-लॉन्गे सिद्धांत",
+      "शैक्टर-सिंगर सिद्धांत",
+      "लाज़रस सिद्धांत"
      ],
-     "exp_hi": "डिस्लेक्सिया पढ़ने और शब्दों को पहचानने की कठिनाई है; डिसग्राफिया लेखन और डिस्कैलकुलिया गणित से जुड़ी है।"
+     "exp_hi": "जेम्स-लॉन्गे सिद्धांत के अनुसार शारीरिक परिवर्तनों के प्रत्यक्षीकरण से संवेग की अनुभूति होती है (जैसे काँपने के कारण हमें डर लगता है)। कैनन-बार्ड के अनुसार शारीरिक परिवर्तन और संवेगात्मक अनुभूति एक साथ होते हैं।"
     },
     {
-     "q": "Inclusive education means:",
+     "q": "Thinking about an object or event that is not present before us, by forming its mental image, is called ________.",
      "opts": [
-      "Separate schools for disabled children",
-      "Home schooling for all",
-      "Educating all children together irrespective of their abilities",
-      "Educating only gifted children"
-     ],
-     "ans": 2,
-     "exp_en": "Inclusive education brings children with diverse needs into the same classroom with appropriate support.",
-     "subject": "Child Development & Pedagogy",
-     "q_hi": "समावेशी शिक्षा का अर्थ है:",
-     "opts_hi": [
-      "दिव्यांग बच्चों के लिए अलग विद्यालय",
-      "सभी के लिए घर पर शिक्षा",
-      "सभी बच्चों को उनकी क्षमताओं की परवाह किए बिना साथ पढ़ाना",
-      "केवल प्रतिभाशाली बच्चों को पढ़ाना"
-     ],
-     "exp_hi": "समावेशी शिक्षा में विविध आवश्यकताओं वाले बच्चे उचित सहयोग के साथ एक ही कक्षा में पढ़ते हैं।"
-    },
-    {
-     "q": "The Right to Education Act, 2009 provides free and compulsory education to children of the age group:",
-     "opts": [
-      "3 to 10 years",
-      "5 to 12 years",
-      "6 to 18 years",
-      "6 to 14 years"
-     ],
-     "ans": 3,
-     "exp_en": "The RTE Act 2009 (in force from 1 April 2010) covers children aged 6-14 under Article 21A.",
-     "subject": "Child Development & Pedagogy",
-     "q_hi": "शिक्षा का अधिकार अधिनियम, 2009 किस आयु वर्ग के बच्चों को निःशुल्क एवं अनिवार्य शिक्षा देता है?",
-     "opts_hi": [
-      "3 से 10 वर्ष",
-      "5 से 12 वर्ष",
-      "6 से 18 वर्ष",
-      "6 से 14 वर्ष"
-     ],
-     "exp_hi": "RTE अधिनियम 2009 (1 अप्रैल 2010 से लागू) अनुच्छेद 21A के अंतर्गत 6-14 वर्ष के बच्चों को शामिल करता है।"
-    },
-    {
-     "q": "Formative assessment is carried out:",
-     "opts": [
-      "Continuously during the teaching-learning process",
-      "Only at the end of the year",
-      "Only before admission",
-      "Only through board exams"
+      "Imagination",
+      "Imitation",
+      "Reasoning",
+      "Perception"
      ],
      "ans": 0,
-     "exp_en": "Formative assessment gives ongoing feedback so that teaching can be improved while learning is still happening.",
+     "exp_en": "Imagination is the mental process of forming images of objects or events not present to the senses. Imitation is copying the behaviour of others, and reasoning is drawing logical conclusions.",
      "subject": "Child Development & Pedagogy",
-     "q_hi": "रचनात्मक (formative) मूल्यांकन कब किया जाता है?",
+     "q_hi": "किसी ऐसी वस्तु या घटना के बारे में, जो हमारे सामने उपस्थित नहीं है, मानसिक प्रतिमा बनाकर सोचना ________ कहलाता है।",
      "opts_hi": [
-      "शिक्षण-अधिगम प्रक्रिया के दौरान लगातार",
-      "केवल वर्ष के अंत में",
-      "केवल प्रवेश से पहले",
-      "केवल बोर्ड परीक्षा द्वारा"
+      "कल्पना",
+      "अनुकरण",
+      "तर्क",
+      "प्रत्यक्षण"
      ],
-     "exp_hi": "रचनात्मक मूल्यांकन सीखने के दौरान निरंतर प्रतिपुष्टि देता है जिससे शिक्षण में सुधार हो सके।"
+     "exp_hi": "कल्पना वह मानसिक प्रक्रिया है जिसमें अनुपस्थित वस्तुओं या घटनाओं की मानसिक प्रतिमाएँ बनाई जाती हैं। अनुकरण दूसरों के व्यवहार की नकल है और तर्क तार्किक निष्कर्ष निकालना है।"
     },
     {
-     "q": "According to Erikson, the main conflict in adolescence is:",
+     "q": "Which of the following is NOT correctly matched with the theory he proposed?",
      "opts": [
-      "Initiative vs Guilt",
-      "Identity vs Role confusion",
-      "Trust vs Mistrust",
-      "Industry vs Inferiority"
+      "Pavlov - Classical conditioning",
+      "Skinner - Operant conditioning",
+      "Kohler - Insight learning",
+      "Bandura - Trial and error learning"
+     ],
+     "ans": 3,
+     "exp_en": "Bandura is known for social (observational) learning theory. Trial and error learning was given by Thorndike.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है?",
+     "opts_hi": [
+      "पावलोव - शास्त्रीय अनुबंधन",
+      "स्किनर - क्रिया-प्रसूत अनुबंधन",
+      "कोहलर - अंतर्दृष्टि अधिगम",
+      "बण्डूरा - प्रयास और त्रुटि अधिगम"
+     ],
+     "exp_hi": "बण्डूरा सामाजिक (अवलोकनात्मक) अधिगम सिद्धांत के लिए जाने जाते हैं। प्रयास और त्रुटि का सिद्धांत थॉर्नडाइक ने दिया था।"
+    },
+    {
+     "q": "A Class 5 student, Ravi, has become very shy and withdrawn after his family moved to a new town. The teacher talks with him privately, listens to his feelings, and helps him think through his own solutions without imposing her own. This approach is best described as:",
+     "opts": [
+      "Directive counselling",
+      "Non-directive counselling",
+      "Disciplinary action",
+      "Vocational guidance"
      ],
      "ans": 1,
-     "exp_en": "Erikson's fifth psychosocial stage (about 12-18 years) is Identity vs Role confusion.",
+     "exp_en": "In non-directive (client-centred) counselling, associated with Carl Rogers, the counsellor listens and helps the person find his own solutions. In directive counselling the counsellor gives advice and solutions.",
      "subject": "Child Development & Pedagogy",
-     "q_hi": "एरिक्सन के अनुसार किशोरावस्था का मुख्य द्वंद्व है:",
+     "q_hi": "कक्षा 5 का छात्र रवि परिवार के नए शहर में आने के बाद बहुत संकोची और अलग-थलग हो गया है। शिक्षिका उससे निजी तौर पर बात करती है, उसकी भावनाएँ सुनती है और अपने समाधान थोपे बिना उसे स्वयं समाधान सोचने में मदद करती है। इस उपागम को सबसे उपयुक्त रूप से कहा जाएगा:",
      "opts_hi": [
-      "पहल बनाम अपराधबोध",
-      "पहचान बनाम भूमिका भ्रम",
-      "विश्वास बनाम अविश्वास",
-      "उद्यमिता बनाम हीनता"
+      "निदेशात्मक परामर्श",
+      "अनिदेशात्मक परामर्श",
+      "अनुशासनात्मक कार्रवाई",
+      "व्यावसायिक निर्देशन"
      ],
-     "exp_hi": "एरिक्सन की पाँचवीं मनोसामाजिक अवस्था (लगभग 12-18 वर्ष) पहचान बनाम भूमिका भ्रम है।"
+     "exp_hi": "अनिदेशात्मक (सेवार्थी-केंद्रित) परामर्श, जो कार्ल रोजर्स से संबद्ध है, में परामर्शदाता सुनता है और व्यक्ति को स्वयं समाधान खोजने में मदद करता है। निदेशात्मक परामर्श में परामर्शदाता स्वयं सलाह और समाधान देता है।"
     },
     {
-     "q": "'सूर्य' का पर्यायवाची शब्द है:",
+     "q": "The value of the middle-most score in a data set arranged in ascending or descending order is called the ________.",
      "opts": [
-      "जलद",
-      "पवन",
-      "दिनकर",
-      "शशि"
+      "Mean",
+      "Median",
+      "Mode",
+      "Standard deviation"
      ],
-     "ans": 2,
-     "exp_en": "दिनकर, भास्कर, दिवाकर, रवि - सूर्य के पर्याय हैं।",
-     "subject": "Hindi (Language I)"
+     "ans": 1,
+     "exp_en": "The median is the middle value of ordered data. The mean is the average, the mode is the most frequent value, and standard deviation measures spread.",
+     "subject": "Child Development & Pedagogy",
+     "q_hi": "आरोही या अवरोही क्रम में व्यवस्थित आँकड़ों के बीच के मान को ________ कहते हैं।",
+     "opts_hi": [
+      "माध्य",
+      "मध्यिका",
+      "बहुलक",
+      "मानक विचलन"
+     ],
+     "exp_hi": "क्रमबद्ध आँकड़ों का मध्य मान मध्यिका कहलाता है। माध्य औसत है, बहुलक सबसे अधिक बार आने वाला मान है और मानक विचलन बिखराव की माप है।"
     },
     {
-     "q": "'अंधकार' का विलोम शब्द है:",
+     "q": "Fill in the blank: Adding the suffix 'आई' to the word 'लड़' (to fight) gives 'लड़ाई'. Because the suffix 'आई' is added to a verb root to form a noun, 'लड़ाई' is called a ______ derived word.",
      "opts": [
-      "तम",
-      "रात्रि",
-      "छाया",
-      "प्रकाश"
-     ],
-     "ans": 3,
-     "exp_en": "अंधकार का विलोम प्रकाश है।",
-     "subject": "Hindi (Language I)"
-    },
-    {
-     "q": "'विद्यालय' शब्द में कौन-सी संधि है?",
-     "opts": [
-      "दीर्घ संधि",
-      "गुण संधि",
-      "यण संधि",
-      "वृद्धि संधि"
+      "Krit (verbal-derived) word",
+      "Taddhit word",
+      "Compound word",
+      "Prefixed word"
      ],
      "ans": 0,
-     "exp_en": "विद्या + आलय = विद्यालय (आ + आ = आ), यह दीर्घ स्वर संधि है।",
-     "subject": "Hindi (Language I)"
+     "exp_en": "A suffix added to a verb root forms a krit suffix word (kridant). Suffixes added to nouns/adjectives give taddhit words.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "रिक्त स्थान भरिए: 'लड़' धातु में 'आई' प्रत्यय जोड़ने से 'लड़ाई' शब्द बनता है। क्रिया-धातु में प्रत्यय लगने से बना यह शब्द ______ कहलाता है।",
+     "opts_hi": [
+      "कृदंत शब्द",
+      "तद्धित शब्द",
+      "समासिक शब्द",
+      "उपसर्गयुक्त शब्द"
+     ],
+     "exp_hi": "धातु (क्रिया) के अंत में लगने वाले प्रत्यय कृत् प्रत्यय कहलाते हैं और उनसे बने शब्द कृदंत होते हैं। संज्ञा/विशेषण में लगने वाले प्रत्यय तद्धित कहलाते हैं।"
     },
     {
-     "q": "'को' विभक्ति चिह्न किस कारक का है?",
+     "q": "In which teaching method does the teacher first present examples and then help students arrive at the rule or general principle?",
      "opts": [
-      "अपादान कारक",
+      "Deductive method",
+      "Inductive method",
+      "Lecture method",
+      "Memorisation method"
+     ],
+     "ans": 1,
+     "exp_en": "The inductive method moves from examples to rules (specific to general). The deductive method moves from rule to examples.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "किस शिक्षण विधि में अध्यापक पहले उदाहरण प्रस्तुत करता है और फिर उनसे नियम या सामान्य सिद्धांत निकलवाता है?",
+     "opts_hi": [
+      "निगमन विधि",
+      "आगमन विधि",
+      "व्याख्यान विधि",
+      "रटने की विधि"
+     ],
+     "exp_hi": "आगमन विधि में उदाहरणों से नियम की ओर (विशिष्ट से सामान्य की ओर) चलते हैं, जबकि निगमन विधि में नियम से उदाहरणों की ओर चलते हैं।"
+    },
+    {
+     "q": "Which of the following pairs of words is a correct pair of antonyms?",
+     "opts": [
+      "आदि – प्रारंभ",
+      "स्वर्ग – नरक",
+      "नदी – सरिता",
+      "सूर्य – दिनकर"
+     ],
+     "ans": 1,
+     "exp_en": "'Swarg' (heaven) and 'narak' (hell) have opposite meanings. The other pairs are synonyms.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से कौन-सा शब्द-युग्म विलोम (विपरीतार्थक) का सही युग्म है?",
+     "opts_hi": [
+      "आदि – प्रारंभ",
+      "स्वर्ग – नरक",
+      "नदी – सरिता",
+      "सूर्य – दिनकर"
+     ],
+     "exp_hi": "'स्वर्ग' और 'नरक' परस्पर विपरीत अर्थ वाले शब्द हैं। शेष युग्म पर्यायवाची हैं।"
+    },
+    {
+     "q": "Which of the following sets of words is arranged in correct dictionary order?",
+     "opts": [
+      "कमल, कलम, कपड़ा, कंघी",
+      "कंघी, कपड़ा, कमल, कलम",
+      "कपड़ा, कंघी, कमल, कलम",
+      "कलम, कमल, कंघी, कपड़ा"
+     ],
+     "ans": 1,
+     "exp_en": "In Hindi dictionary order, words with anusvara (कं) come first, then क + प (कपड़ा), then क + म (कमल), then क + ल (कलम).",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से कौन-सा शब्द-समूह शब्दकोश के क्रम में सही व्यवस्थित है?",
+     "opts_hi": [
+      "कमल, कलम, कपड़ा, कंघी",
+      "कंघी, कपड़ा, कमल, कलम",
+      "कपड़ा, कंघी, कमल, कलम",
+      "कलम, कमल, कंघी, कपड़ा"
+     ],
+     "exp_hi": "शब्दकोश में अनुस्वारयुक्त 'कंघी' पहले आता है, फिर 'कपड़ा', 'कमल' और 'कलम' वर्णक्रम (प, म, ल) के अनुसार आते हैं।"
+    },
+    {
+     "q": "Which prefix is used in the word 'अनादर'?",
+     "opts": [
+      "अ",
+      "अन",
+      "आ",
+      "न"
+     ],
+     "ans": 1,
+     "exp_en": "'अनादर' = 'अन' + 'आदर'. The prefix 'अन' means negation and is used before a vowel-initial word.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "'अनादर' शब्द में कौन-सा उपसर्ग है?",
+     "opts_hi": [
+      "अ",
+      "अन",
+      "आ",
+      "न"
+     ],
+     "exp_hi": "'अनादर' = 'अन' + 'आदर'। 'अन' उपसर्ग निषेध का अर्थ देता है और स्वर से शुरू होने वाले शब्दों के पहले आता है।"
+    },
+    {
+     "q": "Which of the following is the correctly spelt word?",
+     "opts": [
+      "Shrimati (श्रीमती) with correct spelling",
+      "Srimati (सृीमती)",
+      "Shreemati (श्रिमती)",
+      "Shrimatee (श्रीमति)"
+     ],
+     "ans": 0,
+     "exp_en": "The correct spelling is 'श्रीमती' (with long ee in the second letter and long ee at the end). The other forms are incorrect.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द कौन-सा है?",
+     "opts_hi": [
+      "श्रीमती",
+      "सृीमती",
+      "श्रिमती",
+      "श्रीमति"
+     ],
+     "exp_hi": "शुद्ध वर्तनी 'श्रीमती' है। अन्य रूप अशुद्ध हैं।"
+    },
+    {
+     "q": "In the sentence 'Ram ate very sweet mangoes', what is the word 'very sweet' (बहुत मीठे) classified as?",
+     "opts": [
+      "Noun",
+      "Pronoun",
+      "Adjective",
+      "Verb"
+     ],
+     "ans": 2,
+     "exp_en": "'मीठे' describes the noun 'आम' (mangoes), so it is an adjective (गुणवाचक विशेषण).",
+     "subject": "Hindi (Language I)",
+     "q_hi": "'राम ने बहुत मीठे आम खाए' - इस वाक्य में 'मीठे' शब्द किस भेद का है?",
+     "opts_hi": [
+      "संज्ञा",
+      "सर्वनाम",
+      "विशेषण",
+      "क्रिया"
+     ],
+     "exp_hi": "'मीठे' संज्ञा 'आम' की विशेषता बताता है, इसलिए यह गुणवाचक विशेषण है।"
+    },
+    {
+     "q": "Which of the following sentences is NOT correct?",
+     "opts": [
+      "I read a book yesterday.",
+      "Everyone should do their own work.",
+      "He is a very honest man.",
+      "The teacher taught the students."
+     ],
+     "ans": 3,
+     "exp_en": "'पुस्तक' is feminine, so the verb must be 'पढ़ी'. 'मैंने कल एक पुस्तक पढ़ा' is incorrect.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से कौन-सा वाक्य शुद्ध नहीं है?",
+     "opts_hi": [
+      "मैंने कल एक पुस्तक पढ़ी।",
+      "प्रत्येक को अपना कार्य स्वयं करना चाहिए।",
+      "वह अत्यंत ईमानदार आदमी है।",
+      "मैंने कल एक पुस्तक पढ़ा।"
+     ],
+     "exp_hi": "'पुस्तक' स्त्रीलिंग है, अतः क्रिया 'पढ़ी' होनी चाहिए। 'पढ़ा' वाला वाक्य अशुद्ध है।"
+    },
+    {
+     "q": "In which of the following is the meaning of the idiom NOT correct?",
+     "opts": [
+      "आँखों का तारा - very dear",
+      "नौ दो ग्यारह होना - to flee",
+      "अंगूर खट्टे होना - to be very happy",
+      "आसमान टूट पड़ना - sudden great calamity"
+     ],
+     "ans": 2,
+     "exp_en": "'अंगूर खट्टे होना' means that a thing that cannot be obtained is declared worthless, not being very happy.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से किस मुहावरे का अर्थ सही नहीं है?",
+     "opts_hi": [
+      "आँखों का तारा - बहुत प्यारा",
+      "नौ दो ग्यारह होना - भाग जाना",
+      "अंगूर खट्टे होना - बहुत प्रसन्न होना",
+      "आसमान टूट पड़ना - अचानक भारी विपत्ति आना"
+     ],
+     "exp_hi": "'अंगूर खट्टे होना' का अर्थ है अप्राप्य वस्तु को व्यर्थ बताना, बहुत प्रसन्न होना नहीं।"
+    },
+    {
+     "q": "Which of the following is a semi-vowel (अंतःस्थ व्यंजन)?",
+     "opts": [
+      "श",
+      "य",
+      "ह",
+      "क"
+     ],
+     "ans": 1,
+     "exp_en": "The semi-vowels (अंतःस्थ) are य, र, ल, व. 'श' is a sibilant (ऊष्म), 'ह' is also ऊष्म, and 'क' is a velar stop (स्पर्श).",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से अंतःस्थ (अर्ध-स्वर) व्यंजन कौन-सा है?",
+     "opts_hi": [
+      "श",
+      "य",
+      "ह",
+      "क"
+     ],
+     "exp_hi": "अंतःस्थ व्यंजन य, र, ल, व हैं। श और ह ऊष्म तथा क स्पर्श व्यंजन है।"
+    },
+    {
+     "q": "Which of the following is NOT correctly matched with its metre (chhand) characteristic?",
+     "opts": [
+      "Doha – 13 and 11 matras in the first and third, second and fourth lines respectively",
+      "Chaupai – 16 matras in each line",
+      "Soratha – 11 and 13 matras in the first and second halves respectively",
+      "Savaiya – 16 matras in each line"
+     ],
+     "ans": 3,
+     "exp_en": "Savaiya is a varnik chhand with 22 to 26 letters in each line, not 16 matras. Chaupai (16 matras), Doha (13/11) and Soratha (11/13) are correctly described.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से कौन-सा कथन छंद के संबंध में सही नहीं है?",
+     "opts_hi": [
+      "दोहा – प्रथम व तृतीय चरण में 13 तथा द्वितीय व चतुर्थ चरण में 11 मात्राएँ",
+      "चौपाई – प्रत्येक चरण में 16 मात्राएँ",
+      "सोरठा – प्रथम व तृतीय चरण में 11 तथा द्वितीय व चतुर्थ चरण में 13 मात्राएँ",
+      "सवैया – प्रत्येक चरण में 16 मात्राएँ"
+     ],
+     "exp_hi": "सवैया वर्णिक छंद है जिसके प्रत्येक चरण में 22 से 26 वर्ण होते हैं, 16 मात्राएँ नहीं। चौपाई (16 मात्राएँ), दोहा (13/11) तथा सोरठा (11/13) के लक्षण सही हैं।"
+    },
+    {
+     "q": "Which of the following is NOT a suitable objective of teaching Hindi at the primary level?",
+     "opts": [
+      "To develop the ability to listen and understand",
+      "To develop the ability to speak clearly and express oneself",
+      "To make students memorize grammar rules and definitions only",
+      "To develop interest in reading and writing"
+     ],
+     "ans": 2,
+     "exp_en": "Primary Hindi teaching aims at the four language skills (listening, speaking, reading, writing) and interest in them; rote memorization of grammar definitions is not a proper objective.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "प्राथमिक स्तर पर हिंदी शिक्षण का निम्नलिखित में से कौन-सा उद्देश्य उपयुक्त नहीं है?",
+     "opts_hi": [
+      "सुनकर समझने की क्षमता का विकास करना",
+      "स्पष्ट बोलने व भाव अभिव्यक्त करने की क्षमता का विकास करना",
+      "केवल व्याकरण के नियमों व परिभाषाओं को रटवाना",
+      "पढ़ने-लिखने में रुचि उत्पन्न करना"
+     ],
+     "exp_hi": "प्राथमिक स्तर पर हिंदी शिक्षण का उद्देश्य सुनना, बोलना, पढ़ना, लिखना जैसे भाषा-कौशलों का विकास है; व्याकरण की परिभाषाएँ रटवाना उपयुक्त उद्देश्य नहीं है।"
+    },
+    {
+     "q": "Fill in the blank: The sthayi bhav of Karun ras is ______.",
+     "opts": [
+      "Utsah",
+      "Shok",
+      "Jugupsa",
+      "Vismay"
+     ],
+     "ans": 1,
+     "exp_en": "The sthayi bhav of Karun ras is Shok. Utsah belongs to Veer, Jugupsa to Vibhatsa and Vismay to Adbhut ras.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "रिक्त स्थान की पूर्ति कीजिए: करुण रस का स्थायी भाव ______ है।",
+     "opts_hi": [
+      "उत्साह",
+      "शोक",
+      "जुगुप्सा",
+      "विस्मय"
+     ],
+     "exp_hi": "करुण रस का स्थायी भाव शोक है। उत्साह वीर रस का, जुगुप्सा वीभत्स रस का तथा विस्मय अद्भुत रस का स्थायी भाव है।"
+    },
+    {
+     "q": "Which of the following magazines was edited by Mahavir Prasad Dwivedi?",
+     "opts": [
+      "Saraswati",
+      "Hans",
+      "Kavi Vachan Sudha",
+      "Chand"
+     ],
+     "ans": 0,
+     "exp_en": "Mahavir Prasad Dwivedi edited 'Saraswati' from 1903 to 1920. Hans was associated with Premchand, and Kavi Vachan Sudha with Bharatendu Harishchandra.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से किस पत्रिका का संपादन महावीर प्रसाद द्विवेदी ने किया था?",
+     "opts_hi": [
+      "सरस्वती",
+      "हंस",
+      "कविवचन सुधा",
+      "चाँद"
+     ],
+     "exp_hi": "महावीर प्रसाद द्विवेदी ने 'सरस्वती' पत्रिका का संपादन (1903–1920) किया। 'हंस' प्रेमचंद से तथा 'कविवचन सुधा' भारतेन्दु हरिश्चंद्र से संबद्ध है।"
+    },
+    {
+     "q": "Fill in the blank: The one word for 'one who has no enemy' is ______.",
+     "opts": [
+      "Ajatashatru",
+      "Anaatha",
+      "Nirbhay",
+      "Asheshh"
+     ],
+     "ans": 0,
+     "exp_en": "'Ajatashatru' means one who has no enemy. Anaatha means one without a protector, and Nirbhay means fearless.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "रिक्त स्थान की पूर्ति कीजिए: 'जिसका कोई शत्रु न हो' के लिए एक शब्द ______ है।",
+     "opts_hi": [
+      "अजातशत्रु",
+      "अनाथ",
+      "निर्भय",
+      "अशेष"
+     ],
+     "exp_hi": "'जिसका कोई शत्रु न हो' के लिए एक शब्द 'अजातशत्रु' है। अनाथ का अर्थ है जिसका कोई संरक्षक न हो, निर्भय का अर्थ है जिसे भय न हो।"
+    },
+    {
+     "q": "Which of the following is associated with the 'Karan Karak' (instrumental case) in Hindi? (Case marker)",
+     "opts": [
+      "ne",
+      "se / ke dwara",
+      "ko / ke liye",
+      "mein / par"
+     ],
+     "ans": 1,
+     "exp_en": "The case marker of the instrumental case (Karan Karak) is 'se' or 'ke dwara'. 'Ne' belongs to the agent (Kartta) case, 'ko/ke liye' to the object/dative cases, and 'mein/par' to the locative (Adhikaran) case.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "हिंदी में 'करण कारक' की विभक्ति (कारक चिह्न) कौन-सी है?",
+     "opts_hi": [
+      "ने",
+      "से / के द्वारा",
+      "को / के लिए",
+      "में / पर"
+     ],
+     "exp_hi": "करण कारक की विभक्ति 'से' तथा 'के द्वारा' है। 'ने' कर्ता कारक, 'को/के लिए' कर्म/संप्रदान कारक तथा 'में/पर' अधिकरण कारक के चिह्न हैं।"
+    },
+    {
+     "q": "A teacher wants to introduce the Bhakti-period poet Kabir to Class 5 students. Which of the following works should the teacher refer to for his compositions?",
+     "opts": [
+      "Bijak",
+      "Padmavat",
+      "Ramcharitmanas",
+      "Sursagar"
+     ],
+     "ans": 0,
+     "exp_en": "Kabir's compositions are collected in the 'Bijak'. Padmavat is by Jayasi, Ramcharitmanas by Tulsidas, and Sursagar by Surdas.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "एक शिक्षक कक्षा 5 के विद्यार्थियों को भक्तिकाल के कवि कबीर का परिचय देना चाहता है। उनकी रचनाओं के लिए शिक्षक को किसका संदर्भ लेना चाहिए?",
+     "opts_hi": [
+      "बीजक",
+      "पद्मावत",
+      "रामचरितमानस",
+      "सूरसागर"
+     ],
+     "exp_hi": "कबीर की वाणियों का संकलन 'बीजक' में है। पद्मावत जायसी की, रामचरितमानस तुलसीदास की तथा सूरसागर सूरदास की रचना है।"
+    },
+    {
+     "q": "Which of the following is a work of Premchand?",
+     "opts": [
+      "Godan",
+      "Kamayani",
+      "Chitralekha",
+      "Andha Yug"
+     ],
+     "ans": 0,
+     "exp_en": "Godan is a novel by Premchand. Kamayani is by Jaishankar Prasad, Chitralekha by Bhagwati Charan Verma, and Andha Yug by Dharamvir Bharati.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से कौन-सी प्रेमचंद की रचना है?",
+     "opts_hi": [
+      "गोदान",
+      "कामायनी",
+      "चित्रलेखा",
+      "अंधा युग"
+     ],
+     "exp_hi": "गोदान प्रेमचंद का उपन्यास है। कामायनी जयशंकर प्रसाद, चित्रलेखा भगवतीचरण वर्मा तथा अंधा युग धर्मवीर भारती की रचना है।"
+    },
+    {
+     "q": "A poet used the word 'kamal' repeatedly in a poem and the teacher explained that it has several synonyms. Which of the following is NOT a synonym of 'kamal'?",
+     "opts": [
+      "Neeraj",
+      "Pankaj",
+      "Saroj",
+      "Jaladhar"
+     ],
+     "ans": 3,
+     "exp_en": "Neeraj, Pankaj and Saroj all mean lotus, while 'Jaladhar' means cloud. Hence it is not a synonym of 'kamal'.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "एक कविता में 'कमल' शब्द बार-बार आने पर शिक्षक ने बताया कि इसके कई पर्यायवाची हैं। निम्नलिखित में से 'कमल' का पर्यायवाची कौन-सा नहीं है?",
+     "opts_hi": [
+      "नीरज",
+      "पंकज",
+      "सरोज",
+      "जलधर"
+     ],
+     "exp_hi": "नीरज, पंकज और सरोज कमल के पर्यायवाची हैं, जबकि 'जलधर' का अर्थ बादल है। अतः वह कमल का पर्यायवाची नहीं है।"
+    },
+    {
+     "q": "Which of the following is a teaching aid most suitable for teaching Hindi letters (varnamala) to Class 1 children?",
+     "opts": [
+      "Letter cards with pictures",
+      "Dictionary",
+      "Encyclopedia",
+      "Newspaper editorial"
+     ],
+     "ans": 0,
+     "exp_en": "For beginners, picture-based letter cards link sounds and symbols with familiar objects, making them the most suitable aid. The others require advanced reading ability.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "कक्षा 1 के बच्चों को हिंदी वर्णमाला सिखाने के लिए निम्नलिखित में से कौन-सी शिक्षण-सहायक सामग्री सर्वाधिक उपयुक्त है?",
+     "opts_hi": [
+      "चित्र सहित वर्ण-कार्ड",
+      "शब्दकोश",
+      "विश्वकोश",
+      "समाचार-पत्र का संपादकीय"
+     ],
+     "exp_hi": "प्रारंभिक कक्षा के बच्चों के लिए चित्र सहित वर्ण-कार्ड ध्वनि और चिह्न को परिचित वस्तुओं से जोड़ते हैं, इसलिए सर्वाधिक उपयुक्त हैं। अन्य साधनों के लिए उन्नत पठन-क्षमता आवश्यक है।"
+    },
+    {
+     "q": "Which of the following is a 'tadbhav' word?",
+     "opts": [
+      "Surya",
+      "Aag",
+      "Agni",
+      "Pustak"
+     ],
+     "ans": 1,
+     "exp_en": "'Aag' is a tadbhav form derived from the Sanskrit word 'Agni'. The other three are tatsam words.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से कौन-सा शब्द 'तद्भव' है?",
+     "opts_hi": [
+      "सूर्य",
+      "आग",
+      "अग्नि",
+      "पुस्तक"
+     ],
+     "exp_hi": "'आग' संस्कृत शब्द 'अग्नि' से बना तद्भव शब्द है। शेष तीनों तत्सम शब्द हैं।"
+    },
+    {
+     "q": "In which figure of speech does the comparison of an upameya with an upamana occur using words like 'sa', 'si', 'se'?",
+     "opts": [
+      "Rupak",
+      "Upama",
+      "Utpreksha",
+      "Anupras"
+     ],
+     "ans": 1,
+     "exp_en": "In Upama alankar, an upameya is compared to an upamana through a similarity word (vachak) such as 'sa', 'si', 'jaisa'.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "'सा', 'सी', 'से' जैसे वाचक शब्दों के प्रयोग द्वारा उपमेय की उपमान से समानता बताने पर कौन-सा अलंकार होता है?",
+     "opts_hi": [
+      "रूपक",
+      "उपमा",
+      "उत्प्रेक्षा",
+      "अनुप्रास"
+     ],
+     "exp_hi": "उपमा अलंकार में उपमेय की तुलना वाचक शब्द (सा, सी, जैसा आदि) द्वारा उपमान से की जाती है।"
+    },
+    {
+     "q": "A teacher is explaining sandhi to students. Fill in the blank: The sandhi-viched of 'Vidyalaya' is Vidya + ______.",
+     "opts": [
+      "Alaya",
+      "Layа",
+      "Aalay",
+      "Aaalaya"
+     ],
+     "ans": 0,
+     "exp_en": "Vidya + Alaya = Vidyalaya (Deergha sandhi: aa + a = aa).",
+     "subject": "Hindi (Language I)",
+     "q_hi": "कक्षा में शिक्षक संधि समझा रहे हैं। रिक्त स्थान भरिए: 'विद्यालय' का संधि-विच्छेद है— विद्या + ______।",
+     "opts_hi": [
+      "आलय",
+      "लय",
+      "आले",
+      "अलय"
+     ],
+     "exp_hi": "विद्या + आलय = विद्यालय (दीर्घ स्वर संधि: आ + आ = आ)।"
+    },
+    {
+     "q": "Which of the following is NOT correctly matched with its samas type?",
+     "opts": [
+      "Yathashakti – Avyayibhav",
+      "Pitambar – Bahuvrihi",
+      "Rajpurush – Dvandva",
+      "Trilok – Dvigu"
+     ],
+     "ans": 2,
+     "exp_en": "'Rajpurush' (raja ka purush) is a Tatpurush samas, not Dvandva. The other pairs are correct.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से कौन-सा समास-भेद के साथ सुमेलित नहीं है?",
+     "opts_hi": [
+      "यथाशक्ति – अव्ययीभाव",
+      "पीतांबर – बहुव्रीहि",
+      "राजपुरुष – द्वंद्व",
+      "त्रिलोक – द्विगु"
+     ],
+     "exp_hi": "'राजपुरुष' (राजा का पुरुष) तत्पुरुष समास है, द्वंद्व नहीं। शेष युग्म सही हैं।"
+    },
+    {
+     "q": "Which of the following sentences is grammatically correct?",
+     "opts": [
+      "Mujhe Hindi padhna pasand hai.",
+      "Mera ko Hindi padhna pasand hai.",
+      "Main Hindi padhna ko pasand hun.",
+      "Mujhse Hindi padhna pasand hai ko."
+     ],
+     "ans": 0,
+     "exp_en": "'Mujhe Hindi padhna pasand hai' uses the correct pronoun and postposition construction; the others are ungrammatical.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से कौन-सा वाक्य शुद्ध है?",
+     "opts_hi": [
+      "मुझे हिंदी पढ़ना पसंद है।",
+      "मेरा को हिंदी पढ़ना पसंद है।",
+      "मैं हिंदी पढ़ना को पसंद हूँ।",
+      "मुझसे हिंदी पढ़ना पसंद है को।"
+     ],
+     "exp_hi": "'मुझे हिंदी पढ़ना पसंद है' में सर्वनाम और परसर्ग का सही प्रयोग है; अन्य वाक्य अशुद्ध हैं।"
+    },
+    {
+     "q": "Why is the use of pictures, charts and real objects considered effective in teaching language to primary-class children?",
+     "opts": [
+      "Because they reduce the teacher's work",
+      "Because they connect words with concrete experience, making meaning clear",
+      "Because they make examinations unnecessary",
+      "Because they keep the children silent in class"
+     ],
+     "ans": 1,
+     "exp_en": "Young children think concretely. Teaching aids link words to real experience, so meaning becomes clear and learning lasts longer.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "प्राथमिक कक्षा के बच्चों को भाषा सिखाने में चित्रों, चार्टों और वास्तविक वस्तुओं का प्रयोग प्रभावी क्यों माना जाता है?",
+     "opts_hi": [
+      "क्योंकि इससे शिक्षक का कार्य कम हो जाता है",
+      "क्योंकि इससे शब्दों का ठोस अनुभव से संबंध जुड़ता है और अर्थ स्पष्ट होता है",
+      "क्योंकि इससे परीक्षा की आवश्यकता नहीं रहती",
+      "क्योंकि इससे बच्चे कक्षा में शांत रहते हैं"
+     ],
+     "exp_hi": "छोटे बच्चे मूर्त रूप में सोचते हैं। शिक्षण-सहायक सामग्री शब्दों को वास्तविक अनुभव से जोड़ती है, जिससे अर्थ स्पष्ट होता है और सीखना स्थायी बनता है।"
+    },
+    {
+     "q": "In class, a teacher is telling children about the author of the novel 'Godan'. Which of the following is the correct pair of author and work?",
+     "opts": [
+      "Premchand – Kamayani",
+      "Jaishankar Prasad – Godan",
+      "Premchand – Nirmala",
+      "Mahadevi Verma – Gaban"
+     ],
+     "ans": 2,
+     "exp_en": "Nirmala is a novel by Premchand. Kamayani is by Prasad, and Godan and Gaban are both by Premchand.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "कक्षा में शिक्षक बच्चों को 'गोदान' उपन्यास के रचयिता के बारे में बता रहे हैं। निम्नलिखित में से रचनाकार और रचना की सही जोड़ी कौन-सी है?",
+     "opts_hi": [
+      "प्रेमचंद – कामायनी",
+      "जयशंकर प्रसाद – गोदान",
+      "प्रेमचंद – निर्मला",
+      "महादेवी वर्मा – गबन"
+     ],
+     "exp_hi": "निर्मला प्रेमचंद का उपन्यास है। कामायनी प्रसाद की रचना है तथा गोदान और गबन दोनों प्रेमचंद के उपन्यास हैं।"
+    },
+    {
+     "q": "The teacher wrote on the board: 'Ram cut the fruit with a knife.' Which case (karak) does the word 'knife' show here?",
+     "opts": [
+      "Karma karak",
+      "Karan karak",
+      "Apadan karak",
+      "Sampradan karak"
+     ],
+     "ans": 1,
+     "exp_en": "The knife is the instrument of the action, so it is karan karak (marked by 'se' meaning 'with').",
+     "subject": "Hindi (Language I)",
+     "q_hi": "शिक्षक ने श्यामपट पर लिखा – 'राम ने चाकू से फल काटा।' यहाँ 'चाकू से' में कौन-सा कारक है?",
+     "opts_hi": [
       "कर्म कारक",
-      "कर्ता कारक",
-      "करण कारक"
+      "करण कारक",
+      "अपादान कारक",
+      "संप्रदान कारक"
      ],
-     "ans": 1,
-     "exp_en": "'को' कर्म तथा संप्रदान दोनों का चिह्न है; 'राम ने रावण को मारा' में कर्म कारक है।",
-     "subject": "Hindi (Language I)"
+     "exp_hi": "चाकू क्रिया का साधन है, इसलिए यहाँ 'से' चिह्न वाला करण कारक है।"
     },
     {
-     "q": "'आँखों का तारा' मुहावरे का अर्थ है:",
+     "q": "Which one of the following pairs of magazine and its editor/publication field is incorrect, or which one is NOT a Hindi literary magazine?",
      "opts": [
-      "अंधा व्यक्ति",
-      "क्रोधित व्यक्ति",
-      "अत्यंत प्रिय",
-      "बहुत सुंदर"
-     ],
-     "ans": 2,
-     "exp_en": "'आँखों का तारा' का अर्थ अत्यंत प्यारा होता है।",
-     "subject": "Hindi (Language I)"
-    },
-    {
-     "q": "'कामायनी' के रचयिता कौन हैं?",
-     "opts": [
-      "सुमित्रानंदन पंत",
-      "महादेवी वर्मा",
-      "सूर्यकांत त्रिपाठी 'निराला'",
-      "जयशंकर प्रसाद"
+      "Hans",
+      "Saraswati",
+      "Kadambini",
+      "The Illustrated Weekly of India"
      ],
      "ans": 3,
-     "exp_en": "कामायनी (1936) जयशंकर प्रसाद का प्रसिद्ध महाकाव्य है।",
-     "subject": "Hindi (Language I)"
-    },
-    {
-     "q": "'अपमान' शब्द में उपसर्ग है:",
-     "opts": [
-      "अप",
-      "अपम",
-      "मान",
-      "अ"
+     "exp_en": "Hans, Saraswati and Kadambini are Hindi magazines. The Illustrated Weekly of India was an English-language weekly.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "निम्नलिखित में से कौन-सी हिंदी की साहित्यिक पत्रिका नहीं है?",
+     "opts_hi": [
+      "हंस",
+      "सरस्वती",
+      "कादम्बिनी",
+      "द इलस्ट्रेटेड वीकली ऑफ़ इंडिया"
      ],
-     "ans": 0,
-     "exp_en": "अप + मान = अपमान; यहाँ उपसर्ग 'अप' है।",
-     "subject": "Hindi (Language I)"
+     "exp_hi": "हंस, सरस्वती और कादम्बिनी हिंदी की पत्रिकाएँ हैं। द इलस्ट्रेटेड वीकली ऑफ़ इंडिया अंग्रेज़ी का साप्ताहिक था।"
     },
     {
-     "q": "'नदी' शब्द का बहुवचन रूप है:",
+     "q": "Why should the objective statement of a lesson plan be written in terms of observable behaviour?",
      "opts": [
-      "नदियों",
-      "नदियाँ",
-      "नदीयाँ",
-      "नदिया"
-     ],
-     "ans": 1,
-     "exp_en": "ईकारांत स्त्रीलिंग शब्द 'नदी' का बहुवचन 'नदियाँ' होता है।",
-     "subject": "Hindi (Language I)"
-    },
-    {
-     "q": "'गोदान' उपन्यास के लेखक कौन हैं?",
-     "opts": [
-      "यशपाल",
-      "फणीश्वरनाथ रेणु",
-      "प्रेमचंद",
-      "जैनेंद्र कुमार"
+      "So that the plan becomes longer",
+      "So that the teacher need not teach",
+      "So that learning can be assessed after the lesson",
+      "So that the textbook can be changed"
      ],
      "ans": 2,
-     "exp_en": "गोदान (1936) प्रेमचंद का प्रसिद्ध उपन्यास है।",
-     "subject": "Hindi (Language I)"
+     "exp_en": "Objectives stated as observable behaviour can be measured, so the teacher can check whether learning has occurred.",
+     "subject": "Hindi (Language I)",
+     "q_hi": "पाठ-योजना के उद्देश्य-कथन को देखे जा सकने वाले व्यवहार के रूप में क्यों लिखा जाता है?",
+     "opts_hi": [
+      "ताकि योजना लंबी हो जाए",
+      "ताकि शिक्षक को पढ़ाना न पड़े",
+      "ताकि पाठ के बाद सीखने का मूल्यांकन किया जा सके",
+      "ताकि पाठ्यपुस्तक बदली जा सके"
+     ],
+     "exp_hi": "व्यवहारपरक उद्देश्य मापे जा सकते हैं, इसलिए शिक्षक जाँच सकता है कि सीखना हुआ या नहीं।"
     },
     {
-     "q": "हिंदी भाषा की लिपि कौन-सी है?",
+     "q": "Which of the following sentences is NOT correct in the passive voice, when the active sentence is 'The heavy rain destroyed the crops'?",
      "opts": [
-      "ब्राह्मी",
-      "गुरुमुखी",
-      "रोमन",
-      "देवनागरी"
+      "The crops were destroyed by the heavy rain.",
+      "The crops was destroyed by the heavy rain.",
+      "The crops had been destroyed by the heavy rain.",
+      "The crops are destroyed by the heavy rain."
      ],
-     "ans": 3,
-     "exp_en": "हिंदी देवनागरी लिपि में लिखी जाती है।",
-     "subject": "Hindi (Language I)"
-    },
-    {
-     "q": "Choose the synonym of 'Rapid'.",
-     "opts": [
-      "Quick",
-      "Slow",
-      "Weak",
-      "Silent"
-     ],
-     "ans": 0,
-     "exp_en": "'Rapid' means fast, so 'Quick' is the synonym.",
+     "ans": 1,
+     "exp_en": "The subject 'crops' is plural, so the past passive needs 'were destroyed', not 'was destroyed'. Option B has a verb agreement error. Options A, C and D are grammatically correct passives, though only A keeps the simple past tense of the active sentence.",
      "subject": "English (Language II)"
     },
     {
-     "q": "Choose the antonym of 'Ancient'.",
+     "q": "Which of the following is a common characteristic of a child with dyslexia?",
      "opts": [
-      "Antique",
-      "Modern",
+      "Difficulty in recognising letters and decoding words",
+      "Inability to hear any sounds",
+      "Complete lack of intelligence",
+      "Difficulty in walking and running"
+     ],
+     "ans": 0,
+     "exp_en": "Dyslexia is a learning difficulty that affects reading, spelling and decoding of letters and words. It is not related to intelligence, hearing or physical movement.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Which of the following sentences does NOT contain an adjective of quantity?",
+     "opts": [
+      "She has little money in her purse.",
+      "There is enough water in the jug.",
+      "The boy bought some sweets.",
+      "The tall boy won the race."
+     ],
+     "ans": 3,
+     "exp_en": "'Tall' describes quality (size), so it is an adjective of quality. In the other sentences, 'little', 'enough' and 'some' show quantity.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "In a Class 3 lesson, the teacher reads a short story aloud and the children listen carefully. Then she asks them questions about the story. Which skill is mainly being developed?",
+     "opts": [
+      "Listening",
+      "Writing",
+      "Speaking only",
+      "Reading aloud"
+     ],
+     "ans": 0,
+     "exp_en": "Children listen to the story and then show understanding by answering. The main skill developed is listening (comprehension), the first of the LSRW skills.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Read the passage and fill in the blank.\n\nMeena is a teacher of Class 2. Many children in her class cannot yet read words. Every day she shows them picture cards with the words written below and asks them to say the words aloud. She is using the ______ method.",
+     "opts": [
+      "picture-word",
+      "grammar-translation",
+      "lecture",
+      "dictation"
+     ],
+     "ans": 0,
+     "exp_en": "Showing picture cards with the matching words helps young learners connect meaning with written words. This is the picture-word (look-and-say) approach, suitable for beginners.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Which of the following poets is NOT associated with the Romantic Movement in English literature?",
+     "opts": [
+      "William Wordsworth",
+      "S. T. Coleridge",
+      "John Keats",
+      "Alexander Pope"
+     ],
+     "ans": 3,
+     "exp_en": "Wordsworth, Coleridge and Keats are Romantic poets. Alexander Pope belongs to the Neoclassical (Augustan) age.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "A teacher asks pupils to read a poem aloud with proper rhythm and expression before explaining its meaning. What is the most likely effect of this practice?",
+     "opts": [
+      "Pupils develop appreciation of the sound and beauty of the poem",
+      "Pupils stop needing to understand vocabulary",
+      "Pupils learn grammar rules automatically",
+      "Pupils lose interest in poetry"
+     ],
+     "ans": 0,
+     "exp_en": "Reading aloud with rhythm and expression helps learners enjoy the music of a poem and builds appreciation before analysis.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Choose the correct form of the verb: 'Neither the teacher nor the students ___ present in the class today.'",
+     "opts": [
+      "was",
+      "were",
+      "is",
+      "has been"
+     ],
+     "ans": 1,
+     "exp_en": "In a 'neither...nor' construction the verb agrees with the subject nearer to it. 'Students' is plural, so 'were' is correct.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Which idiom is associated with the result of doing something at the very last moment, causing failure or loss?",
+     "opts": [
+      "To beat about the bush",
+      "To miss the bus",
+      "To break the ice",
+      "To spill the beans"
+     ],
+     "ans": 1,
+     "exp_en": "'To miss the bus' means to lose an opportunity by being late or slow. 'Beat about the bush' means to avoid the main point, 'break the ice' means to start a conversation, and 'spill the beans' means to reveal a secret.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Find the odd one out among the following possessive pronouns.",
+     "opts": [
+      "Mine",
+      "Yours",
+      "Hers",
+      "Her"
+     ],
+     "ans": 3,
+     "exp_en": "Mine, yours and hers are possessive pronouns that stand alone without a noun. 'Her' is a possessive adjective and is used before a noun.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Ms. Rani wants her Class 2 students to describe a picture of a busy market. She writes on the board: 'There ___ many people in the market.' Which word should the students use to complete the sentence?",
+     "opts": [
+      "is",
+      "are",
+      "was being",
+      "has"
+     ],
+     "ans": 1,
+     "exp_en": "'Many people' is plural, so the plural verb 'are' is correct. 'There is' needs a singular noun; 'has' and 'was being' do not fit.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "A teacher is explaining correlative conjunctions. Which of the following sentences is NOT correct?",
+     "opts": [
+      "Neither the teacher nor the students were absent.",
+      "Either you apologise or you leave the room.",
+      "Not only did he sing but also he danced well.",
+      "Both Ravi and Sita are in Class 4."
+     ],
+     "ans": 2,
+     "exp_en": "With 'not only' at the start, the structure must be parallel: 'Not only did he sing, but he also danced well.' Option C wrongly places 'also' directly after 'but' and keeps the inversion in only one part, so it is faulty. The other sentences use correlatives correctly.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "A teacher is checking her students' sentences on 'affect' and 'effect'. Which of the following sentences is NOT correct?",
+     "opts": [
+      "Loud noise can affect children's concentration.",
+      "The effect of the medicine was quick.",
+      "The new rule will effect all the students in the school.",
+      "Good teaching has a positive effect on learning."
+     ],
+     "ans": 2,
+     "exp_en": "'Affect' (verb) means to influence. 'Effect' as a noun means result. In option C, the verb 'effect' (to bring about) is wrongly used; it should be 'affect'.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Fill in the blank with the correct feminine form: The masculine 'nephew' becomes ______ in the feminine gender.",
+     "opts": [
+      "niece",
+      "aunt",
+      "cousin",
+      "lady"
+     ],
+     "ans": 0,
+     "exp_en": "The feminine of 'nephew' is 'niece'.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Choose the option that does NOT match the author with the correct work: Fill in the blank: 'Gitanjali' was written by Rabindranath Tagore, 'Hamlet' was written by William Shakespeare, but 'Oliver Twist' was NOT written by ______.",
+     "opts": [
+      "Charles Dickens",
+      "Jane Austen",
+      "Both Dickens and Austen",
+      "None of these"
+     ],
+     "ans": 1,
+     "exp_en": "'Oliver Twist' was written by Charles Dickens, so it was not written by Jane Austen. Austen wrote 'Pride and Prejudice' and 'Emma'.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "The process by which a child learns his or her first language naturally, without formal instruction, is called ______.",
+     "opts": [
+      "Language acquisition",
+      "Language translation",
+      "Language testing",
+      "Language drilling"
+     ],
+     "ans": 0,
+     "exp_en": "Language acquisition is the natural, subconscious process of picking up a language through exposure and use, as children do with their mother tongue.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "In the sentence 'The wind whispered through the trees', the figure of speech is used because the poet gives human action to a natural object. The figure of speech is ______.",
+     "opts": [
+      "Simile",
+      "Personification",
+      "Metaphor",
+      "Alliteration"
+     ],
+     "ans": 1,
+     "exp_en": "Giving human qualities or actions (whispering) to a non-human thing (wind) is personification.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Which of the following words is the most appropriate antonym of 'ancient'?",
+     "opts": [
       "Old",
-      "Historic"
+      "Modern",
+      "Historic",
+      "Traditional"
      ],
      "ans": 1,
-     "exp_en": "Ancient means very old; its opposite is modern.",
+     "exp_en": "'Ancient' means belonging to the very distant past. Its opposite is 'modern', meaning belonging to the present or recent times. 'Old' and 'historic' are similar in meaning, and 'traditional' is not an opposite.",
      "subject": "English (Language II)"
     },
     {
-     "q": "She ______ to school every day.",
+     "q": "A teacher in Class 4 explains new English words by showing objects and pictures and by acting them out, without using the students' mother tongue. Which method is the teacher following?",
      "opts": [
-      "going",
-      "gone",
-      "goes",
-      "go"
+      "Grammar-Translation Method",
+      "Direct Method",
+      "Bilingual Method",
+      "Lecture Method"
      ],
-     "ans": 2,
-     "exp_en": "A singular third-person subject takes 'goes' in the simple present.",
+     "ans": 1,
+     "exp_en": "The Direct Method teaches the target language directly through objects, pictures and actions, avoiding translation into the mother tongue. The Grammar-Translation Method relies on translation and grammar rules.",
      "subject": "English (Language II)"
     },
     {
-     "q": "What is the plural of 'child'?",
+     "q": "Which of the following sentences uses the correct preposition to show the cause of the event? 'The match was cancelled ___ heavy rain.'",
      "opts": [
-      "childs",
-      "childes",
-      "childrens",
-      "children"
-     ],
-     "ans": 3,
-     "exp_en": "'Child' has an irregular plural: children.",
-     "subject": "English (Language II)"
-    },
-    {
-     "q": "Fill in the blank: He waited for ______ hour.",
-     "opts": [
-      "an",
-      "a",
-      "the",
-      "no article"
+      "because of",
+      "in spite of",
+      "instead of",
+      "according to"
      ],
      "ans": 0,
-     "exp_en": "'Hour' begins with a vowel sound, so 'an' is used.",
+     "exp_en": "'Because of' introduces the cause. 'In spite of' shows contrast, 'instead of' shows substitution and 'according to' shows source.",
      "subject": "English (Language II)"
     },
     {
-     "q": "What is the past tense of 'write'?",
+     "q": "Choose the correct indirect speech for: He said, \"I am happy.\"",
      "opts": [
-      "writes",
-      "wrote",
-      "written",
-      "writed"
+      "He said that he was happy.",
+      "He said that I am happy.",
+      "He said that he is being happy.",
+      "He said that he had been happy."
+     ],
+     "ans": 0,
+     "exp_en": "With a past reporting verb, the present tense 'am' changes to the past 'was', and the pronoun 'I' changes to 'he'.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Fill in the blank: She ___ her homework before her mother came home.",
+     "opts": [
+      "finishes",
+      "had finished",
+      "has finished",
+      "will finish"
      ],
      "ans": 1,
-     "exp_en": "write - wrote - written.",
+     "exp_en": "Two past actions occurred in sequence. The earlier action takes the past perfect ('had finished') and the later takes the simple past ('came').",
      "subject": "English (Language II)"
     },
     {
-     "q": "The idiom 'a piece of cake' means:",
+     "q": "Which of the following words is associated with the meaning 'huge' as a synonym?",
      "opts": [
-      "a small gift",
-      "a difficult task",
-      "something very easy",
-      "a sweet dish"
+      "Tiny",
+      "Enormous",
+      "Fragile",
+      "Narrow"
+     ],
+     "ans": 1,
+     "exp_en": "'Enormous' means very large and is a synonym of 'huge'. 'Tiny' is its antonym; 'fragile' and 'narrow' have different meanings.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Which of the following idiom meanings is NOT correct?",
+     "opts": [
+      "To break the ice – to start a conversation in a friendly way",
+      "A piece of cake – something very easy",
+      "To spill the beans – to keep a secret carefully",
+      "Once in a blue moon – very rarely"
      ],
      "ans": 2,
-     "exp_en": "'A piece of cake' means a task that is very easy.",
+     "exp_en": "'To spill the beans' means to reveal a secret, not to keep it. The other meanings are correct.",
      "subject": "English (Language II)"
     },
     {
-     "q": "The book is ______ the table.",
+     "q": "A teacher wants to introduce Indian authors to Class 5 students through their works. Which of the following author-work pairs is NOT correct?",
+     "opts": [
+      "Rabindranath Tagore – Gitanjali",
+      "R. K. Narayan – Malgudi Days",
+      "Ruskin Bond – The Blue Umbrella",
+      "Premchand – The Guide"
+     ],
+     "ans": 3,
+     "exp_en": "The Guide was written by R. K. Narayan. Premchand wrote works such as Godan and Idgah, mainly in Hindi and Urdu. The other three pairs are correct.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "The feminine of 'bachelor' is a ______ , while the word 'spinster' is used for an unmarried woman. Which of the following is a pair of masculine-feminine nouns with the correct feminine form?",
+     "opts": [
+      "Widower – Widow",
+      "Wizard – Witchess",
+      "Horse – Mare-horse",
+      "Nephew – Nieces"
+     ],
+     "ans": 0,
+     "exp_en": "The feminine of 'widower' is 'widow'. The correct feminine of 'wizard' is 'witch', of 'horse' is 'mare', and of 'nephew' is 'niece' (singular).",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "The heavy rain has badly ______ the wheat crop this year.",
+     "opts": [
+      "effected",
+      "affected",
+      "effect",
+      "affecting"
+     ],
+     "ans": 1,
+     "exp_en": "'Affect' is a verb meaning 'to influence'. The sentence needs the past participle 'affected' after 'has'. 'Effect' is usually a noun meaning 'result', and 'effected' means 'brought about'.",
+     "subject": "English (Language II)"
+    },
+    {
+     "q": "Choose the correct word to fill in the blank: She is fond ______ singing.",
      "opts": [
       "at",
-      "by",
-      "to",
-      "on"
-     ],
-     "ans": 3,
-     "exp_en": "'On' shows position on a surface.",
-     "subject": "English (Language II)"
-    },
-    {
-     "q": "Choose the correctly spelt word.",
-     "opts": [
-      "Necessary",
-      "Neccessary",
-      "Necesary",
-      "Necessery"
-     ],
-     "ans": 0,
-     "exp_en": "The correct spelling is N-e-c-e-s-s-a-r-y.",
-     "subject": "English (Language II)"
-    },
-    {
-     "q": "Change into passive voice: 'The teacher praised the student.'",
-     "opts": [
-      "The teacher was praised by the student.",
-      "The student was praised by the teacher.",
-      "The student is praised by the teacher.",
-      "The student has praised the teacher."
+      "of",
+      "for",
+      "with"
      ],
      "ans": 1,
-     "exp_en": "Simple past active becomes 'was/were + past participle' in passive voice.",
+     "exp_en": "The adjective 'fond' is followed by the preposition 'of': 'fond of'.",
      "subject": "English (Language II)"
     },
     {
-     "q": "What is 25% of 480?",
+     "q": "Read the passage and answer.\n\nRina's school is far from her village. Every morning she walks two kilometres to the bus stop. She then takes a bus for half an hour. On Fridays, however, her uncle drops her at school on his bicycle, so she reaches early.\n\nHow does Rina travel to school on Fridays?",
      "opts": [
-      "125",
-      "140",
-      "120",
-      "100"
+      "She walks two kilometres and takes a bus.",
+      "She goes by bus all the way.",
+      "Her uncle takes her on his bicycle.",
+      "She walks the whole way to school."
      ],
      "ans": 2,
-     "exp_en": "25% = 1/4, and 480 / 4 = 120.",
-     "subject": "Mathematics",
-     "q_hi": "480 का 25% कितना होता है?",
-     "opts_hi": [
-      "125",
-      "140",
-      "120",
-      "100"
-     ],
-     "exp_hi": "25% = 1/4, and 480 / 4 = 120."
+     "exp_en": "The passage says that on Fridays her uncle drops her at school on his bicycle. The other options describe her routine on the other days or are not mentioned.",
+     "subject": "English (Language II)"
     },
     {
-     "q": "What is the LCM of 12 and 18?",
+     "q": "In a Class 4 English lesson, the teacher writes on the board: \"Neither the teacher nor the students ____ present in the hall.\" Which verb form should complete the sentence correctly?",
      "opts": [
-      "6",
-      "72",
-      "54",
-      "36"
-     ],
-     "ans": 3,
-     "exp_en": "12 = 2^2 x 3, 18 = 2 x 3^2, so LCM = 2^2 x 3^2 = 36.",
-     "subject": "Mathematics",
-     "q_hi": "12 और 18 का ल.स.प. (LCM) क्या है?",
-     "opts_hi": [
-      "6",
-      "72",
-      "54",
-      "36"
-     ],
-     "exp_hi": "12 = 2^2 x 3, 18 = 2 x 3^2, so LCM = 2^2 x 3^2 = 36."
-    },
-    {
-     "q": "3/4 + 1/8 = ?",
-     "opts": [
-      "7/8",
-      "4/12",
-      "1/2",
-      "5/8"
-     ],
-     "ans": 0,
-     "exp_en": "3/4 = 6/8, so 6/8 + 1/8 = 7/8.",
-     "subject": "Mathematics",
-     "q_hi": "3/4 + 1/8 = ?",
-     "opts_hi": [
-      "7/8",
-      "4/12",
-      "1/2",
-      "5/8"
-     ],
-     "exp_hi": "3/4 = 6/8, so 6/8 + 1/8 = 7/8."
-    },
-    {
-     "q": "Area of a rectangle of length 12 cm and breadth 5 cm is:",
-     "opts": [
-      "120 cm²",
-      "60 cm²",
-      "34 cm²",
-      "17 cm²"
+      "is",
+      "are",
+      "was being",
+      "has been"
      ],
      "ans": 1,
-     "exp_en": "Area = length x breadth = 12 x 5 = 60 cm².",
-     "subject": "Mathematics",
-     "q_hi": "लंबाई 12 सेमी और चौड़ाई 5 सेमी वाले आयत का क्षेत्रफल है:",
-     "opts_hi": [
-      "120 cm²",
-      "60 cm²",
-      "34 cm²",
-      "17 cm²"
-     ],
-     "exp_hi": "Area = length x breadth = 12 x 5 = 60 cm²."
+     "exp_en": "With 'neither...nor', the verb agrees with the subject nearest to it. Here the nearer subject is 'students' (plural), so the plural verb 'are' is correct.",
+     "subject": "English (Language II)"
     },
     {
-     "q": "What is the HCF of 24 and 36?",
+     "q": "How many odd days are there in 100 years?",
      "opts": [
-      "8",
-      "72",
-      "12",
+      "1",
+      "3",
+      "5",
       "6"
      ],
      "ans": 2,
-     "exp_en": "Common factors of 24 and 36: 1, 2, 3, 4, 6, 12. The highest is 12.",
+     "exp_en": "100 years have 24 leap years and 76 ordinary years. Odd days = 76 × 1 + 24 × 2 = 124. 124 ÷ 7 leaves remainder 5, so there are 5 odd days.",
      "subject": "Mathematics",
-     "q_hi": "24 और 36 का म.स.प. (HCF) क्या है?",
+     "q_hi": "100 वर्षों में कितने विषम दिन होते हैं?",
      "opts_hi": [
-      "8",
-      "72",
-      "12",
+      "1",
+      "3",
+      "5",
       "6"
      ],
-     "exp_hi": "Common factors of 24 and 36: 1, 2, 3, 4, 6, 12. The highest is 12."
+     "exp_hi": "100 वर्षों में 24 लीप वर्ष और 76 सामान्य वर्ष होते हैं। विषम दिन = 76 × 1 + 24 × 2 = 124। 124 को 7 से भाग देने पर शेष 5 बचता है, अतः 5 विषम दिन होते हैं।"
     },
     {
-     "q": "Simplify: 15 x 4 - 10 / 2",
+     "q": "The value of 7⁰ is:",
      "opts": [
-      "25",
-      "50",
-      "60",
-      "55"
-     ],
-     "ans": 3,
-     "exp_en": "By BODMAS: 60 - 5 = 55.",
-     "subject": "Mathematics",
-     "q_hi": "सरल कीजिए: 15 x 4 - 10 / 2",
-     "opts_hi": [
-      "25",
-      "50",
-      "60",
-      "55"
-     ],
-     "exp_hi": "By BODMAS: 60 - 5 = 55."
-    },
-    {
-     "q": "The perimeter of a square of side 9 cm is:",
-     "opts": [
-      "36 cm",
-      "18 cm",
-      "81 cm",
-      "27 cm"
-     ],
-     "ans": 0,
-     "exp_en": "Perimeter = 4 x side = 4 x 9 = 36 cm.",
-     "subject": "Mathematics",
-     "q_hi": "भुजा 9 सेमी वाले वर्ग का परिमाप है:",
-     "opts_hi": [
-      "36 cm",
-      "18 cm",
-      "81 cm",
-      "27 cm"
-     ],
-     "exp_hi": "Perimeter = 4 x side = 4 x 9 = 36 cm."
-    },
-    {
-     "q": "Which is the greatest fraction?",
-     "opts": [
-      "1/2",
-      "4/5",
-      "3/5",
-      "2/3"
+      "0",
+      "1",
+      "7",
+      "Not defined"
      ],
      "ans": 1,
-     "exp_en": "In decimals: 0.8, 0.6, 0.67 and 0.5, so 4/5 is the greatest.",
+     "exp_en": "Any non-zero number raised to the power 0 is equal to 1, so 7⁰ = 1.",
      "subject": "Mathematics",
-     "q_hi": "सबसे बड़ी भिन्न कौन-सी है?",
+     "q_hi": "7⁰ का मान है:",
      "opts_hi": [
-      "1/2",
-      "4/5",
-      "3/5",
-      "2/3"
+      "0",
+      "1",
+      "7",
+      "परिभाषित नहीं"
      ],
-     "exp_hi": "In decimals: 0.8, 0.6, 0.67 and 0.5, so 4/5 is the greatest."
+     "exp_hi": "किसी भी अशून्य संख्या की घात 0 होने पर मान 1 होता है, अतः 7⁰ = 1।"
     },
     {
-     "q": "A car covers 60 km in 2 hours. Its speed is:",
+     "q": "Which one of the following conversions from 12-hour time to 24-hour time is incorrect?",
      "opts": [
-      "20 km/h",
-      "62 km/h",
-      "30 km/h",
-      "120 km/h"
+      "1:00 PM = 13:00",
+      "5:30 PM = 17:30",
+      "8:20 PM = 18:20",
+      "10:15 PM = 22:15"
      ],
      "ans": 2,
-     "exp_en": "Speed = distance / time = 60 / 2 = 30 km/h.",
+     "exp_en": "For PM times, add 12 to the hour. 8:20 PM = 20:20, not 18:20. The others are correct.",
      "subject": "Mathematics",
-     "q_hi": "एक कार 2 घंटे में 60 किमी चलती है। उसकी चाल है:",
+     "q_hi": "12 घंटे वाले समय से 24 घंटे वाले समय में निम्नलिखित में से कौन-सा परिवर्तन गलत है?",
      "opts_hi": [
-      "20 km/h",
-      "62 km/h",
-      "30 km/h",
-      "120 km/h"
+      "अपराह्न 1:00 = 13:00",
+      "अपराह्न 5:30 = 17:30",
+      "अपराह्न 8:20 = 18:20",
+      "अपराह्न 10:15 = 22:15"
      ],
-     "exp_hi": "Speed = distance / time = 60 / 2 = 30 km/h."
+     "exp_hi": "अपराह्न (PM) समय में घंटे में 12 जोड़ते हैं। 8:20 PM = 20:20 होता है, 18:20 नहीं। शेष परिवर्तन सही हैं।"
     },
     {
-     "q": "The sum of the angles of a triangle is:",
+     "q": "The method of finding the HCF of two numbers by repeated division is associated with:",
      "opts": [
-      "90°",
-      "270°",
-      "360°",
-      "180°"
-     ],
-     "ans": 3,
-     "exp_en": "The interior angles of any triangle add up to 180°.",
-     "subject": "Mathematics",
-     "q_hi": "त्रिभुज के तीनों कोणों का योग होता है:",
-     "opts_hi": [
-      "90°",
-      "270°",
-      "360°",
-      "180°"
-     ],
-     "exp_hi": "The interior angles of any triangle add up to 180°."
-    },
-    {
-     "q": "The process by which green plants make their food is called:",
-     "opts": [
-      "Photosynthesis",
-      "Respiration",
-      "Transpiration",
-      "Digestion"
+      "Euclid",
+      "Aryabhata",
+      "Brahmagupta",
+      "Pythagoras"
      ],
      "ans": 0,
-     "exp_en": "Plants use sunlight, water and carbon dioxide to make glucose; this is photosynthesis.",
-     "subject": "Environmental Studies",
-     "q_hi": "हरे पौधे जिस प्रक्रिया से अपना भोजन बनाते हैं उसे कहते हैं:",
+     "exp_en": "Euclid's division algorithm, given in his Elements, finds the HCF of two numbers by repeated division.",
+     "subject": "Mathematics",
+     "q_hi": "बार-बार भाग देकर दो संख्याओं का म.स.प. (HCF) ज्ञात करने की विधि किससे संबंधित है?",
      "opts_hi": [
-      "प्रकाश संश्लेषण",
-      "श्वसन",
-      "वाष्पोत्सर्जन",
-      "पाचन"
+      "यूक्लिड",
+      "आर्यभट्ट",
+      "ब्रह्मगुप्त",
+      "पाइथागोरस"
      ],
-     "exp_hi": "पौधे सूर्य के प्रकाश, जल और कार्बन डाइऑक्साइड से ग्लूकोज बनाते हैं; यही प्रकाश संश्लेषण है।"
+     "exp_hi": "यूक्लिड की विभाजन एल्गोरिदम, जो उनकी पुस्तक 'एलिमेंट्स' में दी गई है, बार-बार भाग देकर दो संख्याओं का म.स.प. ज्ञात करती है।"
     },
     {
-     "q": "Which gas do we inhale for respiration?",
+     "q": "A teacher tells the class: \"A shopkeeper increases the price of an article of ₹100 by 10%. Later he decreases the new price by 10%.\" What is the final price of the article?",
      "opts": [
-      "Hydrogen",
-      "Oxygen",
-      "Carbon dioxide",
-      "Nitrogen"
+      "₹100",
+      "₹99",
+      "₹101",
+      "₹98"
      ],
      "ans": 1,
-     "exp_en": "We inhale oxygen and exhale carbon dioxide.",
-     "subject": "Environmental Studies",
-     "q_hi": "श्वसन के लिए हम कौन-सी गैस अंदर लेते हैं?",
+     "exp_en": "After a 10% increase the price is ₹110. A 10% decrease on ₹110 is ₹11, so the final price is ₹110 − ₹11 = ₹99.",
+     "subject": "Mathematics",
+     "q_hi": "एक अध्यापक कक्षा में कहता है: \"एक दुकानदार ₹100 की वस्तु का मूल्य 10% बढ़ा देता है। बाद में वह नए मूल्य को 10% घटा देता है।\" वस्तु का अंतिम मूल्य क्या है?",
      "opts_hi": [
-      "हाइड्रोजन",
-      "ऑक्सीजन",
-      "कार्बन डाइऑक्साइड",
-      "नाइट्रोजन"
+      "₹100",
+      "₹99",
+      "₹101",
+      "₹98"
      ],
-     "exp_hi": "हम ऑक्सीजन अंदर लेते हैं और कार्बन डाइऑक्साइड बाहर छोड़ते हैं।"
+     "exp_hi": "10% बढ़ाने पर मूल्य ₹110 हो जाता है। ₹110 का 10% = ₹11 घटाने पर अंतिम मूल्य ₹110 − ₹11 = ₹99 होता है।"
     },
     {
-     "q": "Which of the following is a renewable source of energy?",
+     "q": "The unit digit of 7^4 × 3^4 is ______.",
      "opts": [
-      "Petroleum",
-      "Natural gas",
-      "Solar energy",
-      "Coal"
+      "1",
+      "3",
+      "7",
+      "9"
+     ],
+     "ans": 0,
+     "exp_en": "7^4 = 2401 has unit digit 1; 3^4 = 81 has unit digit 1. Product of unit digits 1 × 1 = 1, so the unit digit is 1.",
+     "subject": "Mathematics",
+     "q_hi": "7^4 × 3^4 का इकाई अंक ______ है।",
+     "opts_hi": [
+      "1",
+      "3",
+      "7",
+      "9"
+     ],
+     "exp_hi": "7^4 = 2401 का इकाई अंक 1 है; 3^4 = 81 का इकाई अंक 1 है। 1 × 1 = 1, अतः इकाई अंक 1 है।"
+    },
+    {
+     "q": "Which one of the following pairs of a mathematician and his work/contribution is NOT correctly matched?",
+     "opts": [
+      "Euclid – Elements",
+      "Aryabhata – Aryabhatiya",
+      "Brahmagupta – Brahmasphutasiddhanta",
+      "Bhaskaracharya – Elements"
+     ],
+     "ans": 3,
+     "exp_en": "Elements was written by Euclid. Bhaskaracharya wrote Lilavati and Siddhanta Shiromani, so option D is incorrectly matched.",
+     "subject": "Mathematics",
+     "q_hi": "निम्नलिखित में से कौन-सा गणितज्ञ और उसके कार्य/योगदान का जोड़ा सही सुमेलित नहीं है?",
+     "opts_hi": [
+      "यूक्लिड – एलिमेंट्स",
+      "आर्यभट – आर्यभटीय",
+      "ब्रह्मगुप्त – ब्रह्मस्फुटसिद्धान्त",
+      "भास्कराचार्य – एलिमेंट्स"
+     ],
+     "exp_hi": "एलिमेंट्स यूक्लिड की रचना है। भास्कराचार्य ने लीलावती और सिद्धान्त शिरोमणि लिखी, अतः विकल्प D गलत सुमेलित है।"
+    },
+    {
+     "q": "In a class, the teacher asks: \"A pencil costs 250 paise. How many rupees is this?\" The correct answer is:",
+     "opts": [
+      "₹ 25",
+      "₹ 2.50",
+      "₹ 0.25",
+      "₹ 250"
+     ],
+     "ans": 1,
+     "exp_en": "100 paise = ₹1, so 250 paise = 250 ÷ 100 = ₹2.50.",
+     "subject": "Mathematics",
+     "q_hi": "कक्षा में शिक्षक पूछते हैं: \"एक पेंसिल की कीमत 250 पैसे है। यह कितने रुपये के बराबर है?\" सही उत्तर है:",
+     "opts_hi": [
+      "₹ 25",
+      "₹ 2.50",
+      "₹ 0.25",
+      "₹ 250"
+     ],
+     "exp_hi": "100 पैसे = ₹1, अतः 250 पैसे = 250 ÷ 100 = ₹2.50।"
+    },
+    {
+     "q": "A train covers 270 km in 3 hours. Its speed is:",
+     "opts": [
+      "80 km/h",
+      "90 km/h",
+      "810 km/h",
+      "267 km/h"
+     ],
+     "ans": 1,
+     "exp_en": "Speed = distance ÷ time = 270 ÷ 3 = 90 km/h.",
+     "subject": "Mathematics",
+     "q_hi": "एक रेलगाड़ी 3 घंटे में 270 किमी की दूरी तय करती है। उसकी चाल है:",
+     "opts_hi": [
+      "80 किमी/घंटा",
+      "90 किमी/घंटा",
+      "810 किमी/घंटा",
+      "267 किमी/घंटा"
+     ],
+     "exp_hi": "चाल = दूरी ÷ समय = 270 ÷ 3 = 90 किमी/घंटा।"
+    },
+    {
+     "q": "How many squares of all sizes are there in a 3 × 3 grid of unit squares?",
+     "opts": [
+      "9",
+      "13",
+      "14",
+      "16"
      ],
      "ans": 2,
-     "exp_en": "Solar energy is renewable; coal, petroleum and natural gas are fossil fuels.",
-     "subject": "Environmental Studies",
-     "q_hi": "निम्नलिखित में से कौन नवीकरणीय ऊर्जा स्रोत है?",
+     "exp_en": "1×1 squares: 9; 2×2 squares: 4; 3×3 square: 1. Total = 9 + 4 + 1 = 14.",
+     "subject": "Mathematics",
+     "q_hi": "इकाई वर्गों की 3 × 3 ग्रिड में सभी आकारों के कुल कितने वर्ग हैं?",
      "opts_hi": [
-      "पेट्रोलियम",
-      "प्राकृतिक गैस",
-      "सौर ऊर्जा",
-      "कोयला"
+      "9",
+      "13",
+      "14",
+      "16"
      ],
-     "exp_hi": "सौर ऊर्जा नवीकरणीय है; कोयला, पेट्रोलियम और प्राकृतिक गैस जीवाश्म ईंधन हैं।"
+     "exp_hi": "1×1 वर्ग: 9; 2×2 वर्ग: 4; 3×3 वर्ग: 1। कुल = 9 + 4 + 1 = 14।"
     },
     {
-     "q": "Which is the largest planet of the Solar System?",
+     "q": "If triangle ABC is similar to triangle PQR and the ratio of their corresponding sides is 2 : 3, then the ratio of their areas is:",
      "opts": [
+      "2 : 3",
+      "4 : 9",
+      "8 : 27",
+      "4 : 6"
+     ],
+     "ans": 1,
+     "exp_en": "The ratio of areas of similar triangles equals the square of the ratio of corresponding sides: (2/3)^2 = 4/9, so 4 : 9.",
+     "subject": "Mathematics",
+     "q_hi": "यदि त्रिभुज ABC त्रिभुज PQR के समरूप है और उनकी संगत भुजाओं का अनुपात 2 : 3 है, तो उनके क्षेत्रफलों का अनुपात होगा:",
+     "opts_hi": [
+      "2 : 3",
+      "4 : 9",
+      "8 : 27",
+      "4 : 6"
+     ],
+     "exp_hi": "समरूप त्रिभुजों के क्षेत्रफलों का अनुपात संगत भुजाओं के अनुपात के वर्ग के बराबर होता है: (2/3)^2 = 4/9, अतः 4 : 9।"
+    },
+    {
+     "q": "Which of the following statements is NOT correct?",
+     "opts": [
+      "If the side of a square is doubled, its perimeter is doubled",
+      "If the side of a square is doubled, its area becomes four times",
+      "If the length of a rectangle is doubled, keeping breadth the same, its area is doubled",
+      "If the side of a square is doubled, its area is doubled"
+     ],
+     "ans": 3,
+     "exp_en": "Doubling the side gives area (2a)^2 = 4a^2, which is four times, not double. So statement D is incorrect.",
+     "subject": "Mathematics",
+     "q_hi": "निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+     "opts_hi": [
+      "यदि वर्ग की भुजा दोगुनी कर दी जाए, तो उसका परिमाप दोगुना हो जाता है",
+      "यदि वर्ग की भुजा दोगुनी कर दी जाए, तो उसका क्षेत्रफल चार गुना हो जाता है",
+      "यदि आयत की लंबाई दोगुनी कर दी जाए और चौड़ाई वही रहे, तो उसका क्षेत्रफल दोगुना हो जाता है",
+      "यदि वर्ग की भुजा दोगुनी कर दी जाए, तो उसका क्षेत्रफल दोगुना हो जाता है"
+     ],
+     "exp_hi": "भुजा दोगुनी करने पर क्षेत्रफल (2a)^2 = 4a^2 होता है, यानी चार गुना, दोगुना नहीं। अतः कथन D गलत है।"
+    },
+    {
+     "q": "The range of the data 12, 7, 15, 9, 20, 5 is:",
+     "opts": [
+      "10",
+      "15",
+      "20",
+      "25"
+     ],
+     "ans": 1,
+     "exp_en": "Range = highest value - lowest value = 20 - 5 = 15.",
+     "subject": "Mathematics",
+     "q_hi": "आँकड़ों 12, 7, 15, 9, 20, 5 का परिसर (रेंज) है:",
+     "opts_hi": [
+      "10",
+      "15",
+      "20",
+      "25"
+     ],
+     "exp_hi": "परिसर = अधिकतम मान - न्यूनतम मान = 20 - 5 = 15।"
+    },
+    {
+     "q": "Which of the following fractions is NOT equal to the others?",
+     "opts": [
+      "2/3",
+      "4/6",
+      "6/9",
+      "8/10"
+     ],
+     "ans": 3,
+     "exp_en": "2/3 = 4/6 = 6/9, while 8/10 = 4/5, which is different.",
+     "subject": "Mathematics",
+     "q_hi": "निम्नलिखित में से कौन-सी भिन्न अन्य भिन्नों के बराबर नहीं है?",
+     "opts_hi": [
+      "2/3",
+      "4/6",
+      "6/9",
+      "8/10"
+     ],
+     "exp_hi": "2/3 = 4/6 = 6/9, जबकि 8/10 = 4/5, जो भिन्न है।"
+    },
+    {
+     "q": "The product of a non-zero number and its reciprocal is always ______.",
+     "opts": [
+      "0",
+      "1",
+      "the number itself",
+      "2"
+     ],
+     "ans": 1,
+     "exp_en": "The reciprocal of x is 1/x, and x × (1/x) = 1 for every non-zero x.",
+     "subject": "Mathematics",
+     "q_hi": "किसी शून्येतर संख्या और उसके व्युत्क्रम का गुणनफल सदैव ______ होता है।",
+     "opts_hi": [
+      "0",
+      "1",
+      "संख्या स्वयं",
+      "2"
+     ],
+     "exp_hi": "x का व्युत्क्रम 1/x है और प्रत्येक शून्येतर x के लिए x × (1/x) = 1 होता है।"
+    },
+    {
+     "q": "In a Class 5 lesson, the teacher asks students to find all the factors of 29. Students find only 1 and 29. Why does 29 have exactly two factors?",
+     "opts": [
+      "Because 29 is an odd number",
+      "Because 29 is a prime number",
+      "Because 29 is greater than 20",
+      "Because 29 is not a multiple of 2"
+     ],
+     "ans": 1,
+     "exp_en": "A prime number has exactly two factors, 1 and itself. 29 is prime. Odd numbers such as 9 or 15 can have more than two factors, so being odd is not the cause.",
+     "subject": "Mathematics",
+     "q_hi": "कक्षा 5 की एक पाठ में शिक्षक विद्यार्थियों से 29 के सभी गुणनखंड ज्ञात करने को कहते हैं। विद्यार्थियों को केवल 1 और 29 मिलते हैं। 29 के केवल दो गुणनखंड क्यों हैं?",
+     "opts_hi": [
+      "क्योंकि 29 एक विषम संख्या है",
+      "क्योंकि 29 एक अभाज्य संख्या है",
+      "क्योंकि 29, 20 से बड़ी है",
+      "क्योंकि 29, 2 का गुणज नहीं है"
+     ],
+     "exp_hi": "अभाज्य संख्या के ठीक दो गुणनखंड होते हैं: 1 और वह स्वयं। 29 अभाज्य है। 9 या 15 जैसी विषम संख्याओं के दो से अधिक गुणनखंड हो सकते हैं, इसलिए विषम होना कारण नहीं है।"
+    },
+    {
+     "q": "A number is divisible by 9 if the sum of its digits is divisible by:",
+     "opts": [
+      "3",
+      "6",
+      "9",
+      "18"
+     ],
+     "ans": 2,
+     "exp_en": "The divisibility rule for 9: a number is divisible by 9 if the sum of its digits is divisible by 9.",
+     "subject": "Mathematics",
+     "q_hi": "कोई संख्या 9 से विभाज्य होती है यदि उसके अंकों का योग किससे विभाज्य हो?",
+     "opts_hi": [
+      "3",
+      "6",
+      "9",
+      "18"
+     ],
+     "exp_hi": "9 की विभाज्यता का नियम: यदि किसी संख्या के अंकों का योग 9 से विभाज्य हो, तो वह संख्या 9 से विभाज्य होती है।"
+    },
+    {
+     "q": "The sum of three consecutive natural numbers is always a multiple of:",
+     "opts": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "ans": 1,
+     "exp_en": "Let the numbers be n, n+1, n+2. Their sum is 3n+3 = 3(n+1), which is always a multiple of 3. It need not be a multiple of 2 (1+2+3=6 works, but 2+3+4=9 is odd), nor of 4 or 6.",
+     "subject": "Mathematics",
+     "q_hi": "तीन क्रमागत प्राकृत संख्याओं का योग सदैव किसका गुणज होता है?",
+     "opts_hi": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "exp_hi": "संख्याएँ n, n+1, n+2 लें। योग 3n+3 = 3(n+1) है, जो सदैव 3 का गुणज है। यह 2 का गुणज होना आवश्यक नहीं (2+3+4=9 विषम है), न ही 4 या 6 का।"
+    },
+    {
+     "q": "If the area of a square is 144 square cm, then the length of its side is ____ cm, because side = square root of the area.",
+     "opts": [
+      "10",
+      "12",
+      "14",
+      "72"
+     ],
+     "ans": 1,
+     "exp_en": "Area = side², so side = √144 = 12 cm, since 12 × 12 = 144.",
+     "subject": "Mathematics",
+     "q_hi": "यदि एक वर्ग का क्षेत्रफल 144 वर्ग सेमी है, तो उसकी भुजा की लंबाई ____ सेमी है, क्योंकि भुजा = क्षेत्रफल का वर्गमूल।",
+     "opts_hi": [
+      "10",
+      "12",
+      "14",
+      "72"
+     ],
+     "exp_hi": "क्षेत्रफल = भुजा², अतः भुजा = √144 = 12 सेमी, क्योंकि 12 × 12 = 144।"
+    },
+    {
+     "q": "A teacher wants Class 3 children to understand place value of numbers. Which of the following practices is NOT appropriate?",
+     "opts": [
+      "Using bundles of sticks and loose sticks to show tens and ones",
+      "Using an abacus to show hundreds, tens and ones",
+      "Asking children to memorise rules without any concrete material",
+      "Asking children to make numbers using number cards"
+     ],
+     "ans": 2,
+     "exp_en": "Primary children learn best through concrete materials and activities. Rote memorisation without concrete material does not build understanding of place value, so it is not appropriate.",
+     "subject": "Mathematics",
+     "q_hi": "एक शिक्षक कक्षा 3 के बच्चों को स्थानीय मान समझाना चाहता है। निम्नलिखित में से कौन-सा अभ्यास उपयुक्त नहीं है?",
+     "opts_hi": [
+      "इकाई और दहाई दिखाने के लिए तीलियों के बंडल और खुली तीलियों का प्रयोग",
+      "सैकड़ा, दहाई और इकाई दिखाने के लिए गिनतारा (अबेकस) का प्रयोग",
+      "बिना किसी मूर्त सामग्री के बच्चों से नियम रटवाना",
+      "बच्चों से संख्या कार्डों से संख्याएँ बनवाना"
+     ],
+     "exp_hi": "प्राथमिक स्तर के बच्चे मूर्त सामग्री और गतिविधियों से सबसे अच्छा सीखते हैं। मूर्त सामग्री के बिना रटवाना स्थानीय मान की समझ विकसित नहीं करता, इसलिए यह उपयुक्त नहीं है।"
+    },
+    {
+     "q": "Which of the following is NOT a correct statement about linear equations in one variable?",
+     "opts": [
+      "The highest power of the variable is 1",
+      "Its solution is the value of the variable that makes both sides equal",
+      "Adding the same number to both sides changes its solution",
+      "It has at most one solution"
+     ],
+     "ans": 2,
+     "exp_en": "Adding the same number to both sides of an equation does not change its solution. So statement C is incorrect.",
+     "subject": "Mathematics",
+     "q_hi": "एक चर वाले रैखिक समीकरणों के बारे में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+     "opts_hi": [
+      "चर की उच्चतम घात 1 होती है",
+      "इसका हल चर का वह मान है जो दोनों पक्षों को बराबर करता है",
+      "दोनों पक्षों में समान संख्या जोड़ने से इसका हल बदल जाता है",
+      "इसका अधिकतम एक हल होता है"
+     ],
+     "exp_hi": "समीकरण के दोनों पक्षों में समान संख्या जोड़ने से उसका हल नहीं बदलता। अतः कथन C गलत है।"
+    },
+    {
+     "q": "In class, a teacher draws two angles that add up to 90° and asks the students to name the relationship. If one angle is 35°, the other angle and the relationship are:",
+     "opts": [
+      "55°, complementary",
+      "145°, supplementary",
+      "55°, supplementary",
+      "145°, complementary"
+     ],
+     "ans": 0,
+     "exp_en": "Angles adding to 90° are complementary. 90° - 35° = 55°.",
+     "subject": "Mathematics",
+     "q_hi": "कक्षा में अध्यापक दो कोण बनाते हैं जिनका योग 90° है और विद्यार्थियों से उनका संबंध पूछते हैं। यदि एक कोण 35° है, तो दूसरा कोण और संबंध है:",
+     "opts_hi": [
+      "55°, पूरक",
+      "145°, संपूरक",
+      "55°, संपूरक",
+      "145°, पूरक"
+     ],
+     "exp_hi": "जिन कोणों का योग 90° हो वे पूरक कोण होते हैं। 90° - 35° = 55°।"
+    },
+    {
+     "q": "Which of the following is associated with the formula for the volume of a cuboid?",
+     "opts": [
+      "length × breadth × height",
+      "2(length + breadth)",
+      "½ × base × height",
+      "2(lb + bh + hl)"
+     ],
+     "ans": 0,
+     "exp_en": "Volume of a cuboid = l × b × h. Option D is the total surface area, and C is the area of a triangle.",
+     "subject": "Mathematics",
+     "q_hi": "निम्नलिखित में से कौन-सा सूत्र घनाभ के आयतन से संबंधित है?",
+     "opts_hi": [
+      "लंबाई × चौड़ाई × ऊँचाई",
+      "2(लंबाई + चौड़ाई)",
+      "½ × आधार × ऊँचाई",
+      "2(lb + bh + hl)"
+     ],
+     "exp_hi": "घनाभ का आयतन = l × b × h। विकल्प D कुल पृष्ठीय क्षेत्रफल तथा C त्रिभुज का क्षेत्रफल है।"
+    },
+    {
+     "q": "If two triangles are similar and their corresponding sides are in the ratio 2 : 3, the ratio of their areas is:",
+     "opts": [
+      "2 : 3",
+      "4 : 9",
+      "9 : 4",
+      "8 : 27"
+     ],
+     "ans": 1,
+     "exp_en": "The ratio of areas of similar triangles equals the square of the ratio of corresponding sides: 2² : 3² = 4 : 9.",
+     "subject": "Mathematics",
+     "q_hi": "यदि दो त्रिभुज समरूप हैं और उनकी संगत भुजाओं का अनुपात 2 : 3 है, तो उनके क्षेत्रफलों का अनुपात है:",
+     "opts_hi": [
+      "2 : 3",
+      "4 : 9",
+      "9 : 4",
+      "8 : 27"
+     ],
+     "exp_hi": "समरूप त्रिभुजों के क्षेत्रफलों का अनुपात संगत भुजाओं के अनुपात के वर्ग के बराबर होता है: 2² : 3² = 4 : 9।"
+    },
+    {
+     "q": "If the side of a square is doubled, its perimeter becomes _____ times the original perimeter and its area becomes _____ times the original area.",
+     "opts": [
+      "2, 4",
+      "4, 2",
+      "2, 2",
+      "4, 4"
+     ],
+     "ans": 0,
+     "exp_en": "Perimeter = 4s becomes 8s, so 2 times. Area = s² becomes (2s)² = 4s², so 4 times.",
+     "subject": "Mathematics",
+     "q_hi": "यदि किसी वर्ग की भुजा दोगुनी कर दी जाए, तो उसका परिमाप मूल परिमाप का _____ गुना और क्षेत्रफल मूल क्षेत्रफल का _____ गुना हो जाता है।",
+     "opts_hi": [
+      "2, 4",
+      "4, 2",
+      "2, 2",
+      "4, 4"
+     ],
+     "exp_hi": "परिमाप 4s से 8s हो जाता है, अर्थात 2 गुना। क्षेत्रफल s² से (2s)² = 4s² हो जाता है, अर्थात 4 गुना।"
+    },
+    {
+     "q": "Which of the following years will NOT have 29 days in February?",
+     "opts": [
+      "1600",
+      "2012",
+      "2100",
+      "2400"
+     ],
+     "ans": 2,
+     "exp_en": "A century year is a leap year only if it is divisible by 400. 1600 and 2400 are divisible by 400 and 2012 is divisible by 4. 2100 is not divisible by 400, so it is not a leap year.",
+     "subject": "Mathematics",
+     "q_hi": "निम्नलिखित में से किस वर्ष की फरवरी में 29 दिन नहीं होंगे?",
+     "opts_hi": [
+      "1600",
+      "2012",
+      "2100",
+      "2400"
+     ],
+     "exp_hi": "शताब्दी वर्ष तभी अधिवर्ष होता है जब वह 400 से विभाज्य हो। 1600 और 2400, 400 से विभाज्य हैं और 2012, 4 से विभाज्य है। 2100, 400 से विभाज्य नहीं है, इसलिए यह अधिवर्ष नहीं है।"
+    },
+    {
+     "q": "A train leaves a station at 9:45 a.m. and the journey takes 3 hours 30 minutes. The train will reach its destination at ______.",
+     "opts": [
+      "12:15 p.m.",
+      "1:15 p.m.",
+      "1:30 p.m.",
+      "12:45 p.m."
+     ],
+     "ans": 1,
+     "exp_en": "9:45 + 3 hours = 12:45 p.m.; adding 30 minutes gives 1:15 p.m.",
+     "subject": "Mathematics",
+     "q_hi": "एक रेलगाड़ी स्टेशन से प्रातः 9:45 बजे चलती है और यात्रा में 3 घंटे 30 मिनट लगते हैं। रेलगाड़ी ______ बजे गंतव्य पर पहुँचेगी।",
+     "opts_hi": [
+      "अपराह्न 12:15",
+      "अपराह्न 1:15",
+      "अपराह्न 1:30",
+      "अपराह्न 12:45"
+     ],
+     "exp_hi": "9:45 + 3 घंटे = अपराह्न 12:45; इसमें 30 मिनट जोड़ने पर अपराह्न 1:15 होता है।"
+    },
+    {
+     "q": "If the price of an article is increased by 10% and then again increased by 10%, the net increase in price is:",
+     "opts": [
+      "20%",
+      "21%",
+      "22%",
+      "19%"
+     ],
+     "ans": 1,
+     "exp_en": "Let the price be 100. After the first increase it is 110. After the second increase it is 110 + 11 = 121. The net increase is 21%.",
+     "subject": "Mathematics",
+     "q_hi": "यदि किसी वस्तु का मूल्य 10% बढ़ाया जाए और फिर पुनः 10% बढ़ाया जाए, तो मूल्य में कुल वृद्धि कितनी होगी?",
+     "opts_hi": [
+      "20%",
+      "21%",
+      "22%",
+      "19%"
+     ],
+     "exp_hi": "मान लें मूल्य 100 है। पहली वृद्धि के बाद 110 होगा। दूसरी वृद्धि के बाद 110 + 11 = 121 होगा। कुल वृद्धि 21% है।"
+    },
+    {
+     "q": "2 is the only even prime number because:",
+     "opts": [
+      "it is the smallest natural number",
+      "every other even number is divisible by 2 and so has more than two factors",
+      "it has no factors at all",
+      "it is divisible by 4"
+     ],
+     "ans": 1,
+     "exp_en": "A prime number has exactly two factors, 1 and itself. Any even number greater than 2 is also divisible by 2, so it has at least three factors and is not prime.",
+     "subject": "Mathematics",
+     "q_hi": "2 एकमात्र सम अभाज्य संख्या है, क्योंकि:",
+     "opts_hi": [
+      "यह सबसे छोटी प्राकृत संख्या है",
+      "प्रत्येक अन्य सम संख्या 2 से भी विभाज्य होती है, अतः उसके दो से अधिक गुणनखंड होते हैं",
+      "इसका कोई गुणनखंड नहीं है",
+      "यह 4 से विभाज्य है"
+     ],
+     "exp_hi": "अभाज्य संख्या के ठीक दो गुणनखंड होते हैं: 1 और स्वयं वह संख्या। 2 से बड़ी प्रत्येक सम संख्या 2 से भी विभाज्य होती है, इसलिए उसके कम से कम तीन गुणनखंड होते हैं और वह अभाज्य नहीं होती।"
+    },
+    {
+     "q": "A 3 × 3 grid is made of 9 small squares. Which of the following statements about the squares in this grid is incorrect?",
+     "opts": [
+      "There are 9 squares of size 1 × 1",
+      "There are 4 squares of size 2 × 2",
+      "There is 1 square of size 3 × 3",
+      "There are 13 squares in all"
+     ],
+     "ans": 3,
+     "exp_en": "The total is 9 + 4 + 1 = 14 squares, not 13. So the statement in option D is incorrect.",
+     "subject": "Mathematics",
+     "q_hi": "एक 3 × 3 ग्रिड 9 छोटे वर्गों से बना है। इस ग्रिड के वर्गों के बारे में निम्नलिखित में से कौन-सा कथन गलत है?",
+     "opts_hi": [
+      "1 × 1 आकार के 9 वर्ग हैं",
+      "2 × 2 आकार के 4 वर्ग हैं",
+      "3 × 3 आकार का 1 वर्ग है",
+      "कुल 13 वर्ग हैं"
+     ],
+     "exp_hi": "कुल वर्ग 9 + 4 + 1 = 14 हैं, 13 नहीं। अतः विकल्प D का कथन गलत है।"
+    },
+    {
+     "q": "Which of the following is NOT correctly matched with its association in the context of conservation of natural resources?",
+     "opts": [
+      "Chipko Movement – Protection of trees",
+      "Project Tiger – Conservation of tigers",
+      "Ramsar Convention – Conservation of wetlands",
+      "Montreal Protocol – Conservation of mangroves"
+     ],
+     "ans": 3,
+     "exp_en": "The Montreal Protocol (1987) deals with substances that deplete the ozone layer, not with mangrove conservation. The other pairs are correct.",
+     "subject": "Environmental Studies",
+     "q_hi": "संरक्षण के संदर्भ में निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है?",
+     "opts_hi": [
+      "चिपको आंदोलन – वृक्षों की रक्षा",
+      "प्रोजेक्ट टाइगर – बाघों का संरक्षण",
+      "रामसर सम्मेलन – आर्द्रभूमियों का संरक्षण",
+      "मॉन्ट्रियल प्रोटोकॉल – मैंग्रोव का संरक्षण"
+     ],
+     "exp_hi": "मॉन्ट्रियल प्रोटोकॉल (1987) ओज़ोन परत को नष्ट करने वाले पदार्थों से संबंधित है, मैंग्रोव संरक्षण से नहीं। अन्य युग्म सही हैं।"
+    },
+    {
+     "q": "A teacher wants Class 3 children to understand the variety of life around them. Which activity is most suitable?",
+     "opts": [
+      "Making children copy the names of animals from the blackboard",
+      "Taking children on a nature walk in the school garden to observe different plants and insects",
+      "Telling children to memorise definitions of biodiversity",
+      "Showing a film once and asking no questions"
+     ],
+     "ans": 1,
+     "exp_en": "Direct observation and first-hand experience suit young learners and develop awareness of biodiversity.",
+     "subject": "Environmental Studies",
+     "q_hi": "एक शिक्षक कक्षा 3 के बच्चों को अपने आसपास के जीवन की विविधता समझाना चाहता है। कौन-सी गतिविधि सबसे उपयुक्त है?",
+     "opts_hi": [
+      "बच्चों से श्यामपट्ट से जानवरों के नाम लिखवाना",
+      "बच्चों को विद्यालय के बगीचे में प्रकृति भ्रमण पर ले जाकर विभिन्न पौधों और कीटों का अवलोकन कराना",
+      "बच्चों से जैव विविधता की परिभाषा रटवाना",
+      "एक बार फिल्म दिखाकर कोई प्रश्न न पूछना"
+     ],
+     "exp_hi": "प्रत्यक्ष अवलोकन और अनुभव छोटे बच्चों के लिए उपयुक्त हैं और जैव विविधता के प्रति जागरूकता बढ़ाते हैं।"
+    },
+    {
+     "q": "Which pollution is mainly associated with the continuous use of loudspeakers and vehicle horns?",
+     "opts": [
+      "Water pollution, causing skin diseases",
+      "Soil pollution, causing loss of fertility",
+      "Noise pollution, causing hearing loss and irritation",
+      "Radioactive pollution, causing cancer"
+     ],
+     "ans": 2,
+     "exp_en": "Excessive loud sound is noise pollution, which can cause hearing loss, stress and irritability.",
+     "subject": "Environmental Studies",
+     "q_hi": "लाउडस्पीकर और वाहनों के हॉर्न के लगातार प्रयोग से मुख्यतः कौन-सा प्रदूषण जुड़ा है?",
+     "opts_hi": [
+      "जल प्रदूषण, जिससे त्वचा रोग होते हैं",
+      "मृदा प्रदूषण, जिससे उर्वरता घटती है",
+      "ध्वनि प्रदूषण, जिससे श्रवण हानि और चिड़चिड़ापन होता है",
+      "रेडियोधर्मी प्रदूषण, जिससे कैंसर होता है"
+     ],
+     "exp_hi": "अत्यधिक तेज़ ध्वनि ध्वनि प्रदूषण है, जिससे श्रवण हानि, तनाव और चिड़चिड़ापन हो सकता है।"
+    },
+    {
+     "q": "Which of the following best describes an endangered species?",
+     "opts": [
+      "A species that is found in very large numbers",
+      "A species that has already disappeared from the Earth",
+      "A species whose population is so low that it is at risk of becoming extinct",
+      "A species that lives only in zoos"
+     ],
+     "ans": 2,
+     "exp_en": "An endangered species is one whose numbers are so few that it faces a risk of extinction. One already gone is called extinct.",
+     "subject": "Environmental Studies",
+     "q_hi": "निम्नलिखित में से कौन-सा संकटग्रस्त (लुप्तप्राय) प्रजाति का सर्वोत्तम वर्णन है?",
+     "opts_hi": [
+      "वह प्रजाति जो बहुत अधिक संख्या में पाई जाती है",
+      "वह प्रजाति जो पृथ्वी से पहले ही विलुप्त हो चुकी है",
+      "वह प्रजाति जिसकी संख्या इतनी कम है कि उसके विलुप्त होने का खतरा है",
+      "वह प्रजाति जो केवल चिड़ियाघर में रहती है"
+     ],
+     "exp_hi": "संकटग्रस्त प्रजाति वह है जिसकी संख्या बहुत कम होने से उसके विलुप्त होने का खतरा हो। जो पहले ही समाप्त हो चुकी हो उसे विलुप्त कहते हैं।"
+    },
+    {
+     "q": "The Bhopal gas tragedy of 1984 was caused by the leakage of which gas?",
+     "opts": [
+      "Methyl isocyanate",
+      "Carbon monoxide",
+      "Chlorine",
+      "Sulphur dioxide"
+     ],
+     "ans": 0,
+     "exp_en": "Methyl isocyanate (MIC) leaked from the Union Carbide pesticide plant at Bhopal in December 1984.",
+     "subject": "Environmental Studies",
+     "q_hi": "1984 की भोपाल गैस त्रासदी किस गैस के रिसाव से हुई थी?",
+     "opts_hi": [
+      "मिथाइल आइसोसाइनेट",
+      "कार्बन मोनोऑक्साइड",
+      "क्लोरीन",
+      "सल्फर डाइऑक्साइड"
+     ],
+     "exp_hi": "दिसंबर 1984 में भोपाल के यूनियन कार्बाइड कीटनाशक संयंत्र से मिथाइल आइसोसाइनेट (MIC) गैस का रिसाव हुआ था।"
+    },
+    {
+     "q": "World Ozone Day, observed to spread awareness about the protection of the ozone layer, is celebrated every year on:",
+     "opts": [
+      "16 September",
+      "5 June",
+      "22 April",
+      "21 March"
+     ],
+     "ans": 0,
+     "exp_en": "World Ozone Day is observed on 16 September, commemorating the signing of the Montreal Protocol in 1987. 5 June is World Environment Day, 22 April is Earth Day and 21 March is International Day of Forests.",
+     "subject": "Environmental Studies",
+     "q_hi": "ओजोन परत के संरक्षण के प्रति जागरूकता फैलाने के लिए प्रतिवर्ष मनाया जाने वाला विश्व ओजोन दिवस कब मनाया जाता है?",
+     "opts_hi": [
+      "16 सितम्बर",
+      "5 जून",
+      "22 अप्रैल",
+      "21 मार्च"
+     ],
+     "exp_hi": "विश्व ओजोन दिवस 16 सितम्बर को मनाया जाता है, क्योंकि 1987 में इसी दिन मॉन्ट्रियल प्रोटोकॉल पर हस्ताक्षर हुए थे। 5 जून विश्व पर्यावरण दिवस, 22 अप्रैल पृथ्वी दिवस और 21 मार्च अन्तर्राष्ट्रीय वन दिवस है।"
+    },
+    {
+     "q": "While teaching a food chain, a teacher shows a pond picture with algae, small fish, a big fish and a heron. A student asks which of these is the producer. The correct answer is:",
+     "opts": [
+      "Algae",
+      "Small fish",
+      "Big fish",
+      "Heron"
+     ],
+     "ans": 0,
+     "exp_en": "Algae contain chlorophyll and make food by photosynthesis, so they are producers. The fish and heron are consumers.",
+     "subject": "Environmental Studies",
+     "q_hi": "खाद्य श्रृंखला पढ़ाते समय शिक्षक तालाब का चित्र दिखाते हैं जिसमें शैवाल, छोटी मछली, बड़ी मछली और बगुला हैं। एक विद्यार्थी पूछता है कि इनमें उत्पादक कौन है। सही उत्तर है:",
+     "opts_hi": [
+      "शैवाल",
+      "छोटी मछली",
+      "बड़ी मछली",
+      "बगुला"
+     ],
+     "exp_hi": "शैवाल में पर्णहरित होता है और वे प्रकाश संश्लेषण द्वारा भोजन बनाते हैं, इसलिए वे उत्पादक हैं। मछलियाँ और बगुला उपभोक्ता हैं।"
+    },
+    {
+     "q": "A teacher tells the class about a sanctuary famous for the one-horned rhinoceros and asks students to locate it on the map of India. Which sanctuary/park should the students point to?",
+     "opts": [
+      "Kaziranga, Assam",
+      "Gir, Gujarat",
+      "Periyar, Kerala",
+      "Ranthambore, Rajasthan"
+     ],
+     "ans": 0,
+     "exp_en": "Kaziranga National Park in Assam is famous for the one-horned rhinoceros. Gir is known for Asiatic lions, Periyar for elephants and Ranthambore for tigers.",
+     "subject": "Environmental Studies",
+     "q_hi": "एक शिक्षक कक्षा को एक सैंक्चुअरी के बारे में बताते हैं जो एक सींग वाले गैंडे के लिए प्रसिद्ध है और विद्यार्थियों से भारत के मानचित्र पर उसे दिखाने को कहते हैं। विद्यार्थियों को कौन-सा अभयारण्य/उद्यान दिखाना चाहिए?",
+     "opts_hi": [
+      "काजीरंगा, असम",
+      "गिर, गुजरात",
+      "पेरियार, केरल",
+      "रणथम्भौर, राजस्थान"
+     ],
+     "exp_hi": "असम का काजीरंगा राष्ट्रीय उद्यान एक सींग वाले गैंडे के लिए प्रसिद्ध है। गिर एशियाई शेरों, पेरियार हाथियों और रणथम्भौर बाघों के लिए जाना जाता है।"
+    },
+    {
+     "q": "Which planet is associated with being the largest planet of the Solar System?",
+     "opts": [
+      "Jupiter",
       "Saturn",
       "Earth",
-      "Neptune",
-      "Jupiter"
-     ],
-     "ans": 3,
-     "exp_en": "Jupiter is the largest planet of the Solar System.",
-     "subject": "Environmental Studies",
-     "q_hi": "सौरमंडल का सबसे बड़ा ग्रह कौन-सा है?",
-     "opts_hi": [
-      "शनि",
-      "पृथ्वी",
-      "वरुण",
-      "बृहस्पति"
-     ],
-     "exp_hi": "बृहस्पति सौरमंडल का सबसे बड़ा ग्रह है।"
-    },
-    {
-     "q": "Which organ is mainly used for breathing in humans?",
-     "opts": [
-      "Lungs",
-      "Heart",
-      "Kidney",
-      "Liver"
+      "Neptune"
      ],
      "ans": 0,
-     "exp_en": "Lungs exchange oxygen and carbon dioxide with the blood.",
+     "exp_en": "Jupiter is the largest planet of the Solar System.",
      "subject": "Environmental Studies",
-     "q_hi": "मनुष्य में श्वसन के लिए मुख्यतः कौन-सा अंग उपयोग होता है?",
+     "q_hi": "सौरमण्डल का सबसे बड़ा ग्रह किससे सम्बन्धित है?",
      "opts_hi": [
-      "फेफड़े",
-      "हृदय",
-      "गुर्दा",
-      "यकृत"
+      "बृहस्पति",
+      "शनि",
+      "पृथ्वी",
+      "वरुण"
      ],
-     "exp_hi": "फेफड़े रक्त के साथ ऑक्सीजन और कार्बन डाइऑक्साइड का आदान-प्रदान करते हैं।"
+     "exp_hi": "बृहस्पति सौरमण्डल का सबसे बड़ा ग्रह है।"
     },
     {
-     "q": "Which of these is a rich source of Vitamin C?",
+     "q": "A teacher wants to explain to Class 5 students that a river forms a fertile plain by depositing silt. Which of the following is the best example from India to use?",
      "opts": [
-      "Wheat flour",
-      "Orange",
-      "Rice",
-      "Butter"
+      "Ganga plain formed by silt deposited by the Ganga and its tributaries",
+      "Thar desert formed by wind erosion",
+      "Deccan plateau formed by volcanic lava",
+      "Aravalli hills formed by folding of old rocks"
+     ],
+     "ans": 0,
+     "exp_en": "The northern plains of India are alluvial plains built by silt deposited by the Ganga and its tributaries. The other options are not river-deposited landforms.",
+     "subject": "Environmental Studies",
+     "q_hi": "एक शिक्षक कक्षा 5 के विद्यार्थियों को समझाना चाहते हैं कि नदी गाद जमा करके उपजाऊ मैदान बनाती है। भारत का कौन-सा उदाहरण सबसे उपयुक्त होगा?",
+     "opts_hi": [
+      "गंगा और उसकी सहायक नदियों द्वारा जमा गाद से बना गंगा का मैदान",
+      "पवन अपरदन से बना थार मरुस्थल",
+      "ज्वालामुखी लावा से बना दक्कन का पठार",
+      "पुराने चट्टानों के मुड़ने से बनी अरावली पहाड़ियाँ"
+     ],
+     "exp_hi": "भारत के उत्तरी मैदान गंगा और उसकी सहायक नदियों द्वारा जमा की गई गाद से बने जलोढ़ मैदान हैं। अन्य विकल्प नदी द्वारा निर्मित स्थलरूप नहीं हैं।"
+    },
+    {
+     "q": "Which of the following festivals is celebrated to mark the harvest of the crop in Punjab in mid-January?",
+     "opts": [
+      "Baisakhi",
+      "Lohri",
+      "Onam",
+      "Bihu"
      ],
      "ans": 1,
-     "exp_en": "Citrus fruits like orange, lemon and amla are rich in Vitamin C.",
+     "exp_en": "Lohri is celebrated in mid-January in Punjab as a harvest festival. Baisakhi falls in April, Onam is celebrated in Kerala, and Bihu in Assam.",
      "subject": "Environmental Studies",
-     "q_hi": "इनमें से विटामिन C का समृद्ध स्रोत कौन-सा है?",
+     "q_hi": "निम्नलिखित में से कौन-सा त्योहार जनवरी के मध्य में पंजाब में फसल कटाई के उपलक्ष्य में मनाया जाता है?",
      "opts_hi": [
-      "गेहूँ का आटा",
-      "संतरा",
-      "चावल",
-      "मक्खन"
+      "बैसाखी",
+      "लोहड़ी",
+      "ओणम",
+      "बिहू"
      ],
-     "exp_hi": "संतरा, नींबू और आँवला जैसे फल विटामिन C से भरपूर होते हैं।"
+     "exp_hi": "लोहड़ी जनवरी के मध्य में पंजाब में फसल कटाई के त्योहार के रूप में मनाई जाती है। बैसाखी अप्रैल में आती है, ओणम केरल में और बिहू असम में मनाया जाता है।"
     },
     {
-     "q": "The conversion of water vapour into water droplets is called:",
+     "q": "Which of the following is NOT a sea?",
      "opts": [
-      "Melting",
-      "Sublimation",
-      "Condensation",
-      "Evaporation"
+      "Red Sea",
+      "Black Sea",
+      "Caspian Sea",
+      "Gulf Stream"
+     ],
+     "ans": 3,
+     "exp_en": "The Gulf Stream is a warm ocean current in the Atlantic Ocean, not a sea. The Red Sea, Black Sea and Caspian Sea are all seas (the Caspian is an inland sea).",
+     "subject": "Environmental Studies",
+     "q_hi": "निम्नलिखित में से कौन-सा सागर नहीं है?",
+     "opts_hi": [
+      "लाल सागर",
+      "काला सागर",
+      "कैस्पियन सागर",
+      "गल्फ स्ट्रीम"
+     ],
+     "exp_hi": "गल्फ स्ट्रीम अटलांटिक महासागर की एक गर्म जलधारा है, सागर नहीं। लाल सागर, काला सागर और कैस्पियन सागर सभी सागर हैं (कैस्पियन एक अंतर्देशीय सागर है)।"
+    },
+    {
+     "q": "Which of the following is NOT a fossil fuel?",
+     "opts": [
+      "Coal",
+      "Petroleum",
+      "Natural gas",
+      "Biogas"
+     ],
+     "ans": 3,
+     "exp_en": "Biogas is produced from the decomposition of animal dung and organic waste, so it is a renewable fuel. Coal, petroleum and natural gas are fossil fuels formed from ancient remains of organisms.",
+     "subject": "Environmental Studies",
+     "q_hi": "निम्नलिखित में से कौन-सा जीवाश्म ईंधन नहीं है?",
+     "opts_hi": [
+      "कोयला",
+      "पेट्रोलियम",
+      "प्राकृतिक गैस",
+      "बायोगैस"
+     ],
+     "exp_hi": "बायोगैस गोबर और जैविक अपशिष्ट के अपघटन से बनती है, इसलिए यह नवीकरणीय ईंधन है। कोयला, पेट्रोलियम और प्राकृतिक गैस प्राचीन जीवों के अवशेषों से बने जीवाश्म ईंधन हैं।"
+    },
+    {
+     "q": "In teaching Environmental Studies, the correct sequence of the scientific method is: observation, ______, experimentation, conclusion.",
+     "opts": [
+      "Memorisation",
+      "Hypothesis formation",
+      "Revision",
+      "Dictation"
+     ],
+     "ans": 1,
+     "exp_en": "The scientific method proceeds from observation to forming a hypothesis, then testing it by experiment, and finally drawing a conclusion.",
+     "subject": "Environmental Studies",
+     "q_hi": "पर्यावरण अध्ययन के शिक्षण में वैज्ञानिक विधि का सही क्रम है: निरीक्षण, ______, प्रयोग, निष्कर्ष।",
+     "opts_hi": [
+      "रटना",
+      "परिकल्पना निर्माण",
+      "पुनरावृत्ति",
+      "श्रुतलेख"
+     ],
+     "exp_hi": "वैज्ञानिक विधि में निरीक्षण के बाद परिकल्पना बनाई जाती है, फिर प्रयोग द्वारा उसकी जाँच की जाती है और अंत में निष्कर्ष निकाला जाता है।"
+    },
+    {
+     "q": "Which gas is released into the atmosphere by the process of nitrogen fixation by bacteria in the soil being reversed, i.e. by denitrifying bacteria?",
+     "opts": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Hydrogen"
      ],
      "ans": 2,
-     "exp_en": "Condensation is when vapour cools and turns into liquid droplets, forming clouds.",
+     "exp_en": "Denitrifying bacteria convert nitrates in the soil back into gaseous nitrogen, which returns to the atmosphere and completes the nitrogen cycle.",
      "subject": "Environmental Studies",
-     "q_hi": "जलवाष्प का जल की बूँदों में बदलना कहलाता है:",
+     "q_hi": "मिट्टी में उपस्थित विनाइट्रीकारी (डीनाइट्रीफाइंग) जीवाणुओं द्वारा नाइट्रोजन स्थिरीकरण की उलटी क्रिया में वायुमंडल में कौन-सी गैस मुक्त होती है?",
      "opts_hi": [
-      "गलन",
-      "उर्ध्वपातन",
-      "संघनन",
-      "वाष्पीकरण"
+      "ऑक्सीजन",
+      "कार्बन डाइऑक्साइड",
+      "नाइट्रोजन",
+      "हाइड्रोजन"
      ],
-     "exp_hi": "संघनन में वाष्प ठंडी होकर तरल बूँदों में बदलती है, जिससे बादल बनते हैं।"
+     "exp_hi": "विनाइट्रीकारी जीवाणु मिट्टी के नाइट्रेट को गैसीय नाइट्रोजन में बदल देते हैं, जो वायुमंडल में लौटकर नाइट्रोजन चक्र को पूरा करती है।"
     },
     {
-     "q": "Which gas is mainly responsible for global warming?",
+     "q": "Which of the following layers of the atmosphere contains the ozone layer, which is associated with absorbing harmful ultraviolet rays of the Sun?",
+     "opts": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Exosphere"
+     ],
+     "ans": 1,
+     "exp_en": "The ozone layer lies in the stratosphere and absorbs most of the Sun's harmful ultraviolet radiation.",
+     "subject": "Environmental Studies",
+     "q_hi": "वायुमंडल की निम्नलिखित परतों में से किसमें ओजोन परत पाई जाती है, जो सूर्य की हानिकारक पराबैंगनी किरणों को अवशोषित करने से संबंधित है?",
+     "opts_hi": [
+      "क्षोभमंडल",
+      "समतापमंडल",
+      "मध्यमंडल",
+      "बहिर्मंडल"
+     ],
+     "exp_hi": "ओजोन परत समतापमंडल में पाई जाती है और सूर्य की अधिकांश हानिकारक पराबैंगनी किरणों को अवशोषित करती है।"
+    },
+    {
+     "q": "Biodiesel can be obtained from the seeds of which of the following plants?",
+     "opts": [
+      "Jatropha",
+      "Wheat",
+      "Tea",
+      "Cotton candy grass"
+     ],
+     "ans": 0,
+     "exp_en": "Jatropha (Ratanjot) seeds are rich in oil and are widely used as a source of biodiesel.",
+     "subject": "Environmental Studies",
+     "q_hi": "निम्नलिखित में से किस पौधे के बीजों से बायोडीज़ल प्राप्त किया जा सकता है?",
+     "opts_hi": [
+      "जेट्रोफा (रतनजोत)",
+      "गेहूँ",
+      "चाय",
+      "कपास घास"
+     ],
+     "exp_hi": "जेट्रोफा (रतनजोत) के बीजों में तेल प्रचुर मात्रा में होता है और इनसे बायोडीज़ल बनाया जाता है।"
+    },
+    {
+     "q": "Which type of soil is associated with the cultivation of cotton and is also known as 'Regur' soil?",
+     "opts": [
+      "Alluvial soil",
+      "Red soil",
+      "Black soil",
+      "Laterite soil"
+     ],
+     "ans": 2,
+     "exp_en": "Black soil, also called Regur soil, is ideal for cotton cultivation because it retains moisture well.",
+     "subject": "Environmental Studies",
+     "q_hi": "कौन-सी मृदा कपास की खेती से संबंधित है और 'रेगुर' मृदा के नाम से भी जानी जाती है?",
+     "opts_hi": [
+      "जलोढ़ मृदा",
+      "लाल मृदा",
+      "काली मृदा",
+      "लैटेराइट मृदा"
+     ],
+     "exp_hi": "काली मृदा को रेगुर मृदा भी कहते हैं; यह नमी धारण करती है, इसलिए कपास के लिए उपयुक्त है।"
+    },
+    {
+     "q": "Which of the following statements about tropical rainforests is NOT correct?",
+     "opts": [
+      "They receive heavy rainfall throughout the year",
+      "The trees are evergreen and dense",
+      "They are found near the equator",
+      "They have few species because of heavy rainfall and heat"
+     ],
+     "ans": 3,
+     "exp_en": "Heavy rainfall and warmth make tropical rainforests rich in biodiversity, with a very large number of species, so statement D is incorrect.",
+     "subject": "Environmental Studies",
+     "q_hi": "उष्णकटिबंधीय वर्षावनों के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+     "opts_hi": [
+      "यहाँ वर्ष भर भारी वर्षा होती है",
+      "यहाँ के वृक्ष सदाबहार और घने होते हैं",
+      "ये भूमध्य रेखा के निकट पाए जाते हैं",
+      "भारी वर्षा और गर्मी के कारण यहाँ प्रजातियाँ कम होती हैं"
+     ],
+     "exp_hi": "भारी वर्षा और गर्मी के कारण उष्णकटिबंधीय वर्षावनों में जैव विविधता बहुत अधिक होती है, इसलिए कथन D गलत है।"
+    },
+    {
+     "q": "Which of the following is the main greenhouse gas responsible for global warming due to burning of fossil fuels?",
      "opts": [
       "Oxygen",
       "Nitrogen",
-      "Helium",
+      "Argon",
       "Carbon dioxide"
      ],
      "ans": 3,
-     "exp_en": "Carbon dioxide is the major greenhouse gas from human activities.",
+     "exp_en": "Burning fossil fuels releases carbon dioxide, the chief greenhouse gas that traps heat in the atmosphere.",
      "subject": "Environmental Studies",
-     "q_hi": "ग्लोबल वार्मिंग के लिए मुख्यतः कौन-सी गैस उत्तरदायी है?",
+     "q_hi": "जीवाश्म ईंधनों के जलने से होने वाली ग्लोबल वार्मिंग के लिए उत्तरदायी प्रमुख ग्रीनहाउस गैस कौन-सी है?",
      "opts_hi": [
       "ऑक्सीजन",
       "नाइट्रोजन",
-      "हीलियम",
+      "आर्गन",
       "कार्बन डाइऑक्साइड"
      ],
-     "exp_hi": "कार्बन डाइऑक्साइड मानवीय गतिविधियों से निकलने वाली प्रमुख ग्रीनहाउस गैस है।"
+     "exp_hi": "जीवाश्म ईंधन जलने से कार्बन डाइऑक्साइड निकलती है, जो वायुमंडल में ऊष्मा को रोकने वाली प्रमुख ग्रीनहाउस गैस है।"
     },
     {
-     "q": "The national animal of India is:",
+     "q": "In a Class 3 lesson on 'Plants around us', a student says that plants do not need water because nobody waters the trees in the forest. What should the teacher do?",
      "opts": [
-      "Tiger",
-      "Lion",
-      "Elephant",
-      "Leopard"
+      "Tell him that he is wrong and ask him to sit down",
+      "Ignore the remark and continue the lesson",
+      "Let children grow two plants, one with water and one without, and observe the results",
+      "Ask him to read the answer from the textbook at home"
      ],
-     "ans": 0,
-     "exp_en": "The Bengal tiger is India's national animal.",
+     "ans": 2,
+     "exp_en": "Activity-based observation lets the child correct the misconception through his own experience. Forest trees get water from rain and groundwater.",
      "subject": "Environmental Studies",
-     "q_hi": "भारत का राष्ट्रीय पशु है:",
+     "q_hi": "कक्षा 3 में 'हमारे आस-पास के पौधे' पाठ पढ़ाते समय एक छात्र कहता है कि पौधों को पानी की आवश्यकता नहीं होती, क्योंकि जंगल के पेड़ों को कोई पानी नहीं देता। शिक्षक को क्या करना चाहिए?",
      "opts_hi": [
-      "बाघ",
-      "शेर",
-      "हाथी",
-      "तेंदुआ"
+      "उसे बताना कि वह गलत है और बैठने को कहना",
+      "टिप्पणी की उपेक्षा कर पाठ जारी रखना",
+      "बच्चों से दो पौधे लगवाना, एक को पानी देना और दूसरे को नहीं, और परिणाम का अवलोकन करवाना",
+      "उसे घर पर पाठ्यपुस्तक से उत्तर पढ़ने को कहना"
      ],
-     "exp_hi": "बंगाल टाइगर भारत का राष्ट्रीय पशु है।"
+     "exp_hi": "गतिविधि आधारित अवलोकन से बच्चा अपने अनुभव से अपनी भ्रांति स्वयं सुधार लेता है। जंगल के पेड़ों को वर्षा और भूजल से पानी मिलता है।"
     },
     {
-     "q": "The river Ganga originates from:",
+     "q": "Which is the largest planet of our solar system?",
      "opts": [
-      "Nashik",
-      "Gangotri Glacier",
-      "Yamunotri",
-      "Amarkantak"
+      "Saturn",
+      "Jupiter",
+      "Neptune",
+      "Earth"
      ],
      "ans": 1,
-     "exp_en": "The Ganga begins as the Bhagirathi at Gangotri Glacier in Uttarakhand.",
+     "exp_en": "Jupiter is the largest planet of the solar system.",
      "subject": "Environmental Studies",
-     "q_hi": "गंगा नदी का उद्गम स्थल है:",
+     "q_hi": "हमारे सौरमंडल का सबसे बड़ा ग्रह कौन-सा है?",
      "opts_hi": [
-      "नासिक",
-      "गंगोत्री हिमनद",
-      "यमुनोत्री",
-      "अमरकंटक"
+      "शनि",
+      "बृहस्पति",
+      "वरुण",
+      "पृथ्वी"
      ],
-     "exp_hi": "गंगा उत्तराखंड में गंगोत्री हिमनद से भागीरथी के रूप में निकलती है।"
+     "exp_hi": "बृहस्पति (जूपिटर) सौरमंडल का सबसे बड़ा ग्रह है।"
+    },
+    {
+     "q": "The Chipko Movement is associated with which of the following?",
+     "opts": [
+      "Control of noise pollution",
+      "Prevention of water pollution",
+      "Protection of trees and forests",
+      "Control of air pollution from vehicles"
+     ],
+     "ans": 2,
+     "exp_en": "The Chipko Movement was a movement in which villagers hugged trees to stop them from being cut, so it is associated with protecting forests.",
+     "subject": "Environmental Studies",
+     "q_hi": "चिपको आंदोलन किससे संबंधित है?",
+     "opts_hi": [
+      "ध्वनि प्रदूषण पर नियंत्रण",
+      "जल प्रदूषण की रोकथाम",
+      "वृक्षों और वनों की रक्षा",
+      "वाहनों से होने वाले वायु प्रदूषण पर नियंत्रण"
+     ],
+     "exp_hi": "चिपको आंदोलन में ग्रामीण पेड़ों को कटने से बचाने के लिए उनसे चिपक जाते थे, इसलिए यह वनों की रक्षा से संबंधित है।"
+    },
+    {
+     "q": "Which of the following statements about biodiversity is NOT correct?",
+     "opts": [
+      "It refers to the variety of living organisms on Earth",
+      "National parks and sanctuaries help in conserving it",
+      "Tropical rainforests are rich in biodiversity",
+      "It is the same in all regions of the world"
+     ],
+     "ans": 3,
+     "exp_en": "Biodiversity differs from region to region; it is highest in tropical areas, so the statement that it is the same everywhere is incorrect.",
+     "subject": "Environmental Studies",
+     "q_hi": "जैव विविधता के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+     "opts_hi": [
+      "यह पृथ्वी पर जीवों की विविधता को दर्शाती है",
+      "राष्ट्रीय उद्यान और अभयारण्य इसके संरक्षण में सहायक हैं",
+      "उष्णकटिबंधीय वर्षावन जैव विविधता में समृद्ध होते हैं",
+      "यह विश्व के सभी क्षेत्रों में समान होती है"
+     ],
+     "exp_hi": "जैव विविधता विभिन्न क्षेत्रों में भिन्न-भिन्न होती है और उष्णकटिबंधीय क्षेत्रों में सर्वाधिक होती है, इसलिए यह कथन गलत है।"
+    },
+    {
+     "q": "The layer of the atmosphere closest to the Earth's surface, in which weather phenomena occur, is called the ________.",
+     "opts": [
+      "Stratosphere",
+      "Troposphere",
+      "Mesosphere",
+      "Thermosphere"
+     ],
+     "ans": 1,
+     "exp_en": "The troposphere is the lowest layer of the atmosphere, and clouds, rain and other weather phenomena occur in it.",
+     "subject": "Environmental Studies",
+     "q_hi": "वायुमंडल की पृथ्वी की सतह के सबसे निकट की परत, जिसमें मौसम संबंधी घटनाएँ होती हैं, ________ कहलाती है।",
+     "opts_hi": [
+      "समताप मंडल",
+      "क्षोभ मंडल",
+      "मध्य मंडल",
+      "तापमंडल"
+     ],
+     "exp_hi": "क्षोभ मंडल वायुमंडल की सबसे निचली परत है और बादल, वर्षा आदि मौसमी घटनाएँ इसी में होती हैं।"
+    },
+    {
+     "q": "Which of the following is NOT a wildlife sanctuary or national park? ________",
+     "opts": [
+      "Corbett",
+      "Kaziranga",
+      "Ranthambore",
+      "Chilika Lake Dam"
+     ],
+     "ans": 3,
+     "exp_en": "Corbett, Kaziranga and Ranthambore are well-known protected areas for wildlife. 'Chilika Lake Dam' is not a protected area (Chilika is a lagoon, and it has a bird sanctuary, but no such dam exists as a sanctuary).",
+     "subject": "Environmental Studies",
+     "q_hi": "निम्नलिखित में से कौन-सा वन्यजीव अभयारण्य या राष्ट्रीय उद्यान नहीं है? ________",
+     "opts_hi": [
+      "कॉर्बेट",
+      "काजीरंगा",
+      "रणथंभौर",
+      "चिल्का लेक बाँध"
+     ],
+     "exp_hi": "कॉर्बेट, काजीरंगा और रणथंभौर वन्यजीवों के प्रसिद्ध संरक्षित क्षेत्र हैं। 'चिल्का लेक बाँध' कोई संरक्षित क्षेत्र नहीं है।"
+    },
+    {
+     "q": "A teacher is teaching about the Environment (Protection) Act, 1986. A student asks, 'Why was this Act passed?' Which reply is most appropriate?",
+     "opts": [
+      "It was passed only to protect forests of one State",
+      "It was passed after the Bhopal gas tragedy of 1984 to protect and improve the environment",
+      "It was passed to stop all industries in the country",
+      "It was passed only to clean the river Ganga"
+     ],
+     "ans": 1,
+     "exp_en": "The Environment (Protection) Act, 1986 was enacted in the aftermath of the 1984 Bhopal gas tragedy to protect and improve the environment. The Ganga Action Plan (1985) was a separate programme.",
+     "subject": "Environmental Studies",
+     "q_hi": "एक शिक्षक पर्यावरण (संरक्षण) अधिनियम, 1986 पढ़ा रहा है। एक विद्यार्थी पूछता है, 'यह अधिनियम क्यों बनाया गया?' सबसे उपयुक्त उत्तर कौन-सा है?",
+     "opts_hi": [
+      "यह केवल एक राज्य के वनों की रक्षा के लिए बनाया गया",
+      "यह 1984 की भोपाल गैस त्रासदी के बाद पर्यावरण की रक्षा और सुधार के लिए बनाया गया",
+      "यह देश के सभी उद्योगों को बंद करने के लिए बनाया गया",
+      "यह केवल गंगा नदी की सफाई के लिए बनाया गया"
+     ],
+     "exp_hi": "पर्यावरण (संरक्षण) अधिनियम, 1986 भोपाल गैस त्रासदी (1984) के बाद पर्यावरण की रक्षा और सुधार के लिए बनाया गया। गंगा एक्शन प्लान (1985) अलग कार्यक्रम था।"
+    },
+    {
+     "q": "Which of the following is NOT associated with the sea/ocean category of world geography? Find the odd one.",
+     "opts": [
+      "Red Sea",
+      "Black Sea",
+      "Arabian Sea",
+      "Sahara"
+     ],
+     "ans": 3,
+     "exp_en": "Red Sea, Black Sea and Arabian Sea are seas, whereas the Sahara is a desert in Africa.",
+     "subject": "Environmental Studies",
+     "q_hi": "निम्नलिखित में से कौन-सा विश्व भूगोल में समुद्र की श्रेणी से संबंधित नहीं है? बेमेल को पहचानिए।",
+     "opts_hi": [
+      "लाल सागर",
+      "काला सागर",
+      "अरब सागर",
+      "सहारा"
+     ],
+     "exp_hi": "लाल सागर, काला सागर और अरब सागर समुद्र हैं, जबकि सहारा अफ्रीका का मरुस्थल है।"
+    },
+    {
+     "q": "Which of the following processes is associated with the nitrogen cycle?",
+     "opts": [
+      "Nitrogen fixation by bacteria in root nodules of leguminous plants",
+      "Formation of ozone from oxygen",
+      "Condensation of water vapour into clouds",
+      "Burning of fossil fuels to form carbon dioxide"
+     ],
+     "ans": 0,
+     "exp_en": "Rhizobium bacteria in root nodules of leguminous plants fix atmospheric nitrogen, a key step in the nitrogen cycle.",
+     "subject": "Environmental Studies",
+     "q_hi": "निम्नलिखित में से कौन-सी प्रक्रिया नाइट्रोजन चक्र से संबंधित है?",
+     "opts_hi": [
+      "दलहनी पौधों की जड़ों की गाँठों में जीवाणुओं द्वारा नाइट्रोजन स्थिरीकरण",
+      "ऑक्सीजन से ओजोन का बनना",
+      "जलवाष्प का संघनित होकर बादल बनना",
+      "जीवाश्म ईंधन जलने से कार्बन डाइऑक्साइड बनना"
+     ],
+     "exp_hi": "दलहनी पौधों की जड़ गाँठों में रहने वाले राइजोबियम जीवाणु वायुमंडलीय नाइट्रोजन का स्थिरीकरण करते हैं, जो नाइट्रोजन चक्र का मुख्य चरण है।"
+    },
+    {
+     "q": "Which of the following is NOT a correct statement about the scientific method in teaching Environmental Studies at the primary level?",
+     "opts": [
+      "Observation and collection of data help children to reach conclusions",
+      "Children should be encouraged to form hypotheses and test them",
+      "Teacher should give the conclusion first so that children need not do any activity",
+      "Learning through experiments develops curiosity and reasoning in children"
+     ],
+     "ans": 2,
+     "exp_en": "The scientific method moves from observation and hypothesis to testing and conclusion, so children reach conclusions through their own activity. Giving the conclusion first defeats this process and is the incorrect statement.",
+     "subject": "Environmental Studies",
+     "q_hi": "प्राथमिक स्तर पर पर्यावरण अध्ययन के शिक्षण में वैज्ञानिक विधि के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+     "opts_hi": [
+      "अवलोकन और आँकड़ों का संग्रह बच्चों को निष्कर्ष तक पहुँचने में सहायता करता है",
+      "बच्चों को परिकल्पना बनाने और उसकी जाँच करने के लिए प्रोत्साहित करना चाहिए",
+      "शिक्षक को पहले ही निष्कर्ष बता देना चाहिए ताकि बच्चों को कोई गतिविधि न करनी पड़े",
+      "प्रयोगों द्वारा सीखना बच्चों में जिज्ञासा और तर्कशक्ति का विकास करता है"
+     ],
+     "exp_hi": "वैज्ञानिक विधि में अवलोकन और परिकल्पना से परीक्षण और निष्कर्ष की ओर बढ़ा जाता है, अतः बच्चे स्वयं गतिविधि द्वारा निष्कर्ष तक पहुँचते हैं। पहले ही निष्कर्ष बता देना इस प्रक्रिया के विपरीत है, इसलिए यही कथन गलत है।"
     }
    ]
   }
