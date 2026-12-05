@@ -13,6 +13,7 @@ const PACK_FILES = {
   chsl: () => fs.readFileSync(path.join(__dirname, '_pack', 'pack.enc')),
   supertet: () => fs.readFileSync(path.join(__dirname, '_pack', 'supertet.enc')),
   supertet2: () => fs.readFileSync(path.join(__dirname, '_pack', 'supertet2.enc')),
+  supertet3: () => fs.readFileSync(path.join(__dirname, '_pack', 'supertet3.enc')),
   // New pack? Add a line here with a literal path, e.g.  supertet3: () => fs.readFileSync(path.join(__dirname, '_pack', 'supertet3.enc')),
 };
 
