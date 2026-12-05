@@ -32,6 +32,12 @@ const PRODUCTS = {
     desc: '5 more full-length UP Super TET papers (Tests 6–10), English and Hindi, with answer key and explanations',
     fileName: 'ReadyMadeQuiz_UP_Super_TET_Test_Pack_2.pdf',
   },
+  supertet3: {
+    exam: 'super_tet', kind: 'pack', note: 'supertet3_pack', price: paise('SUPERTET3_PRICE_PAISE', 1900), live: flag('SUPERTET3_LIVE'),
+    title: 'Pack 3 — Tests 11–14', name: 'UP Super TET & UPTET Practice Pack 3',
+    desc: '4 new full-length practice papers for UP Super TET and UPTET (Tests 11–14, 120 questions each), English and Hindi, with answer key and explanations',
+    fileName: 'ReadyMadeQuiz_UP_Super_TET_UPTET_Practice_Pack_3.pdf',
+  },
   supertet_all: {
     exam: 'super_tet', kind: 'bundle', includes: ['supertet', 'supertet2'], note: 'supertet_all', price: paise('SUPERTET_ALL_PRICE_PAISE', 14900), live: flag('SUPERTET_ALL_LIVE'),
     title: 'All tests — Packs 1 + 2 (Tests 1–10)', name: 'UP Super TET Complete Pack (Tests 1–10)',
