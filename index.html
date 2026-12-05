@@ -214,7 +214,7 @@ button{font-family:'DM Sans',sans-serif;cursor:pointer;}
 <p style="margin:0 0 6px;"><strong>SSC Exams:</strong> <a href="/ssc/ssc-cgl">SSC CGL</a> · <a href="/ssc/ssc-chsl">SSC CHSL</a> · <a href="/ssc/ssc-mts">SSC MTS</a> · <a href="/ssc/ssc-gd">SSC GD</a></p>
 <p style="margin:0 0 6px;"><strong>Banking Exams:</strong> <a href="/banking/sbi-po">SBI PO</a> · <a href="/banking/ibps-po">IBPS PO</a> · <a href="/banking/sbi-clerk">SBI Clerk</a></p>
 <p style="margin:0 0 6px;"><strong>Railways Exams:</strong> <a href="/railways/rrb-ntpc">RRB NTPC</a> · <a href="/railways/rrb-group-d">RRB Group D</a></p>
-<p style="margin:0 0 6px;"><strong>Teaching Exams:</strong> <a href="/teaching/ctet">CTET</a> · <a href="/teaching/kvs">KVS</a> · <a href="/teaching/super-tet">UP Super TET</a> · <a href="/teaching/bpsc-tre">BPSC TRE 4.0</a></p>
+<p style="margin:0 0 6px;"><strong>Teaching Exams:</strong> <a href="/teaching/ctet">CTET</a> · <a href="/teaching/kvs">KVS</a> · <a href="/teaching/super-tet">UP Super TET</a> · <a href="/teaching/uptet">UPTET</a> · <a href="/teaching/bpsc-tre">BPSC TRE 4.0</a></p>
 <p style="margin:0 0 6px;"><strong>Civil Services:</strong> <a href="/civil-services/upsc-prelims">UPSC Prelims</a></p>
 <p style="margin:0 0 6px;"><strong>RO/ARO Allahabad HC:</strong> <a href="/roaro/roaro-prelims">RO/ARO Prelims</a></p>
 <p style="margin:0 0 6px;"><strong>Police Exams:</strong> <a href="/police/up-police-constable">UP Police Constable</a></p>
@@ -813,7 +813,7 @@ const HARD_MAX_QUESTIONS = 100;
 // Per-exam override of the 100-question ceiling for exams whose real paper is
 // longer than 100 questions (UP Super TET = 120 questions). Any exam not
 // listed here keeps the standard HARD_MAX_QUESTIONS ceiling.
-const HARD_MAX_BY_EXAM = { super_tet: 120, bpsc_tre: 150 };
+const HARD_MAX_BY_EXAM = { super_tet: 120, uptet: 150, bpsc_tre: 150 };
 function hardMaxFor(examKey){ return HARD_MAX_BY_EXAM[examKey] || HARD_MAX_QUESTIONS; }
 
 function capQuestionsPerSection(questions, examKey, testId){
@@ -1393,6 +1393,19 @@ const EXAM_CONTENT = {
     duration: '2 hours',
     negativeMarking: '+3 marks for every correct answer and 1 mark deducted for every wrong or multiple answer',
     note: 'OMR-based exam with 120 multiple-choice questions in English and Hindi. If marks are equal, the higher graduation percentage is checked first, then the training qualification percentage, then the older candidate ranks higher. If the exam is held in more than one shift, scores are normalized. Pay Level 6 (Rs. 35,400 to Rs. 1,12,400). Fee: Rs. 1,000 General/OBC/EWS, Rs. 500 SC/ST, Rs. 300 PwD. Check upessc.up.gov.in for the official syllabus and updates.'
+  },
+  uptet: {
+    intro: "UPTET (Uttar Pradesh Teacher Eligibility Test) is the state-level eligibility test for becoming a teacher in Uttar Pradesh schools. It has two papers: Paper 1 for teaching classes 1 to 5 (primary level) and Paper 2 for classes 6 to 8 (upper primary level). A candidate who wants to teach both levels must appear in both papers. Clearing UPTET gives you the eligibility certificate; it is not a job by itself.",
+    sections: [
+      {name:'Paper 1 - Child Development & Pedagogy', qs:30, marks:30},
+      {name:'Paper 1 - Language I (Hindi)', qs:30, marks:30},
+      {name:'Paper 1 - Language II (English / Urdu / Sanskrit)', qs:30, marks:30},
+      {name:'Paper 1 - Mathematics', qs:30, marks:30},
+      {name:'Paper 1 - Environmental Studies', qs:30, marks:30},
+    ],
+    duration: '2 hours 30 minutes per paper',
+    negativeMarking: 'No negative marking (+1 for every correct answer)',
+    note: 'Each paper has 150 multiple-choice questions for 150 marks and is held offline on an OMR sheet. Paper 2 has Child Development & Pedagogy (30), Language I (30), Language II (30) and either Mathematics & Science or Social Studies (60). Our practice sets follow the Paper 1 pattern. Check updeled.gov.in for the official notification, syllabus and dates.'
   },
   
   bpsc_tre: {
