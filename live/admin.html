@@ -12,5 +12,6 @@ Start (IST) <input id="st" type="datetime-local"> Last entry time (IST) <input i
 const iso=v=>new Date(v+':00+05:30').toISOString();
 async function call(b){b.admin_key=document.getElementById('key').value;const r=await fetch('/api/live',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});document.getElementById('out').textContent=JSON.stringify(await r.json(),null,1)}
 function mk(){let q;try{q=JSON.parse(document.getElementById('qs').value)}catch(e){return alert('Questions JSON is invalid')}
+if(q&&!Array.isArray(q)&&Array.isArray(q.questions))q=q.questions;if(!Array.isArray(q))return alert('Paste only the LIST of questions: it must start with [ and end with ]')
 call({action:'create_test',test:{title:title.value,starts_at:iso(st.value),ends_at:iso(en.value),duration_min:+dur.value,neg_mark:+neg.value},questions:q})}
 </script></body></html>
