@@ -34,8 +34,15 @@ const PRODUCTS = {
   },
   supertet3: {
     exam: 'super_tet', kind: 'pack', note: 'supertet3_pack', price: paise('SUPERTET3_PRICE_PAISE', 1900), live: flag('SUPERTET3_LIVE'),
-    title: 'Pack 3 — Tests 11–14', name: 'UP Super TET & UPTET Practice Pack 3',
-    desc: '4 new full-length practice papers for UP Super TET and UPTET (Tests 11–14, 120 questions each), English and Hindi, with answer key and explanations',
+    title: 'Pack 3 — Practice Sets 1–4', name: 'UP Super TET & UPTET Practice Pack 3',
+    desc: '4 new full-length practice papers for UP Super TET and UPTET (Sets 1–4, 120 questions each), English and Hindi, with answer key and explanations',
+    fileName: 'ReadyMadeQuiz_UP_Super_TET_UPTET_Practice_Pack_3.pdf',
+  },
+  // Same PDF as supertet3, listed again so it also appears on the UPTET page (a pack shows only on the exam named in 'exam').
+  uptet3: {
+    exam: 'uptet', kind: 'pack', note: 'uptet3_pack', price: paise('SUPERTET3_PRICE_PAISE', 1900), live: flag('SUPERTET3_LIVE'),
+    title: 'Practice Pack — Sets 1–4', name: 'UP Super TET & UPTET Practice Pack 3',
+    desc: '4 new full-length practice papers for UP Super TET and UPTET (Sets 1–4, 120 questions each), English and Hindi, with answer key and explanations',
     fileName: 'ReadyMadeQuiz_UP_Super_TET_UPTET_Practice_Pack_3.pdf',
   },
   supertet_all: {
