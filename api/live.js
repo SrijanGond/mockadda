@@ -31,6 +31,11 @@ module.exports = async (req, res) => {
     if (a === 'setup' || a === 'create_test') {
       if (!process.env.ADMIN_KEY || b.admin_key !== process.env.ADMIN_KEY) return res.status(401).json({ error: 'Wrong admin key' });
       if (a === 'setup') { await db.batch(SCHEMA, 'write'); return res.json({ ok: true }); }
+      let qs0 = b.questions; if (qs0 && !Array.isArray(qs0) && Array.isArray(qs0.questions)) qs0 = qs0.questions;
+      if (!Array.isArray(qs0) || !qs0.length) return res.status(400).json({ error: 'Questions must be a list: [ {...}, {...} ]. Paste only the list of questions, starting with [ and ending with ].' });
+      const badQ = qs0.findIndex((x) => !x || !x.q_en || !Array.isArray(x.options) || typeof x.answer !== 'number');
+      if (badQ >= 0) return res.status(400).json({ error: 'Question ' + (badQ + 1) + ' needs q_en, options (a list) and answer (a number, first option = 0).' });
+      b.questions = qs0;
       const id = crypto.randomUUID(), t = b.test, st = [{ sql: 'insert into tests(id,title,starts_at,ends_at,duration_min,neg_mark) values(?,?,?,?,?,?)', args: [id, t.title, t.starts_at, t.ends_at, t.duration_min, t.neg_mark] }];
       b.questions.forEach((x, i) => st.push({ sql: 'insert into questions(test_id,pos,q_en,q_hi,options,answer,explanation) values(?,?,?,?,?,?,?)', args: [id, i, x.q_en, x.q_hi || '', JSON.stringify(x.options), x.answer, x.explanation || ''] }));
       await db.batch(st, 'write'); return res.json({ ok: true, id, questions: b.questions.length });
