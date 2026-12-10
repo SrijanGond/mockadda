@@ -805,8 +805,18 @@
       },
       "up_si": {
         "name": "UP Police SI",
-        "fullname": "Uttar Pradesh Police Recruitment and Promotion Board — Sub Inspector Civil Police, Platoon Commander PAC and SSF",
-        "tests": []
+        "fullname": "Uttar Pradesh Police Recruitment and Promotion Board — Sub-Inspector (Civil Police)",
+        "tests": [
+          {
+            "id": "up_si_1",
+            "title": "UP Police SI Full Mock Test 1 (UPPRPB Pattern)",
+            "duration": 120,
+            "difficulty": "Medium",
+            "questionCount": 160,
+            "correctMarks": 2.5,
+            "negativeMarks": 0
+          }
+        ]
       }
     }
   },
