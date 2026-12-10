@@ -816,7 +816,7 @@ const HARD_MAX_QUESTIONS = 100;
 // Per-exam override of the 100-question ceiling for exams whose real paper is
 // longer than 100 questions (UP Super TET = 120 questions). Any exam not
 // listed here keeps the standard HARD_MAX_QUESTIONS ceiling.
-const HARD_MAX_BY_EXAM = { super_tet: 120, uptet: 150, bpsc_tre: 150 };
+const HARD_MAX_BY_EXAM = { up_si: 160, super_tet: 120, uptet: 150, bpsc_tre: 150 };
 function hardMaxFor(examKey){ return HARD_MAX_BY_EXAM[examKey] || HARD_MAX_QUESTIONS; }
 
 function capQuestionsPerSection(questions, examKey, testId){
@@ -1461,6 +1461,19 @@ const EXAM_CONTENT = {
     note: 'PET includes running, high jump, and long jump tests for both male and female candidates. PET is qualifying (not scored). Medical standards are strict — vision, height, and chest measurements are checked.'
   },
   
+  up_si: {
+    intro: "UP Police SI 2026 is conducted by the Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB) under notice PRPB-B(SI)-25/2026 for 1,668 posts: Sub Inspector Civil Police (115, men and women), Platoon Commander PAC / SI Armed Police (1,513, men only) and Platoon Commander / SI Special Security Force (40, men only). Graduates aged 21 to 28 on 1 July 2026 can apply online from 5 December 2026 to 4 January 2027. Selection is through a 400-mark written exam, document verification with physical standards, and a running test.",
+    sections: [
+      {name:'General Hindi', qs:40, marks:100},
+      {name:'Basic Law / Constitution / General Knowledge', qs:40, marks:100},
+      {name:'Numerical & Mental Ability', qs:40, marks:100},
+      {name:'Mental Aptitude / IQ / Reasoning', qs:40, marks:100},
+    ],
+    duration: '2 hours (120 minutes)',
+    negativeMarking: 'Each question carries 2.5 marks. The notice does not mention negative marking.',
+    note: 'OMR-based exam. You need at least 35% in every section and 50% overall. Running test: men 4.8 km in 28 minutes, women 2.4 km in 16 minutes (qualifying only).'
+  },
+
   // ─── UPSSSC EXAMS ──────────────────────────────────────────────────────────
   upsssc_pet: {
     intro: "UPSSSC PET (Preliminary Eligibility Test) is conducted by the Uttar Pradesh Subordinate Services Selection Commission as a qualifying exam for recruitment to various Group C posts in the Uttar Pradesh government. The PET score is used as a screening tool — candidates who qualify can then apply for specific posts based on their PET score.",
@@ -1793,6 +1806,7 @@ function homeScreen(){
 const EXAM_GUIDES = {
   upsssc_pet: {url:'/upsssc-pet/', pill:'📖 PET 2026 Guide', title:'Applying for UPSSSC PET or new to the exam?', sub:'Check eligibility, age limit, fee, exam pattern, syllabus and how to apply before you start. परीक्षा की पूरी जानकारी हिंदी में।', btn:'📖 Read UPSSSC PET 2026 Guide →'},
   ssc_chsl: {url:'/ssc-chsl/', pill:'📖 CHSL 2026 Guide', title:'Applying for SSC CHSL or new to the exam?', sub:'Check vacancies, eligibility, age limit, fee, Tier-I and Tier-II pattern, typing test and syllabus before you start. परीक्षा की पूरी जानकारी हिंदी में।', btn:'📖 Read SSC CHSL 2026 Guide →'},
+  up_si: {url:'/up-si/', pill:'📖 UP SI 2026 Guide', title:'Applying for UP Police SI or new to the exam?', sub:'Check 1668 vacancies, eligibility, age limit, fee, physical standards, exam pattern and syllabus before you start. परीक्षा की पूरी जानकारी हिंदी में।', btn:'📖 Read UP SI 2026 Guide →'},
   super_tet: {url:'/super-tet/', pill:'📖 Super TET 2026 Guide', title:'Applying for UP Super TET or new to the exam?', sub:'Check vacancies, eligibility, age limit, fee and exam pattern before you start. परीक्षा की पूरी जानकारी हिंदी में।', btn:'📖 Read Super TET 2026 Guide →'},
   bpsc_tre: {url:'/bpsc-tre/', pill:'BPSC TRE 4.0 गाइड', title:'BPSC TRE 4.0 के लिए आवेदन किया है या परीक्षा के बारे में जानना चाहते हैं?', sub:'शुरू करने से पहले 32,388 रिक्तियाँ, पात्रता, आयु सीमा, शुल्क, प्रारंभिक और मुख्य परीक्षा पैटर्न तथा सिलेबस देखें।', btn:'BPSC TRE 4.0 गाइड पढ़ें'}
 };
@@ -3056,7 +3070,7 @@ function Footer(){
   lg.appendChild(c1);
   const c2=el('div');
   c2.appendChild(el('div',{css:'font-family:Syne,sans-serif;font-weight:700;font-size:12px;color:#94a3b8;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:10px;',text:'Company'}));
-  [['Current Affairs','currentAffairsHome'],['Typing Practice','typingHome'],['Practice by Subject','subjectsHome'],['Mistake Notebook','mistakesHome'],['Word of the Day','vocabHome'],['About Us','about','/about/'],['Contact Us','contact','/contact/'],['Privacy Policy','privacy','/privacy-policy/'],['Terms of Service','terms','/terms/'],['Disclaimer','disclaimer','/disclaimer/'],['UPSSSC PET Guide','petguide','/upsssc-pet/'],['SSC CHSL Guide','chslguide','/ssc-chsl/']].forEach(([n,s,h])=>{
+  [['Current Affairs','currentAffairsHome'],['Typing Practice','typingHome'],['Practice by Subject','subjectsHome'],['Mistake Notebook','mistakesHome'],['Word of the Day','vocabHome'],['About Us','about','/about/'],['Contact Us','contact','/contact/'],['Privacy Policy','privacy','/privacy-policy/'],['Terms of Service','terms','/terms/'],['Disclaimer','disclaimer','/disclaimer/'],['UPSSSC PET Guide','petguide','/upsssc-pet/'],['SSC CHSL Guide','chslguide','/ssc-chsl/'],['UP SI Guide','upsiguide','/up-si/']].forEach(([n,s,h])=>{
     if(h){c2.appendChild(el('a',{href:h,css:'display:block;font-size:13px;color:#64748b;margin-bottom:7px;text-decoration:none;',text:n}));return;}
     const lk=el('div',{css:'font-size:13px;color:#64748b;margin-bottom:7px;cursor:pointer;',text:n,onClick:()=>{if(s==='currentAffairsHome')navigateToCurrentAffairs();go(s);}});
     c2.appendChild(lk);
