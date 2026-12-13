@@ -162,6 +162,9 @@ function write(path, html) {
 }
 
 // ---------- test facts ----------
+// tests under 50 questions are not called "Full" / "CBT Pattern"
+const shortTitle = (t, q) => q >= 50 ? t : String(t)
+  .replace(/\bFull\s+/i, '').replace(/\s*\((?:CBT )?Pattern\)/i, '').replace(/Mock Test/i, 'Practice Set');
 function testInfo(x, n) {
   const t = x.jsonTests[n - 1], mt = (x.exam.tests || [])[n - 1];
   const src = t || mt;
@@ -266,7 +269,7 @@ function testBody(x, n, samples) {
   if (info) {
     const bits = [`${info.q || ''} questions`, info.marks ? `${info.marks} marks` : '', info.duration ? `${info.duration} minutes` : '',
       info.diff ? `${esc(info.diff)} level` : '', info.neg ? `${info.neg} negative marking per wrong answer` : ''].filter(Boolean);
-    facts = `<p>${esc(info.title || `${exam.name} Mock Test ${n}`)}: ${bits.join(' · ')}.</p>`;
+    facts = `<p>${esc(shortTitle(info.title || `${exam.name} Mock Test ${n}`, info.q))}: ${bits.join(' · ')}.</p>`;
     if (info.full) {
       const rows = Object.entries(subjectCounts(info.full.questions)).map(([s, c]) =>
         `<tr><td style="padding:3px 16px 3px 0;">${esc(s)}</td><td>${c} questions</td></tr>`).join('');
@@ -294,7 +297,7 @@ for (const x of exams) {
   const path = examPath(x);
   write(path, render({
     title: `${exam.name} Free Mock Test ${YEAR} (Hindi & English) | ${BRAND}`,
-    description: `Practice free ${exam.fullname || exam.name} (${exam.name}) mock tests: ${x.testCount} timed, exam-pattern sets with instant results, in Hindi and English.`,
+    description: `Practice free ${exam.fullname || exam.name} (${exam.name}) mock tests: ${x.testCount} timed practice sets with instant results, in Hindi and English.`,
     path, body: examBody(x), crumbs: [['Home', '/'], [exam.name, path]],
   }));
   sitemapUrls.push(path); pages++;
@@ -347,8 +350,8 @@ writeFileSync(join(outRoot, 'sitemap.xml'),
 const popular = ['upsssc_pet', 'ssc_chsl', 'super_tet'].map((k) => examByKey[k]).filter(Boolean);
 const homeIntro = `<div id="seoHome" style="max-width:640px;margin:24px auto;padding:0 20px;font-family:'DM Sans',sans-serif;color:#0f172a;line-height:1.6;">
 <h2 style="font-size:18px;margin:0 0 8px;">About ${BRAND}</h2>
-<p>${BRAND} is a free practice platform for Indian competitive exam aspirants. It offers ${totalTests} full-length mock tests across ${exams.length} exams${totalQuestions ? ` with ${totalQuestions.toLocaleString('en-IN')} questions` : ''}, in Hindi and English.</p>
-<p>Each test is timed in the exam pattern. After you submit you get your score, the correct answer for every question and a review you can use to find weak topics.</p>
+<p>${BRAND} is a free practice platform for Indian competitive exam aspirants. It offers ${totalTests} mock tests and practice sets across ${exams.length} exams${totalQuestions ? ` with ${totalQuestions.toLocaleString('en-IN')} questions` : ''}, in Hindi and English.</p>
+<p>Each test is timed. After you submit you get your score, the correct answer for every question and a review you can use to find weak topics.</p>
 ${popular.length ? `<p>Popular right now: ${popular.map((x) => `<a href="${examPath(x)}">${esc(x.exam.name)} mock tests</a>`).join(' · ')}.</p>` : ''}
 </div><!--/seoHome-->`;
 const home = rawTemplate
