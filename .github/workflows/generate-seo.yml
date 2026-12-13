@@ -2,6 +2,8 @@ name: Generate SEO pages
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '30 1 * * *'   # daily 7:00 AM IST, refreshes the current affairs page
   push:
     branches: [ main, master ]
     paths:
