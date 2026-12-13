@@ -35,6 +35,7 @@ const YEAR = new Date().getFullYear();
 const SAMPLE_QUESTIONS = 6;      // sample questions per test page
 const MIN_SAMPLES = 3;           // fewer usable samples than this -> noindex + not in sitemap
 const EXTRA_URLS = ['/upsssc-pet/', '/ssc-chsl/', '/super-tet/', '/current-affairs',
+                    '/up-si/', '/bpsc-tre/',
                     '/about/', '/contact/', '/privacy-policy/', '/disclaimer/', '/terms/'];
 const outRoot = join(__dirname, 'seo-pages');
 
@@ -314,6 +315,26 @@ for (const x of exams) {
     pages++;
   }
   console.log(`${path}  +${x.testCount} test pages`);
+}
+
+// current affairs: its own page with the latest items as real text
+const caFile = join(__dirname, 'current_affairs.json');
+if (existsSync(caFile)) {
+  const items = (JSON.parse(readFileSync(caFile, 'utf8')).items || [])
+    .filter((i) => i.title && i.content)
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)))
+    .slice(0, 30);
+  const list = items.map((i) => `<h2 ${H2}>${esc(i.title)}</h2>
+${i.title_hi ? `<p lang="hi"><strong>${esc(i.title_hi)}</strong></p>` : ''}
+<p><small>${esc(i.date)} · ${esc(i.category)}</small></p>
+<p>${esc(i.content)}</p>${i.content_hi ? `<p lang="hi">${esc(i.content_hi)}</p>` : ''}`).join('\n');
+  write('/current-affairs', render({
+    title: `Current Affairs ${YEAR} (Hindi & English) for Competitive Exams | ${BRAND}`,
+    description: 'Latest current affairs in Hindi and English for SSC, Banking, Railways, UPSSSC and other competitive exams.',
+    path: '/current-affairs',
+    body: `<h1>Current Affairs for Competitive Exams</h1>\n${list}`,
+    crumbs: [['Home', '/'], ['Current Affairs', '/current-affairs']],
+  }));
 }
 
 // sitemap
