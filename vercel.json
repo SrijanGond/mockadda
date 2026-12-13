@@ -384,10 +384,6 @@
     {
       "source": "/upsssc/upsssc-pet-mock-test-22/",
       "destination": "/upsssc/upsssc-pet-mock-test-22/"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/"
     }
   ],
   "headers": [
