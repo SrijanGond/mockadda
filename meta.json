@@ -172,28 +172,35 @@
             "title": "SSC MTS Full Mock Test 1 (Session I + II)",
             "duration": 90,
             "difficulty": "Medium",
-            "questionCount": 40
+            "questionCount": 90
           },
           {
             "id": "ssc_mts_2",
             "title": "SSC MTS Full Mock Test 2 (Session I + II)",
             "duration": 90,
             "difficulty": "Medium",
-            "questionCount": 40
+            "questionCount": 90
           },
           {
             "id": "ssc_mts_3",
             "title": "SSC MTS Full Mock Test 3 (Session I + II)",
             "duration": 90,
             "difficulty": "Hard",
-            "questionCount": 40
+            "questionCount": 90
           },
           {
             "id": "ssc_mts_4",
             "title": "SSC MTS Full Mock Test 4 (Session I + II)",
             "duration": 90,
             "difficulty": "Hard",
-            "questionCount": 40
+            "questionCount": 90
+          },
+          {
+            "id": "ssc_mts_5",
+            "title": "SSC MTS Full Mock Test 5 (Session I + II)",
+            "duration": 90,
+            "difficulty": "Medium",
+            "questionCount": 90
           }
         ]
       },
