@@ -204,30 +204,30 @@
           {
             "id": "ssc_gd_1",
             "title": "SSC GD Full Mock Test 1 (Constable Pattern)",
-            "duration": 120,
+            "duration": 60,
             "difficulty": "Medium",
-            "questionCount": 30
+            "questionCount": 80
           },
           {
             "id": "ssc_gd_2",
             "title": "SSC GD Full Mock Test 2 (Constable Pattern)",
-            "duration": 120,
+            "duration": 60,
             "difficulty": "Medium",
-            "questionCount": 30
+            "questionCount": 80
           },
           {
             "id": "ssc_gd_3",
             "title": "SSC GD Full Mock Test 3 (Constable Pattern)",
-            "duration": 120,
-            "difficulty": "Hard",
-            "questionCount": 30
+            "duration": 60,
+            "difficulty": "Medium",
+            "questionCount": 80
           },
           {
             "id": "ssc_gd_4",
             "title": "SSC GD Full Mock Test 4 (Constable Pattern)",
-            "duration": 120,
+            "duration": 60,
             "difficulty": "Hard",
-            "questionCount": 30
+            "questionCount": 80
           }
         ]
       }
