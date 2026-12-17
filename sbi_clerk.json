@@ -925,24 +925,19 @@
      "q": "Study the data of accounts opened in five bank branches (A: 30 loan, 25 deposit; B: 25 loan, 20 deposit; C: 45 loan, 65 deposit; D: 65 loan, 30 deposit; E: 20 loan, 60 deposit). What is the ratio of loan accounts of branch D to deposit accounts of branch A?",
      "q_hi": "पाँच बैंक शाखाओं में खोले गए खातों का डेटा पढ़ें (A: 30 ऋण, 25 जमा; B: 25 ऋण, 20 जमा; C: 45 ऋण, 65 जमा; D: 65 ऋण, 30 जमा; E: 20 ऋण, 60 जमा)। शाखा D के ऋण खातों और शाखा A के जमा खातों का अनुपात क्या है?",
      "opts": [
-      "6",
-      "5",
-      ":",
-      "13 : 5"
-     ],
-     "opts_hi": [
-      "6",
-      "5",
-      ":",
-      "13 : 5"
-     ],
-     "ans": 3,
-     "exp": [
       "14 : 5",
       "13 : 6",
       "15 : 6",
-      "6 : 13"
-     ]
+      "13 : 5"
+     ],
+     "opts_hi": [
+      "14 : 5",
+      "13 : 6",
+      "15 : 6",
+      "13 : 5"
+     ],
+     "ans": 3,
+     "exp": "65:25 = 13 : 5"
     },
     {
      "subject": "Numerical Ability",
@@ -950,23 +945,18 @@
      "q_hi": "पाँच बैंक शाखाओं में खोले गए खातों का डेटा पढ़ें (A: 30 ऋण, 25 जमा; B: 25 ऋण, 20 जमा; C: 45 ऋण, 65 जमा; D: 65 ऋण, 30 जमा; E: 20 ऋण, 60 जमा)। किस शाखा में सबसे अधिक कुल खाते खुले?",
      "opts": [
       "C",
-      "T",
-      "t",
-      "o"
+      "A",
+      "D",
+      "B"
      ],
      "opts_hi": [
       "C",
-      "T",
-      "t",
-      "o"
+      "A",
+      "D",
+      "B"
      ],
      "ans": 0,
-     "exp": [
-      "A",
-      "B",
-      "D",
-      "E"
-     ]
+     "exp": "Totals: A=55, B=45, C=110, D=95, E=80"
     },
     {
      "subject": "Numerical Ability",
@@ -2843,48 +2833,38 @@
      "q": "Study the data of accounts opened in five bank branches (A: 80 loan, 70 deposit; B: 25 loan, 35 deposit; C: 20 loan, 30 deposit; D: 65 loan, 50 deposit; E: 60 loan, 35 deposit). What is the ratio of loan accounts of branch C to deposit accounts of branch E?",
      "q_hi": "पाँच बैंक शाखाओं में खोले गए खातों का डेटा पढ़ें (A: 80 ऋण, 70 जमा; B: 25 ऋण, 35 जमा; C: 20 ऋण, 30 जमा; D: 65 ऋण, 50 जमा; E: 60 ऋण, 35 जमा)। शाखा C के ऋण खातों और शाखा E के जमा खातों का अनुपात क्या है?",
      "opts": [
-      "2",
-      ":",
+      "5 : 7",
+      "6 : 8",
       "4 : 7",
-      "0"
+      "4 : 8"
      ],
      "opts_hi": [
-      "2",
-      ":",
+      "5 : 7",
+      "6 : 8",
       "4 : 7",
-      "0"
+      "4 : 8"
      ],
      "ans": 2,
-     "exp": [
-      "5 : 7",
-      "4 : 8",
-      "6 : 8",
-      "8 : 4"
-     ]
+     "exp": "20:35 = 4 : 7"
     },
     {
      "subject": "Numerical Ability",
      "q": "Study the data of accounts opened in five bank branches (A: 80 loan, 70 deposit; B: 25 loan, 35 deposit; C: 20 loan, 30 deposit; D: 65 loan, 50 deposit; E: 60 loan, 35 deposit). Which branch opened the maximum total number of accounts?",
      "q_hi": "पाँच बैंक शाखाओं में खोले गए खातों का डेटा पढ़ें (A: 80 ऋण, 70 जमा; B: 25 ऋण, 35 जमा; C: 20 ऋण, 30 जमा; D: 65 ऋण, 50 जमा; E: 60 ऋण, 35 जमा)। किस शाखा में सबसे अधिक कुल खाते खुले?",
      "opts": [
-      "t",
-      "o",
-      "T",
+      "D",
+      "C",
+      "B",
       "A"
      ],
      "opts_hi": [
-      "t",
-      "o",
-      "T",
+      "D",
+      "C",
+      "B",
       "A"
      ],
      "ans": 3,
-     "exp": [
-      "B",
-      "C",
-      "D",
-      "E"
-     ]
+     "exp": "Totals: A=150, B=60, C=50, D=115, E=95"
     },
     {
      "subject": "Numerical Ability",
@@ -4761,48 +4741,38 @@
      "q": "Study the data of accounts opened in five bank branches (A: 25 loan, 85 deposit; B: 70 loan, 60 deposit; C: 40 loan, 50 deposit; D: 75 loan, 70 deposit; E: 45 loan, 30 deposit). What is the ratio of loan accounts of branch D to deposit accounts of branch E?",
      "q_hi": "पाँच बैंक शाखाओं में खोले गए खातों का डेटा पढ़ें (A: 25 ऋण, 85 जमा; B: 70 ऋण, 60 जमा; C: 40 ऋण, 50 जमा; D: 75 ऋण, 70 जमा; E: 45 ऋण, 30 जमा)। शाखा D के ऋण खातों और शाखा E के जमा खातों का अनुपात क्या है?",
      "opts": [
-      "7",
-      ":",
-      "5",
+      "6 : 2",
+      "7 : 3",
+      "5 : 3",
       "5 : 2"
      ],
      "opts_hi": [
-      "7",
-      ":",
-      "5",
+      "6 : 2",
+      "7 : 3",
+      "5 : 3",
       "5 : 2"
      ],
      "ans": 3,
-     "exp": [
-      "6 : 2",
-      "5 : 3",
-      "7 : 3",
-      "3 : 5"
-     ]
+     "exp": "75:30 = 5 : 2"
     },
     {
      "subject": "Numerical Ability",
      "q": "Study the data of accounts opened in five bank branches (A: 25 loan, 85 deposit; B: 70 loan, 60 deposit; C: 40 loan, 50 deposit; D: 75 loan, 70 deposit; E: 45 loan, 30 deposit). Which branch opened the maximum total number of accounts?",
      "q_hi": "पाँच बैंक शाखाओं में खोले गए खातों का डेटा पढ़ें (A: 25 ऋण, 85 जमा; B: 70 ऋण, 60 जमा; C: 40 ऋण, 50 जमा; D: 75 ऋण, 70 जमा; E: 45 ऋण, 30 जमा)। किस शाखा में सबसे अधिक कुल खाते खुले?",
      "opts": [
-      "T",
-      "o",
-      "t",
-      "D"
-     ],
-     "opts_hi": [
-      "T",
-      "o",
-      "t",
-      "D"
-     ],
-     "ans": 3,
-     "exp": [
       "A",
       "B",
       "C",
-      "E"
-     ]
+      "D"
+     ],
+     "opts_hi": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "ans": 3,
+     "exp": "Totals: A=110, B=130, C=90, D=145, E=75"
     },
     {
      "subject": "Numerical Ability",
@@ -6679,48 +6649,38 @@
      "q": "Study the data of accounts opened in five bank branches (A: 20 loan, 40 deposit; B: 60 loan, 50 deposit; C: 40 loan, 60 deposit; D: 45 loan, 35 deposit; E: 35 loan, 30 deposit). What is the ratio of loan accounts of branch A to deposit accounts of branch B?",
      "q_hi": "पाँच बैंक शाखाओं में खोले गए खातों का डेटा पढ़ें (A: 20 ऋण, 40 जमा; B: 60 ऋण, 50 जमा; C: 40 ऋण, 60 जमा; D: 45 ऋण, 35 जमा; E: 35 ऋण, 30 जमा)। शाखा A के ऋण खातों और शाखा B के जमा खातों का अनुपात क्या है?",
      "opts": [
-      "2",
-      ":",
-      "0",
+      "3 : 5",
+      "4 : 6",
+      "2 : 6",
       "2 : 5"
      ],
      "opts_hi": [
-      "2",
-      ":",
-      "0",
+      "3 : 5",
+      "4 : 6",
+      "2 : 6",
       "2 : 5"
      ],
      "ans": 3,
-     "exp": [
-      "3 : 5",
-      "2 : 6",
-      "4 : 6",
-      "6 : 2"
-     ]
+     "exp": "20:50 = 2 : 5"
     },
     {
      "subject": "Numerical Ability",
      "q": "Study the data of accounts opened in five bank branches (A: 20 loan, 40 deposit; B: 60 loan, 50 deposit; C: 40 loan, 60 deposit; D: 45 loan, 35 deposit; E: 35 loan, 30 deposit). Which branch opened the maximum total number of accounts?",
      "q_hi": "पाँच बैंक शाखाओं में खोले गए खातों का डेटा पढ़ें (A: 20 ऋण, 40 जमा; B: 60 ऋण, 50 जमा; C: 40 ऋण, 60 जमा; D: 45 ऋण, 35 जमा; E: 35 ऋण, 30 जमा)। किस शाखा में सबसे अधिक कुल खाते खुले?",
      "opts": [
-      "t",
-      "o",
+      "D",
+      "C",
       "B",
-      "T"
+      "A"
      ],
      "opts_hi": [
-      "t",
-      "o",
+      "D",
+      "C",
       "B",
-      "T"
+      "A"
      ],
      "ans": 2,
-     "exp": [
-      "A",
-      "C",
-      "D",
-      "E"
-     ]
+     "exp": "Totals: A=60, B=110, C=100, D=80, E=65"
     },
     {
      "subject": "Numerical Ability",
