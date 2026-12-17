@@ -4,209 +4,459 @@
       "id": "sbi_po_1",
       "title": "SBI PO Full Mock Test 1 (Prelims Pattern)",
       "duration": 60,
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "correctMarks": 1,
       "negativeMarks": 0.25,
       "questions": [
         {
-          "q": "Select the option that is related to the third term in the same way as the second term is related to the first term. BOOK : PAGES :: WATCH : ?",
-          "q_hi": "उस विकल्प का चयन करें जो तीसरे पद से उसी प्रकार संबंधित है जैसे दूसरा पद पहले पद से संबंधित है। BOOK : PAGES :: WATCH : ?",
-          "opts": ["Time", "Dial", "Straps", "Battery"],
-          "opts_hi": ["समय", "डायल", "पट्टियाँ", "बैटरी"],
+          "q": "Read the passage and answer the question.\n\nDigital payments have transformed everyday life in India. Street vendors who once accepted only cash now display QR codes, and even remote villages are slowly joining the network. However, experts caution that low digital literacy and patchy internet access could leave many citizens behind unless banks and the government invest in awareness and infrastructure.\n\nAccording to the passage, what could leave many citizens behind in the digital payments network?",
+          "q_hi": "अनुच्छेद पढ़ें और प्रश्न का उत्तर दें।\n\nडिजिटल भुगतान ने भारत में रोज़मर्रा के जीवन को बदल दिया है। जो सड़क विक्रेता कभी केवल नकद स्वीकार करते थे, वे अब QR कोड प्रदर्शित करते हैं, और दूरदराज़ के गाँव भी धीरे-धीरे इस नेटवर्क से जुड़ रहे हैं। हालाँकि, विशेषज्ञ चेतावनी देते हैं कि यदि बैंक और सरकार जागरूकता और बुनियादी ढाँचे में निवेश नहीं करते, तो कम डिजिटल साक्षरता और अनियमित इंटरनेट पहुँच के कारण कई नागरिक पीछे छूट सकते हैं।\n\nअनुच्छेद के अनुसार, डिजिटल भुगतान नेटवर्क में कई नागरिकों को क्या पीछे छोड़ सकता है?",
+          "opts": [
+            "Excessive use of QR codes",
+            "Low digital literacy and patchy internet access",
+            "Cash-only street vendors",
+            "Strict regulation of banks"
+          ],
+          "opts_hi": [
+            "QR कोड का अत्यधिक उपयोग",
+            "कम डिजिटल साक्षरता और अनियमित इंटरनेट पहुँच",
+            "केवल नकद लेने वाले सड़क विक्रेता",
+            "बैंकों का कड़ा विनियमन"
+          ],
           "ans": 1,
-          "subject": "Reasoning Ability"
+          "subject": "English Language"
         },
         {
-          "q": "In a certain code language, 'MOUSE' is coded as 'NPVTF'. How will 'CLOCK' be coded?",
-          "q_hi": "एक निश्चित कूट भाषा में, 'MOUSE' को 'NPVTF' के रूप में कूटबद्ध किया जाता है। 'CLOCK' को किस रूप में कूटबद्ध किया जाएगा?",
-          "opts": ["DMPDL", "DMPDN", "DMQDN", "DNQDL"],
-          "opts_hi": ["DMPDL", "DMPDN", "DMQDN", "DNQDL"],
+          "q": "Read the passage and answer the question.\n\nDigital payments have transformed everyday life in India. Street vendors who once accepted only cash now display QR codes, and even remote villages are slowly joining the network. However, experts caution that low digital literacy and patchy internet access could leave many citizens behind unless banks and the government invest in awareness and infrastructure.\n\nWhich of the following words is closest in meaning to 'patchy' as used in the passage?",
+          "q_hi": "अनुच्छेद पढ़ें और प्रश्न का उत्तर दें।\n\nडिजिटल भुगतान ने भारत में रोज़मर्रा के जीवन को बदल दिया है। जो सड़क विक्रेता कभी केवल नकद स्वीकार करते थे, वे अब QR कोड प्रदर्शित करते हैं, और दूरदराज़ के गाँव भी धीरे-धीरे इस नेटवर्क से जुड़ रहे हैं। हालाँकि, विशेषज्ञ चेतावनी देते हैं कि यदि बैंक और सरकार जागरूकता और बुनियादी ढाँचे में निवेश नहीं करते, तो कम डिजिटल साक्षरता और अनियमित इंटरनेट पहुँच के कारण कई नागरिक पीछे छूट सकते हैं।\n\nअनुच्छेद में प्रयुक्त 'patchy' शब्द का निकटतम अर्थ निम्नलिखित में से कौन-सा है?",
+          "opts": [
+            "Uneven",
+            "Rapid",
+            "Smooth",
+            "Costly"
+          ],
+          "opts_hi": [
+            "असमान/अनियमित",
+            "तीव्र",
+            "सुचारु",
+            "महँगा"
+          ],
           "ans": 0,
-          "subject": "Reasoning Ability"
+          "subject": "English Language"
         },
         {
-          "q": "Find the odd one out: 2, 3, 5, 7, 11, 13, 17, 19, 21, 23",
-          "q_hi": "विषम ज्ञात करें: 2, 3, 5, 7, 11, 13, 17, 19, 21, 23",
-          "opts": ["21", "19", "17", "23"],
-          "opts_hi": ["21", "19", "17", "23"],
-          "ans": 0,
-          "subject": "Reasoning Ability"
+          "q": "Identify the part of the sentence that contains a grammatical error.\n\nNeither the manager nor his assistants were aware of the changes that was introduced last month.",
+          "q_hi": "वाक्य के उस भाग की पहचान करें जिसमें व्याकरण संबंधी त्रुटि है।\n\nNeither the manager nor his assistants were aware of the changes that was introduced last month.",
+          "opts": [
+            "Neither the manager nor his assistants",
+            "were aware",
+            "of the changes that was",
+            "introduced last month"
+          ],
+          "opts_hi": [
+            "Neither the manager nor his assistants",
+            "were aware",
+            "of the changes that was",
+            "introduced last month"
+          ],
+          "ans": 2,
+          "subject": "English Language"
         },
         {
-          "q": "Complete the series: A, C, F, J, ?",
-          "q_hi": "श्रृंखला पूरी करें: A, C, F, J, ?",
-          "opts": ["O", "P", "Q", "R"],
-          "opts_hi": ["O", "P", "Q", "R"],
-          "ans": 0,
-          "subject": "Reasoning Ability"
-        },
-        {
-          "q": "Select the correct option: 8 : 512 :: 7 : ?",
-          "q_hi": "सही विकल्प चुनें: 8 : 512 :: 7 : ?",
-          "opts": ["343", "349", "280", "324"],
-          "opts_hi": ["343", "349", "280", "324"],
-          "ans": 0,
-          "subject": "Reasoning Ability"
-        },
-        {
-          "q": "What is 25% of 200?",
-          "q_hi": "200 का 25% कितना है?",
-          "opts": ["25", "50", "75", "100"],
-          "opts_hi": ["25", "50", "75", "100"],
+          "q": "Identify the part of the sentence that contains a grammatical error.\n\nDespite of the heavy rain, the match was played as scheduled at the stadium.",
+          "q_hi": "वाक्य के उस भाग की पहचान करें जिसमें व्याकरण संबंधी त्रुटि है।\n\nDespite of the heavy rain, the match was played as scheduled at the stadium.",
+          "opts": [
+            "the match was played",
+            "Despite of the heavy rain,",
+            "as scheduled",
+            "at the stadium"
+          ],
+          "opts_hi": [
+            "the match was played",
+            "Despite of the heavy rain,",
+            "as scheduled",
+            "at the stadium"
+          ],
           "ans": 1,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the pair of words that best fills the blanks in the same order to make the sentence meaningful.\n\nThe bank has ______ a new scheme to ______ small farmers in availing low-interest loans.",
+          "q_hi": "शब्दों के उस युग्म का चयन करें जो रिक्त स्थानों को उसी क्रम में भरकर वाक्य को सार्थक बनाए।\n\nThe bank has ______ a new scheme to ______ small farmers in availing low-interest loans.",
+          "opts": [
+            "introduced, assist",
+            "invented, assist",
+            "introduced, resist",
+            "abolished, assist"
+          ],
+          "opts_hi": [
+            "introduced, assist",
+            "invented, assist",
+            "introduced, resist",
+            "abolished, assist"
+          ],
+          "ans": 0,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the pair of words that best fills the blanks in the same order to make the sentence meaningful.\n\nRising inflation has ______ the purchasing power of households, ______ them to cut down on discretionary spending.",
+          "q_hi": "शब्दों के उस युग्म का चयन करें जो रिक्त स्थानों को उसी क्रम में भरकर वाक्य को सार्थक बनाए।\n\nRising inflation has ______ the purchasing power of households, ______ them to cut down on discretionary spending.",
+          "opts": [
+            "boosted, forcing",
+            "eroded, allowing",
+            "enhanced, compelling",
+            "eroded, forcing"
+          ],
+          "opts_hi": [
+            "boosted, forcing",
+            "eroded, allowing",
+            "enhanced, compelling",
+            "eroded, forcing"
+          ],
+          "ans": 3,
+          "subject": "English Language"
+        },
+        {
+          "q": "Rearrange the following sentences (A), (B), (C) and (D) into a meaningful paragraph and choose the correct order.\n\n(A) As a result, the central bank decided to raise the repo rate.\n(B) Inflation had stayed above the comfort level for several consecutive months.\n(C) Higher borrowing costs, in turn, are expected to cool consumer demand.\n(D) Prices of food items were the biggest contributors to this rise.",
+          "q_hi": "निम्नलिखित वाक्यों (A), (B), (C) और (D) को पुनर्व्यवस्थित करके एक सार्थक अनुच्छेद बनाएँ और सही क्रम चुनें।\n\n(A) परिणामस्वरूप, केंद्रीय बैंक ने रेपो दर बढ़ाने का निर्णय लिया।\n(B) मुद्रास्फीति कई लगातार महीनों तक सुविधा स्तर से ऊपर बनी रही थी।\n(C) ऊँची उधारी लागत से, बदले में, उपभोक्ता माँग के ठंडी पड़ने की उम्मीद है।\n(D) इस वृद्धि में खाद्य पदार्थों की कीमतों का सबसे बड़ा योगदान था।",
+          "opts": [
+            "BDAC",
+            "DBCA",
+            "ABDC",
+            "BADC"
+          ],
+          "opts_hi": [
+            "BDAC",
+            "DBCA",
+            "ABDC",
+            "BADC"
+          ],
+          "ans": 0,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the word that is most OPPOSITE in meaning to the word 'FRUGAL'.",
+          "q_hi": "'FRUGAL' शब्द का विलोम (विपरीतार्थक) शब्द चुनें।",
+          "opts": [
+            "Thrifty",
+            "Careful",
+            "Extravagant",
+            "Modest"
+          ],
+          "opts_hi": [
+            "किफ़ायती",
+            "सावधान",
+            "फ़िज़ूलख़र्च",
+            "विनम्र"
+          ],
+          "ans": 2,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the option that best replaces the phrase given in bold to make the sentence grammatically correct: He is **senior than me** by three years.",
+          "q_hi": "कोष्ठक/मोटे अक्षरों में दिए गए वाक्यांश के स्थान पर सर्वश्रेष्ठ विकल्प चुनें ताकि वाक्य व्याकरण की दृष्टि से सही हो: He is **senior than me** by three years.",
+          "opts": [
+            "seniorer than me",
+            "senior from me",
+            "more senior from me",
+            "senior to me"
+          ],
+          "opts_hi": [
+            "seniorer than me",
+            "senior from me",
+            "more senior from me",
+            "senior to me"
+          ],
+          "ans": 3,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the correct meaning of the idiom 'To let the cat out of the bag'.",
+          "q_hi": "मुहावरे 'To let the cat out of the bag' का सही अर्थ चुनें।",
+          "opts": [
+            "To free a trapped animal",
+            "To start a quarrel",
+            "To spoil a plan deliberately",
+            "To reveal a secret accidentally"
+          ],
+          "opts_hi": [
+            "फँसे हुए जानवर को आज़ाद करना",
+            "झगड़ा शुरू करना",
+            "जानबूझकर योजना बिगाड़ना",
+            "अनजाने में कोई रहस्य उजागर कर देना"
+          ],
+          "ans": 3,
+          "subject": "English Language"
+        },
+        {
+          "q": "What approximate value should come in place of the question mark (?) in the following question? (You are not expected to calculate the exact value.)\n\n24.98% of 639.95 + 14.99² ÷ 5.01 = ?",
+          "q_hi": "निम्नलिखित प्रश्न में प्रश्नचिह्न (?) के स्थान पर लगभग क्या मान आना चाहिए? (आपसे सटीक मान निकालने की अपेक्षा नहीं है।)\n\n639.95 का 24.98% + 14.99² ÷ 5.01 = ?",
+          "opts": [
+            "185",
+            "195",
+            "205",
+            "225"
+          ],
+          "opts_hi": [
+            "185",
+            "195",
+            "205",
+            "225"
+          ],
+          "ans": 2,
           "subject": "Quantitative Aptitude"
         },
         {
-          "q": "If x = 5, find the value of 2x + 3.",
-          "q_hi": "यदि x = 5 है, तो 2x + 3 का मान ज्ञात करें।",
-          "opts": ["10", "11", "12", "13"],
-          "opts_hi": ["10", "11", "12", "13"],
+          "q": "Find the value of: (√1296 ÷ 12) × 15 + 7³ − 18",
+          "q_hi": "मान ज्ञात करें: (√1296 ÷ 12) × 15 + 7³ − 18",
+          "opts": [
+            "388",
+            "361",
+            "352",
+            "370"
+          ],
+          "opts_hi": [
+            "388",
+            "361",
+            "352",
+            "370"
+          ],
           "ans": 3,
           "subject": "Quantitative Aptitude"
         },
         {
-          "q": "LCM of 15 and 20 is?",
-          "q_hi": "15 और 20 का लघुत्तम समापवर्त्य (LCM) है?",
-          "opts": ["40", "50", "60", "80"],
-          "opts_hi": ["40", "50", "60", "80"],
-          "ans": 2,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "If 30% of a number is 90, what is the number?",
-          "q_hi": "यदि किसी संख्या का 30% = 90 है, तो संख्या क्या है?",
-          "opts": ["270", "280", "300", "320"],
-          "opts_hi": ["270", "280", "300", "320"],
-          "ans": 2,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "A shopkeeper sells a product for ₹840 at 20% profit. Cost price is?",
-          "q_hi": "एक दुकानदार ₹840 में 20% लाभ पर बेचता है। क्रय मूल्य क्या है?",
-          "opts": ["₹680", "₹700", "₹720", "₹750"],
-          "opts_hi": ["₹680", "₹700", "₹720", "₹750"],
+          "q": "In an election between two candidates, the winner got 58% of the total valid votes and won by 2,400 votes. If 20% of the total votes polled were invalid, how many votes were polled in total?",
+          "q_hi": "दो उम्मीदवारों के बीच एक चुनाव में, विजेता को कुल वैध मतों के 58% मत मिले और वह 2,400 मतों से जीता। यदि डाले गए कुल मतों में से 20% अवैध थे, तो कुल कितने मत डाले गए?",
+          "opts": [
+            "20,000",
+            "18,750",
+            "17,500",
+            "16,000"
+          ],
+          "opts_hi": [
+            "20,000",
+            "18,750",
+            "17,500",
+            "16,000"
+          ],
           "ans": 1,
           "subject": "Quantitative Aptitude"
         },
         {
-          "q": "Synonym of 'Happy'?",
-          "q_hi": "'Happy' का पर्यायवाची शब्द?",
-          "opts": ["Sad", "Joyful", "Angry", "Tired"],
-          "opts_hi": ["उदास", "प्रसन्न", "क्रोधित", "थका"],
+          "q": "A shopkeeper marks an article 40% above its cost price and allows a discount of 15%. If he still earns a profit of ₹380 on the article, what is the cost price of the article?",
+          "q_hi": "एक दुकानदार किसी वस्तु का अंकित मूल्य उसके क्रय मूल्य से 40% अधिक रखता है और 15% की छूट देता है। यदि वह फिर भी वस्तु पर ₹380 का लाभ कमाता है, तो वस्तु का क्रय मूल्य क्या है?",
+          "opts": [
+            "₹2,200",
+            "₹2,000",
+            "₹1,900",
+            "₹1,800"
+          ],
+          "opts_hi": [
+            "₹2,200",
+            "₹2,000",
+            "₹1,900",
+            "₹1,800"
+          ],
           "ans": 1,
-          "subject": "English Language"
+          "subject": "Quantitative Aptitude"
         },
         {
-          "q": "Antonym of 'Dark'?",
-          "q_hi": "'Dark' का विलोम शब्द?",
-          "opts": ["Light", "Black", "Night", "Dim"],
-          "opts_hi": ["प्रकाश", "काला", "रात", "मंद"],
+          "q": "A sum of money invested at 10% per annum compounded annually amounts to ₹13,310 in 3 years. What will be the simple interest on the same sum at 8% per annum for 5 years?",
+          "q_hi": "10% वार्षिक दर से वार्षिक चक्रवृद्धि ब्याज पर निवेश की गई एक राशि 3 वर्षों में ₹13,310 हो जाती है। इसी राशि पर 8% वार्षिक दर से 5 वर्षों का साधारण ब्याज कितना होगा?",
+          "opts": [
+            "₹4,000",
+            "₹3,200",
+            "₹3,600",
+            "₹4,400"
+          ],
+          "opts_hi": [
+            "₹4,000",
+            "₹3,200",
+            "₹3,600",
+            "₹4,400"
+          ],
           "ans": 0,
-          "subject": "English Language"
+          "subject": "Quantitative Aptitude"
         },
         {
-          "q": "Fill in the blank: She is _______ than her sister.",
-          "q_hi": "रिक्त स्थान भरें: She is _______ than her sister.",
-          "opts": ["tall", "taller", "tallest", "more tall"],
-          "opts_hi": ["tall", "taller", "tallest", "more tall"],
-          "ans": 1,
-          "subject": "English Language"
-        },
-        {
-          "q": "What is the meaning of 'Diligent'?",
-          "q_hi": "'Diligent' का अर्थ क्या है?",
-          "opts": ["Lazy", "Hardworking", "Slow", "Careless"],
-          "opts_hi": ["आलसी", "मेहनती", "धीमा", "लापरवाह"],
-          "ans": 1,
-          "subject": "English Language"
-        },
-        {
-          "q": "Choose the correctly spelled word.",
-          "q_hi": "सही वर्तनी वाला शब्द चुनें।",
-          "opts": ["Seperate", "Separate", "Seperete", "Seprate"],
-          "opts_hi": ["Seperate", "Separate", "Seperete", "Seprate"],
-          "ans": 1,
-          "subject": "English Language"
-        },
-        {
-          "q": "Select the synonym of 'Abundant'?",
-          "q_hi": "Abundant का पर्यायवाची शब्द चुनें।",
-          "opts": ["Scarce", "Plentiful", "Limited", "Lacking"],
-          "opts_hi": ["दुर्लभ", "प्रचुर", "सीमित", "कमी"],
-          "ans": 1,
-          "subject": "English Language"
-        },
-        {
-          "q": "Fill in the blank: He has been waiting _______ 2 hours.",
-          "q_hi": "रिक्त स्थान भरें: He has been waiting _______ 2 hours.",
-          "opts": ["since", "for", "from", "until"],
-          "opts_hi": ["since", "for", "from", "until"],
-          "ans": 1,
-          "subject": "English Language"
-        },
-        {
-          "q": "Select the antonym of 'Genuine'?",
-          "q_hi": "Genuine का विलोम शब्द चुनें।",
-          "opts": ["Real", "Authentic", "Fake", "Original"],
-          "opts_hi": ["Real", "Authentic", "Fake", "Original"],
-          "ans": 2,
-          "subject": "English Language"
-        },
-        {
-          "q": "Identify the error: 'He is one of the best student in the class.'",
-          "q_hi": "त्रुटि पहचानें: 'He is one of the best student in the class.'",
-          "opts": ["is", "of", "student", "class"],
-          "opts_hi": ["is", "of", "student", "class"],
-          "ans": 2,
-          "subject": "English Language"
-        },
-        {
-          "q": "The phrase 'To be at loggerheads' means:",
-          "q_hi": "To be at loggerheads वाक्यांश का अर्थ है:",
-          "opts": ["To be in a romantic relationship", "To be in a state of agreement", "To be in a state of disagreement", "To be working together"],
-          "opts_hi": ["रोमांटिक रिश्ते में होना", "सहमति की स्थिति में होना", "असहमति की स्थिति में होना", "एक साथ काम करना"],
-          "ans": 2,
-          "subject": "English Language"
-        },
-        {
-          "q": "What is the full form of KYC in banking terminology?",
-          "q_hi": "बैंकिंग शब्दावली में KYC का पूर्ण रूप क्या है?",
-          "opts": ["Know Your Customer", "Keep Your Cash", "Know Your Company", "Keep Your Credit"],
-          "opts_hi": ["Know Your Customer", "Keep Your Cash", "Know Your Company", "Keep Your Credit"],
+          "q": "A can complete a piece of work in 12 days and B can complete it in 18 days. They work together for 4 days, after which A leaves. In how many more days will B complete the remaining work?",
+          "q_hi": "A किसी कार्य को 12 दिनों में और B उसे 18 दिनों में पूरा कर सकता है। वे दोनों 4 दिन साथ काम करते हैं, उसके बाद A चला जाता है। शेष कार्य को B कितने और दिनों में पूरा करेगा?",
+          "opts": [
+            "8 days",
+            "6 days",
+            "10 days",
+            "7 days"
+          ],
+          "opts_hi": [
+            "8 दिन",
+            "6 दिन",
+            "10 दिन",
+            "7 दिन"
+          ],
           "ans": 0,
-          "subject": "General Awareness"
+          "subject": "Quantitative Aptitude"
         },
         {
-          "q": "Which bank launched the 'YONO' digital banking platform?",
-          "q_hi": "किस बैंक ने 'YONO' डिजिटल बैंकिंग प्लेटफॉर्म लॉन्च किया है?",
-          "opts": ["HDFC Bank", "ICICI Bank", "State Bank of India", "Axis Bank"],
-          "opts_hi": ["HDFC बैंक", "ICICI बैंक", "State Bank of India", "Axis Bank"],
+          "q": "A company has 1,340 employees in three departments — Sales, HR and IT. Sales has 25% more employees than HR, and IT has 60 fewer employees than Sales. How many employees are there in the IT department?",
+          "q_hi": "एक कंपनी के तीन विभागों — सेल्स, HR और IT — में कुल 1,340 कर्मचारी हैं। सेल्स में HR से 25% अधिक कर्मचारी हैं और IT में सेल्स से 60 कर्मचारी कम हैं। IT विभाग में कितने कर्मचारी हैं?",
+          "opts": [
+            "460",
+            "500",
+            "440",
+            "400"
+          ],
+          "opts_hi": [
+            "460",
+            "500",
+            "440",
+            "400"
+          ],
           "ans": 2,
-          "subject": "General Awareness"
+          "subject": "Quantitative Aptitude"
         },
         {
-          "q": "What does 'CRR' stand for in banking?",
-          "q_hi": "बैंकिंग में 'CRR' का क्या अर्थ है?",
-          "opts": ["Cash Reserve Ratio", "Credit Reserve Ratio", "Current Reserve Rate", "Capital Reserve Ratio"],
-          "opts_hi": ["Cash Reserve Ratio", "Credit Reserve Ratio", "Current Reserve Rate", "Capital Reserve Ratio"],
+          "q": "A boat covers 36 km downstream in 3 hours and the same distance upstream in 4.5 hours. What is the speed of the stream?",
+          "q_hi": "एक नाव धारा के अनुकूल 36 km की दूरी 3 घंटे में और धारा के प्रतिकूल उतनी ही दूरी 4.5 घंटे में तय करती है। धारा की चाल क्या है?",
+          "opts": [
+            "3 km/h",
+            "2 km/h",
+            "4 km/h",
+            "1 km/h"
+          ],
+          "opts_hi": [
+            "3 km/h",
+            "2 km/h",
+            "4 km/h",
+            "1 km/h"
+          ],
+          "ans": 1,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "Seven friends — P, Q, R, S, T, U and V — sit in a straight row, all facing north. Q sits third from the left end. S sits immediately to the right of Q. U sits immediately to the left of Q. Exactly two persons sit between S and P. R sits immediately to the right of V. T sits immediately to the right of R. T sits at one of the extreme ends.\n\nWho sits at the extreme left end of the row?",
+          "q_hi": "सात मित्र — P, Q, R, S, T, U और V — एक सीधी पंक्ति में बैठे हैं, सभी का मुख उत्तर की ओर है। Q बाएँ छोर से तीसरे स्थान पर बैठा है। S, Q के ठीक दाईं ओर बैठा है। U, Q के ठीक बाईं ओर बैठा है। S और P के बीच ठीक दो व्यक्ति बैठे हैं। R, V के ठीक दाईं ओर बैठा है। T, R के ठीक दाईं ओर बैठा है। T किसी एक अंतिम छोर पर बैठा है।\n\nपंक्ति के बाएँ अंतिम छोर पर कौन बैठा है?",
+          "opts": [
+            "P",
+            "Q",
+            "T",
+            "U"
+          ],
+          "opts_hi": [
+            "P",
+            "Q",
+            "T",
+            "U"
+          ],
           "ans": 0,
-          "subject": "General Awareness"
+          "subject": "Reasoning Ability"
         },
         {
-          "q": "Which is the largest bank in India by assets?",
-          "q_hi": "भारत का संपत्ति के हिसाब से सबसे बड़ा बैंक कौन सा है?",
-          "opts": ["HDFC Bank", "ICICI Bank", "State Bank of India", "Axis Bank"],
-          "opts_hi": ["HDFC बैंक", "ICICI बैंक", "State Bank of India", "Axis Bank"],
+          "q": "Seven friends — P, Q, R, S, T, U and V — sit in a straight row, all facing north. Q sits third from the left end. S sits immediately to the right of Q. U sits immediately to the left of Q. Exactly two persons sit between S and P. R sits immediately to the right of V. T sits immediately to the right of R. T sits at one of the extreme ends.\n\nHow many persons sit between U and R?",
+          "q_hi": "सात मित्र — P, Q, R, S, T, U और V — एक सीधी पंक्ति में बैठे हैं, सभी का मुख उत्तर की ओर है। Q बाएँ छोर से तीसरे स्थान पर बैठा है। S, Q के ठीक दाईं ओर बैठा है। U, Q के ठीक बाईं ओर बैठा है। S और P के बीच ठीक दो व्यक्ति बैठे हैं। R, V के ठीक दाईं ओर बैठा है। T, R के ठीक दाईं ओर बैठा है। T किसी एक अंतिम छोर पर बैठा है।\n\nU और R के बीच कितने व्यक्ति बैठे हैं?",
+          "opts": [
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "opts_hi": [
+            "दो",
+            "तीन",
+            "चार",
+            "पाँच"
+          ],
+          "ans": 1,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "Seven friends — P, Q, R, S, T, U and V — sit in a straight row, all facing north. Q sits third from the left end. S sits immediately to the right of Q. U sits immediately to the left of Q. Exactly two persons sit between S and P. R sits immediately to the right of V. T sits immediately to the right of R. T sits at one of the extreme ends.\n\nWho sits second to the right of Q?",
+          "q_hi": "सात मित्र — P, Q, R, S, T, U और V — एक सीधी पंक्ति में बैठे हैं, सभी का मुख उत्तर की ओर है। Q बाएँ छोर से तीसरे स्थान पर बैठा है। S, Q के ठीक दाईं ओर बैठा है। U, Q के ठीक बाईं ओर बैठा है। S और P के बीच ठीक दो व्यक्ति बैठे हैं। R, V के ठीक दाईं ओर बैठा है। T, R के ठीक दाईं ओर बैठा है। T किसी एक अंतिम छोर पर बैठा है।\n\nQ के दाईं ओर दूसरे स्थान पर कौन बैठा है?",
+          "opts": [
+            "R",
+            "S",
+            "T",
+            "V"
+          ],
+          "opts_hi": [
+            "R",
+            "S",
+            "T",
+            "V"
+          ],
+          "ans": 3,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "In the question, assuming the given statements to be true, decide which of the conclusions logically follow(s).\n\nStatements: All laptops are phones. Some phones are tablets. No tablet is a radio.\nConclusions:\nI. Some laptops are tablets.\nII. Some phones are not radios.",
+          "q_hi": "प्रश्न में दिए गए कथनों को सत्य मानते हुए, तय करें कि कौन-सा/से निष्कर्ष तर्कसंगत रूप से अनुसरण करता/करते है/हैं।\n\nकथन: सभी लैपटॉप फ़ोन हैं। कुछ फ़ोन टैबलेट हैं। कोई टैबलेट रेडियो नहीं है।\nनिष्कर्ष:\nI. कुछ लैपटॉप टैबलेट हैं।\nII. कुछ फ़ोन रेडियो नहीं हैं।",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
+          "ans": 1,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "In the question, assuming the given statements to be true, decide which of the conclusions logically follow(s).\n\nStatements: Some roads are streets. All streets are lanes. Some lanes are paths.\nConclusions:\nI. Some roads are lanes.\nII. Some paths are streets.",
+          "q_hi": "प्रश्न में दिए गए कथनों को सत्य मानते हुए, तय करें कि कौन-सा/से निष्कर्ष तर्कसंगत रूप से अनुसरण करता/करते है/हैं।\n\nकथन: कुछ सड़कें गलियाँ हैं। सभी गलियाँ मार्ग (lanes) हैं। कुछ मार्ग (lanes) पगडंडियाँ (paths) हैं।\nनिष्कर्ष:\nI. कुछ सड़कें मार्ग (lanes) हैं।\nII. कुछ पगडंडियाँ (paths) गलियाँ (streets) हैं।",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
+          "ans": 0,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "Ravi walks 9 m towards the south, then turns right and walks 12 m. He then turns right again and walks 4 m. How far and in which direction is he from his starting point?",
+          "q_hi": "रवि दक्षिण दिशा में 9 m चलता है, फिर दाएँ मुड़कर 12 m चलता है। फिर वह दोबारा दाएँ मुड़ता है और 4 m चलता है। वह अपने प्रारंभिक बिंदु से कितनी दूर और किस दिशा में है?",
+          "opts": [
+            "15 m, South-West",
+            "12 m, South-East",
+            "13 m, South-West",
+            "13 m, North-West"
+          ],
+          "opts_hi": [
+            "15 m, दक्षिण-पश्चिम",
+            "12 m, दक्षिण-पूर्व",
+            "13 m, दक्षिण-पश्चिम",
+            "13 m, उत्तर-पश्चिम"
+          ],
           "ans": 2,
-          "subject": "General Awareness"
+          "subject": "Reasoning Ability"
         },
         {
-          "q": "What does 'NEFT' stand for?",
-          "q_hi": "NEFT का पूर्ण रूप क्या है?",
-          "opts": ["National Electronic Funds Transfer", "National Electronic Finance Transfer", "Net Electronic Fund Transfer", "None"],
-          "opts_hi": ["National Electronic Funds Transfer", "National Electronic Finance Transfer", "Net Electronic Fund Transfer", "None"],
-          "ans": 0,
-          "subject": "General Awareness"
+          "q": "How many pairs of letters are there in the word 'PROBATION' such that each pair has as many letters between them in the word (in both forward and backward directions) as there are between them in the English alphabetical series?",
+          "q_hi": "शब्द 'PROBATION' में अक्षरों के ऐसे कितने युग्म हैं जिनके बीच शब्द में (आगे और पीछे दोनों दिशाओं में) उतने ही अक्षर हैं जितने अंग्रेज़ी वर्णमाला क्रम में उनके बीच हैं?",
+          "opts": [
+            "One",
+            "Two",
+            "Three",
+            "More than three"
+          ],
+          "opts_hi": [
+            "एक",
+            "दो",
+            "तीन",
+            "तीन से अधिक"
+          ],
+          "ans": 1,
+          "subject": "Reasoning Ability"
         }
       ]
     },
@@ -214,201 +464,459 @@
       "id": "sbi_po_2",
       "title": "SBI PO Full Mock Test 2 (Prelims Pattern)",
       "duration": 60,
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "correctMarks": 1,
       "negativeMarks": 0.25,
       "questions": [
         {
-          "q": "Find the odd one out: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63, 66, 69, 72, 75, 78, 81, 84, 87, 90, 93, 96, 99, 102, 105",
-          "q_hi": "विषम चुनें: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63, 66, 69, 72, 75, 78, 81, 84, 87, 90, 93, 96, 99, 102, 105",
-          "opts": ["102", "99", "96", "None, all are multiples of 3"],
-          "opts_hi": ["102", "99", "96", "कोई नहीं, सभी 3 के गुणज हैं"],
+          "q": "Read the passage and answer the question.\n\nMillions of tourists visit hill stations every summer, putting enormous pressure on fragile ecosystems. Local authorities have begun limiting the number of vehicles allowed in popular areas and encouraging visitors to use shared transport. While some shopkeepers complain of reduced earnings, environmentalists argue that such measures are essential for sustainable tourism.\n\nWhat is the main idea of the passage?",
+          "q_hi": "अनुच्छेद पढ़ें और प्रश्न का उत्तर दें।\n\nहर गर्मी में लाखों पर्यटक हिल स्टेशनों पर आते हैं, जिससे नाज़ुक पारिस्थितिक तंत्रों पर भारी दबाव पड़ता है। स्थानीय प्राधिकरणों ने लोकप्रिय क्षेत्रों में अनुमत वाहनों की संख्या सीमित करना और आगंतुकों को साझा परिवहन के उपयोग के लिए प्रोत्साहित करना शुरू कर दिया है। जहाँ कुछ दुकानदार कम कमाई की शिकायत करते हैं, वहीं पर्यावरणविदों का तर्क है कि ऐसे उपाय सतत पर्यटन के लिए आवश्यक हैं।\n\nअनुच्छेद का मुख्य विचार क्या है?",
+          "opts": [
+            "Tourists prefer shared transport over private vehicles",
+            "Shopkeepers in hill stations now earn more than before",
+            "Hill stations are adopting measures to curb the environmental pressure caused by tourism",
+            "Environmentalists want tourism to be banned completely"
+          ],
+          "opts_hi": [
+            "पर्यटक निजी वाहनों की तुलना में साझा परिवहन को पसंद करते हैं",
+            "हिल स्टेशनों के दुकानदार अब पहले से अधिक कमाते हैं",
+            "हिल स्टेशन पर्यटन से उत्पन्न पर्यावरणीय दबाव को कम करने के उपाय अपना रहे हैं",
+            "पर्यावरणविद पर्यटन पर पूर्ण प्रतिबंध चाहते हैं"
+          ],
+          "ans": 2,
+          "subject": "English Language"
+        },
+        {
+          "q": "Read the passage and answer the question.\n\nMillions of tourists visit hill stations every summer, putting enormous pressure on fragile ecosystems. Local authorities have begun limiting the number of vehicles allowed in popular areas and encouraging visitors to use shared transport. While some shopkeepers complain of reduced earnings, environmentalists argue that such measures are essential for sustainable tourism.\n\nWhich of the following words is most OPPOSITE in meaning to 'fragile' as used in the passage?",
+          "q_hi": "अनुच्छेद पढ़ें और प्रश्न का उत्तर दें।\n\nहर गर्मी में लाखों पर्यटक हिल स्टेशनों पर आते हैं, जिससे नाज़ुक पारिस्थितिक तंत्रों पर भारी दबाव पड़ता है। स्थानीय प्राधिकरणों ने लोकप्रिय क्षेत्रों में अनुमत वाहनों की संख्या सीमित करना और आगंतुकों को साझा परिवहन के उपयोग के लिए प्रोत्साहित करना शुरू कर दिया है। जहाँ कुछ दुकानदार कम कमाई की शिकायत करते हैं, वहीं पर्यावरणविदों का तर्क है कि ऐसे उपाय सतत पर्यटन के लिए आवश्यक हैं।\n\nअनुच्छेद में प्रयुक्त 'fragile' शब्द का विलोम कौन-सा है?",
+          "opts": [
+            "Brittle",
+            "Delicate",
+            "Feeble",
+            "Sturdy"
+          ],
+          "opts_hi": [
+            "भंगुर",
+            "नाज़ुक",
+            "दुर्बल",
+            "मज़बूत"
+          ],
+          "ans": 3,
+          "subject": "English Language"
+        },
+        {
+          "q": "Identify the part of the sentence that contains a grammatical error.\n\nShe suggested me to consult a doctor immediately.",
+          "q_hi": "वाक्य के उस भाग की पहचान करें जिसमें व्याकरण संबंधी त्रुटि है।\n\nShe suggested me to consult a doctor immediately.",
+          "opts": [
+            "to consult",
+            "a doctor",
+            "immediately",
+            "She suggested me"
+          ],
+          "opts_hi": [
+            "to consult",
+            "a doctor",
+            "immediately",
+            "She suggested me"
+          ],
+          "ans": 3,
+          "subject": "English Language"
+        },
+        {
+          "q": "Identify the part of the sentence that contains a grammatical error.\n\nThe news about the merger are being discussed in every branch.",
+          "q_hi": "वाक्य के उस भाग की पहचान करें जिसमें व्याकरण संबंधी त्रुटि है।\n\nThe news about the merger are being discussed in every branch.",
+          "opts": [
+            "in every branch",
+            "The news about the merger",
+            "are",
+            "being discussed"
+          ],
+          "opts_hi": [
+            "in every branch",
+            "The news about the merger",
+            "are",
+            "being discussed"
+          ],
+          "ans": 2,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the pair of words that best fills the blanks in the same order to make the sentence meaningful.\n\nThe new policy aims to ______ the gap between rural and urban incomes and ______ inclusive growth.",
+          "q_hi": "शब्दों के उस युग्म का चयन करें जो रिक्त स्थानों को उसी क्रम में भरकर वाक्य को सार्थक बनाए।\n\nThe new policy aims to ______ the gap between rural and urban incomes and ______ inclusive growth.",
+          "opts": [
+            "widen, promote",
+            "bridge, hinder",
+            "ignore, promote",
+            "bridge, promote"
+          ],
+          "opts_hi": [
+            "widen, promote",
+            "bridge, hinder",
+            "ignore, promote",
+            "bridge, promote"
+          ],
+          "ans": 3,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the word that best fills the blank.\n\nDespite repeated warnings, the company ______ to comply with the safety regulations.",
+          "q_hi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें।\n\nDespite repeated warnings, the company ______ to comply with the safety regulations.",
+          "opts": [
+            "failed",
+            "succeeded",
+            "managed",
+            "wished"
+          ],
+          "opts_hi": [
+            "विफल रही",
+            "सफल रही",
+            "कामयाब रही",
+            "इच्छा की"
+          ],
+          "ans": 0,
+          "subject": "English Language"
+        },
+        {
+          "q": "Rearrange the following sentences (A), (B), (C) and (D) into a meaningful paragraph and choose the correct order.\n\n(A) The farmer decided to adopt drip irrigation on his small plot.\n(B) Water scarcity had been reducing his yield every year.\n(C) Within two seasons his output had nearly doubled.\n(D) The method delivered water directly to the roots of the crops.",
+          "q_hi": "निम्नलिखित वाक्यों (A), (B), (C) और (D) को पुनर्व्यवस्थित करके एक सार्थक अनुच्छेद बनाएँ और सही क्रम चुनें।\n\n(A) किसान ने अपने छोटे-से खेत में ड्रिप सिंचाई अपनाने का निर्णय लिया।\n(B) पानी की कमी हर वर्ष उसकी उपज घटा रही थी।\n(C) दो मौसमों के भीतर उसकी पैदावार लगभग दोगुनी हो गई।\n(D) इस पद्धति ने फ़सलों की जड़ों तक सीधे पानी पहुँचाया।",
+          "opts": [
+            "BADC",
+            "ABDC",
+            "BDAC",
+            "DBAC"
+          ],
+          "opts_hi": [
+            "BADC",
+            "ABDC",
+            "BDAC",
+            "DBAC"
+          ],
+          "ans": 0,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the word that is most SIMILAR in meaning to the word 'MITIGATE'.",
+          "q_hi": "'MITIGATE' शब्द का समानार्थी शब्द चुनें।",
+          "opts": [
+            "Aggravate",
+            "Alleviate",
+            "Ignore",
+            "Provoke"
+          ],
+          "opts_hi": [
+            "बढ़ाना",
+            "कम करना/शमन करना",
+            "उपेक्षा करना",
+            "भड़काना"
+          ],
+          "ans": 1,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the option that best replaces the phrase given in bold to make the sentence grammatically correct: She prefers **tea than coffee**.",
+          "q_hi": "मोटे अक्षरों में दिए गए वाक्यांश के स्थान पर सर्वश्रेष्ठ विकल्प चुनें ताकि वाक्य व्याकरण की दृष्टि से सही हो: She prefers **tea than coffee**.",
+          "opts": [
+            "tea over than coffee",
+            "to tea than coffee",
+            "tea from coffee",
+            "tea to coffee"
+          ],
+          "opts_hi": [
+            "tea over than coffee",
+            "to tea than coffee",
+            "tea from coffee",
+            "tea to coffee"
+          ],
+          "ans": 3,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the correct meaning of the idiom 'To burn the midnight oil'.",
+          "q_hi": "मुहावरे 'To burn the midnight oil' का सही अर्थ चुनें।",
+          "opts": [
+            "To sleep early",
+            "To waste resources",
+            "To work late into the night",
+            "To start a fire"
+          ],
+          "opts_hi": [
+            "जल्दी सो जाना",
+            "संसाधन बर्बाद करना",
+            "देर रात तक काम करना",
+            "आग जलाना"
+          ],
+          "ans": 2,
+          "subject": "English Language"
+        },
+        {
+          "q": "What approximate value should come in place of the question mark (?) in the following question? (You are not expected to calculate the exact value.)\n\n(1599.95 ÷ 15.98) × 4.02 + 29.97% of 349.9 = ?",
+          "q_hi": "निम्नलिखित प्रश्न में प्रश्नचिह्न (?) के स्थान पर लगभग क्या मान आना चाहिए? (आपसे सटीक मान निकालने की अपेक्षा नहीं है।)\n\n(1599.95 ÷ 15.98) × 4.02 + 349.9 का 29.97% = ?",
+          "opts": [
+            "495",
+            "505",
+            "525",
+            "485"
+          ],
+          "opts_hi": [
+            "495",
+            "505",
+            "525",
+            "485"
+          ],
+          "ans": 1,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "If 3x + 2y = 22 and 2x − y = 3, what is the value of x + y?",
+          "q_hi": "यदि 3x + 2y = 22 और 2x − y = 3 है, तो x + y का मान क्या है?",
+          "opts": [
+            "8",
+            "9",
+            "10",
+            "7"
+          ],
+          "opts_hi": [
+            "8",
+            "9",
+            "10",
+            "7"
+          ],
+          "ans": 1,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "The present ages of A and B are in the ratio 5 : 7. Four years ago, the ratio of their ages was 3 : 5. What will be B's age after 6 years?",
+          "q_hi": "A और B की वर्तमान आयु का अनुपात 5 : 7 है। चार वर्ष पहले उनकी आयु का अनुपात 3 : 5 था। 6 वर्ष बाद B की आयु क्या होगी?",
+          "opts": [
+            "20 years",
+            "24 years",
+            "18 years",
+            "22 years"
+          ],
+          "opts_hi": [
+            "20 वर्ष",
+            "24 वर्ष",
+            "18 वर्ष",
+            "22 वर्ष"
+          ],
+          "ans": 0,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "A and B start a business with investments of ₹24,000 and ₹30,000 respectively. A invests for 12 months and B for 8 months. If the total profit is ₹8,800, what is B's share in the profit?",
+          "q_hi": "A और B क्रमशः ₹24,000 और ₹30,000 के निवेश से व्यवसाय शुरू करते हैं। A 12 महीने और B 8 महीने के लिए निवेश करता है। यदि कुल लाभ ₹8,800 है, तो लाभ में B का हिस्सा कितना है?",
+          "opts": [
+            "₹4,000",
+            "₹4,400",
+            "₹3,600",
+            "₹4,800"
+          ],
+          "opts_hi": [
+            "₹4,000",
+            "₹4,400",
+            "₹3,600",
+            "₹4,800"
+          ],
+          "ans": 0,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "Pipe A can fill a tank in 20 minutes and pipe B can fill it in 30 minutes, while pipe C can empty the full tank in 15 minutes. If all three pipes are opened together, in how much time will the empty tank be filled?",
+          "q_hi": "पाइप A एक टंकी को 20 मिनट में और पाइप B उसे 30 मिनट में भर सकता है, जबकि पाइप C भरी टंकी को 15 मिनट में खाली कर सकता है। यदि तीनों पाइप एक साथ खोले जाएँ, तो खाली टंकी कितने समय में भरेगी?",
+          "opts": [
+            "75 minutes",
+            "60 minutes",
+            "90 minutes",
+            "45 minutes"
+          ],
+          "opts_hi": [
+            "75 मिनट",
+            "60 मिनट",
+            "90 मिनट",
+            "45 मिनट"
+          ],
+          "ans": 1,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "Two trains of lengths 150 m and 100 m run on parallel tracks in opposite directions at speeds of 60 km/h and 90 km/h respectively. In how many seconds will they completely cross each other?",
+          "q_hi": "150 m और 100 m लंबाई की दो रेलगाड़ियाँ समानांतर पटरियों पर विपरीत दिशाओं में क्रमशः 60 km/h और 90 km/h की चाल से चल रही हैं। वे एक-दूसरे को पूरी तरह पार करने में कितने सेकंड लेंगी?",
+          "opts": [
+            "8 seconds",
+            "6 seconds",
+            "7.5 seconds",
+            "5 seconds"
+          ],
+          "opts_hi": [
+            "8 सेकंड",
+            "6 सेकंड",
+            "7.5 सेकंड",
+            "5 सेकंड"
+          ],
+          "ans": 1,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "In a survey of 500 people, 60% like tea, 45% like coffee and 15% like both tea and coffee. How many people like neither tea nor coffee?",
+          "q_hi": "500 लोगों के एक सर्वेक्षण में, 60% लोग चाय, 45% लोग कॉफ़ी और 15% लोग चाय व कॉफ़ी दोनों पसंद करते हैं। कितने लोग न चाय पसंद करते हैं और न कॉफ़ी?",
+          "opts": [
+            "40",
+            "60",
+            "50",
+            "75"
+          ],
+          "opts_hi": [
+            "40",
+            "60",
+            "50",
+            "75"
+          ],
+          "ans": 2,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "Eight persons — A, B, C, D, E, F, G and H — sit around a circular table, all facing the centre. B sits immediately to the right of A. E sits opposite A. G sits second to the left of A. C sits between A and G. D sits immediately to the left of G. H sits immediately to the left of E.\n\nWho sits third to the right of D?",
+          "q_hi": "आठ व्यक्ति — A, B, C, D, E, F, G और H — एक गोल मेज़ के चारों ओर बैठे हैं, सभी का मुख केंद्र की ओर है। B, A के ठीक दाईं ओर बैठा है। E, A के ठीक सामने बैठा है। G, A के बाईं ओर दूसरे स्थान पर बैठा है। C, A और G के बीच बैठा है। D, G के ठीक बाईं ओर बैठा है। H, E के ठीक बाईं ओर बैठा है।\n\nD के दाईं ओर तीसरे स्थान पर कौन बैठा है?",
+          "opts": [
+            "A",
+            "B",
+            "F",
+            "H"
+          ],
+          "opts_hi": [
+            "A",
+            "B",
+            "F",
+            "H"
+          ],
+          "ans": 0,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "Eight persons — A, B, C, D, E, F, G and H — sit around a circular table, all facing the centre. B sits immediately to the right of A. E sits opposite A. G sits second to the left of A. C sits between A and G. D sits immediately to the left of G. H sits immediately to the left of E.\n\nWho sits opposite to H?",
+          "q_hi": "आठ व्यक्ति — A, B, C, D, E, F, G और H — एक गोल मेज़ के चारों ओर बैठे हैं, सभी का मुख केंद्र की ओर है। B, A के ठीक दाईं ओर बैठा है। E, A के ठीक सामने बैठा है। G, A के बाईं ओर दूसरे स्थान पर बैठा है। C, A और G के बीच बैठा है। D, G के ठीक बाईं ओर बैठा है। H, E के ठीक बाईं ओर बैठा है।\n\nH के ठीक सामने कौन बैठा है?",
+          "opts": [
+            "C",
+            "D",
+            "F",
+            "G"
+          ],
+          "opts_hi": [
+            "C",
+            "D",
+            "F",
+            "G"
+          ],
+          "ans": 0,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "Eight persons — A, B, C, D, E, F, G and H — sit around a circular table, all facing the centre. B sits immediately to the right of A. E sits opposite A. G sits second to the left of A. C sits between A and G. D sits immediately to the left of G. H sits immediately to the left of E.\n\nHow many persons sit between G and B when counted from the left of G?",
+          "q_hi": "आठ व्यक्ति — A, B, C, D, E, F, G और H — एक गोल मेज़ के चारों ओर बैठे हैं, सभी का मुख केंद्र की ओर है। B, A के ठीक दाईं ओर बैठा है। E, A के ठीक सामने बैठा है। G, A के बाईं ओर दूसरे स्थान पर बैठा है। C, A और G के बीच बैठा है। D, G के ठीक बाईं ओर बैठा है। H, E के ठीक बाईं ओर बैठा है।\n\nG के बाईं ओर से गिनने पर G और B के बीच कितने व्यक्ति बैठे हैं?",
+          "opts": [
+            "Two",
+            "Three",
+            "Five",
+            "Four"
+          ],
+          "opts_hi": [
+            "दो",
+            "तीन",
+            "पाँच",
+            "चार"
+          ],
           "ans": 3,
           "subject": "Reasoning Ability"
         },
         {
-          "q": "Find the odd one out: 11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121, 132, 143, 154, 165, 176, 187, 198, 209, 220, 231, 242, 253, 264, 275, 286, 297, 308, 319, 330",
-          "q_hi": "विषम ज्ञात करें: 11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121, 132, 143, 154, 165, 176, 187, 198, 209, 220, 231, 242, 253, 264, 275, 286, 297, 308, 319, 330",
-          "opts": ["330", "319", "308", "None, all are multiples of 11"],
-          "opts_hi": ["330", "319", "308", "कोई नहीं, सभी 11 के गुणज हैं"],
-          "ans": 3,
-          "subject": "Reasoning Ability"
-        },
-        {
-          "q": "Find the odd one out: Car, Bus, Train, Bicycle",
-          "q_hi": "विषम ज्ञात करें: Car, Bus, Train, Bicycle",
-          "opts": ["Car", "Bus", "Train", "Bicycle"],
-          "opts_hi": ["Car", "Bus", "Train", "Bicycle"],
+          "q": "In the question, assuming the given statements to be true, decide which of the conclusions logically follow(s).\n\nStatements: All files are folders. No folder is a drive. Some drives are discs.\nConclusions:\nI. No file is a drive.\nII. Some discs are not folders.",
+          "q_hi": "प्रश्न में दिए गए कथनों को सत्य मानते हुए, तय करें कि कौन-सा/से निष्कर्ष तर्कसंगत रूप से अनुसरण करता/करते है/हैं।\n\nकथन: सभी फ़ाइलें फ़ोल्डर हैं। कोई फ़ोल्डर ड्राइव नहीं है। कुछ ड्राइव डिस्क हैं।\nनिष्कर्ष:\nI. कोई फ़ाइल ड्राइव नहीं है।\nII. कुछ डिस्क फ़ोल्डर नहीं हैं।",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
           "ans": 2,
           "subject": "Reasoning Ability"
         },
         {
-          "q": "Select the correct option: 2, 3, 5, 7, 11, ?",
-          "q_hi": "सही विकल्प चुनें: 2, 3, 5, 7, 11, ?",
-          "opts": ["12", "13", "14", "15"],
-          "opts_hi": ["12", "13", "14", "15"],
-          "ans": 1,
-          "subject": "Reasoning Ability"
-        },
-        {
-          "q": "What comes next in the series? 2, 6, 12, 20, 30, ?",
-          "q_hi": "श्रृंखला में आगे क्या आएगा? 2, 6, 12, 20, 30, ?",
-          "opts": ["36", "38", "40", "42"],
-          "opts_hi": ["36", "38", "40", "42"],
+          "q": "In the question, assuming the given statements to be true, decide which of the conclusions logically follow(s).\n\nStatements: All cups are glasses. Some glasses are jugs. Some jugs are bowls.\nConclusions:\nI. Some cups are jugs.\nII. Some glasses are bowls.",
+          "q_hi": "प्रश्न में दिए गए कथनों को सत्य मानते हुए, तय करें कि कौन-सा/से निष्कर्ष तर्कसंगत रूप से अनुसरण करता/करते है/हैं।\n\nकथन: सभी कप गिलास हैं। कुछ गिलास जग हैं। कुछ जग कटोरे हैं।\nनिष्कर्ष:\nI. कुछ कप जग हैं।\nII. कुछ गिलास कटोरे हैं।",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
           "ans": 3,
           "subject": "Reasoning Ability"
         },
         {
-          "q": "If the angles of a triangle are in the ratio 2:3:4, what is the smallest angle?",
-          "q_hi": "यदि एक त्रिभुज के कोण 2:3:4 के अनुपात में हैं, तो सबसे छोटा कोण क्या है?",
-          "opts": ["40°", "60°", "80°", "20°"],
-          "opts_hi": ["40°", "60°", "80°", "20°"],
+          "q": "Point P is 3 m north of point Q. Point R is 8 m east of point Q. Point S is 3 m south of point R. What is the distance between P and S, and in which direction is S with respect to P?",
+          "q_hi": "बिंदु P, बिंदु Q से 3 m उत्तर में है। बिंदु R, बिंदु Q से 8 m पूर्व में है। बिंदु S, बिंदु R से 3 m दक्षिण में है। P और S के बीच की दूरी कितनी है और P के सापेक्ष S किस दिशा में है?",
+          "opts": [
+            "10 m, South-East",
+            "10 m, South-West",
+            "11 m, South-East",
+            "8 m, East"
+          ],
+          "opts_hi": [
+            "10 m, दक्षिण-पूर्व",
+            "10 m, दक्षिण-पश्चिम",
+            "11 m, दक्षिण-पूर्व",
+            "8 m, पूर्व"
+          ],
           "ans": 0,
-          "subject": "Quantitative Aptitude"
+          "subject": "Reasoning Ability"
         },
         {
-          "q": "What is the remainder when 2^100 is divided by 7?",
-          "q_hi": "2^100 को 7 से विभाजित करने पर शेषफल क्या है?",
-          "opts": ["1", "2", "3", "4"],
-          "opts_hi": ["1", "2", "3", "4"],
-          "ans": 1,
-          "subject": "Quantitative Aptitude"
+          "q": "In a class of 40 students, Rohit ranks 12th from the top. Meena is 9 ranks below Rohit. What is Meena's rank from the bottom?",
+          "q_hi": "40 विद्यार्थियों की एक कक्षा में रोहित ऊपर से 12वें स्थान पर है। मीना, रोहित से 9 स्थान नीचे है। नीचे से मीना का स्थान क्या है?",
+          "opts": [
+            "18th",
+            "19th",
+            "20th",
+            "21st"
+          ],
+          "opts_hi": [
+            "18वाँ",
+            "19वाँ",
+            "20वाँ",
+            "21वाँ"
+          ],
+          "ans": 2,
+          "subject": "Reasoning Ability"
         },
         {
-          "q": "If a:b = 2:3 and b:c = 4:5, find a:c.",
-          "q_hi": "यदि a:b = 2:3 और b:c = 4:5 है, तो a:c ज्ञात करें।",
-          "opts": ["8:12", "8:15", "2:5", "4:5"],
-          "opts_hi": ["8:12", "8:15", "2:5", "4:5"],
-          "ans": 1,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "A person covers a distance of 300 km at a speed of 60 km/hr and another 300 km at 100 km/hr. What is the average speed for the entire journey?",
-          "q_hi": "एक व्यक्ति 60 किमी/घंटा की गति से 300 किमी की दूरी तय करता है और 100 किमी/घंटा की गति से अन्य 300 किमी की दूरी तय करता है। पूरी यात्रा की औसत गति क्या है?",
-          "opts": ["75 km/hr", "80 km/hr", "85 km/hr", "70 km/hr"],
-          "opts_hi": ["75 किमी/घंटा", "80 किमी/घंटा", "85 किमी/घंटा", "70 किमी/घंटा"],
-          "ans": 0,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "The sum of the square of two numbers is 80 and their product is 24. What is the difference between the two numbers?",
-          "q_hi": "दो संख्याओं के वर्गों का योग 80 है और उनका गुणनफल 24 है। दोनों संख्याओं के बीच का अंतर क्या है?",
-          "opts": ["√32", "√40", "√48", "√56"],
-          "opts_hi": ["√32", "√40", "√48", "√56"],
-          "ans": 0,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "The phrase 'Turn a deaf ear' means:",
-          "q_hi": "Turn a deaf ear वाक्यांश का अर्थ है:",
-          "opts": ["Listen carefully", "Pretend not to hear", "Lose hearing ability", "Speak loudly"],
-          "opts_hi": ["ध्यान से सुनना", "सुनने का नाटक करना", "सुनने की क्षमता खोना", "जोर से बोलना"],
-          "ans": 0,
-          "subject": "English Language"
-        },
-        {
-          "q": "Choose the synonym of 'Abundant'?",
-          "q_hi": "Abundant का पर्यायवाची शब्द चुनें।",
-          "opts": ["Scarce", "Plentiful", "Limited", "Lacking"],
-          "opts_hi": ["दुर्लभ", "प्रचुर", "सीमित", "कमी"],
-          "ans": 1,
-          "subject": "English Language"
-        },
-        {
-          "q": "What is the correct meaning of the idiom 'A piece of cake'?",
-          "q_hi": "A piece of cake मुहावरे का सही अर्थ क्या है?",
-          "opts": ["Difficult task", "Very easy task", "Expensive item", "Delicious food"],
-          "opts_hi": ["कठिन कार्य", "बहुत आसान कार्य", "महंगी वस्तु", "स्वादिष्ट भोजन"],
-          "ans": 1,
-          "subject": "English Language"
-        },
-        {
-          "q": "Which word is correctly spelled?",
-          "q_hi": "कौन सा शब्द सही वर्तनी वाला है?",
-          "opts": ["Accomodate", "Accommodate", "Acommodate", "Accomadate"],
-          "opts_hi": ["Accomodate", "Accommodate", "Acommodate", "Accomadate"],
-          "ans": 1,
-          "subject": "English Language"
-        },
-        {
-          "q": "What is the antonym of 'Beautiful'?",
-          "q_hi": "'Beautiful' का विलोम शब्द क्या है?",
-          "opts": ["Ugly", "Pretty", "Lovely", "Attractive"],
-          "opts_hi": ["बदसूरत", "सुंदर", "प्यारा", "आकर्षक"],
-          "ans": 0,
-          "subject": "English Language"
-        },
-        {
-          "q": "Which of the following is a conjunction?",
-          "q_hi": "निम्नलिखित में से कौन सा संयोजक (Conjunction) है?",
-          "opts": ["and", "run", "book", "fast"],
-          "opts_hi": ["and", "run", "book", "fast"],
-          "ans": 0,
-          "subject": "English Language"
-        },
-        {
-          "q": "What is the full form of ATM?",
-          "q_hi": "ATM का पूर्ण रूप क्या है?",
-          "opts": ["Any Time Money", "Automated Teller Machine", "Automatic Transfer Machine", "None"],
-          "opts_hi": ["Any Time Money", "Automated Teller Machine", "Automatic Transfer Machine", "None"],
-          "ans": 1,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "What is the apex body for microfinance in India?",
-          "q_hi": "भारत में सूक्ष्म वित्त का शीर्ष निकाय कौन सा है?",
-          "opts": ["NABARD", "RBI", "SEBI", "NHB"],
-          "opts_hi": ["NABARD", "RBI", "SEBI", "NHB"],
-          "ans": 0,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Which organization regulates insurance in India?",
-          "q_hi": "भारत में बीमा का नियमन कौन करता है?",
-          "opts": ["RBI", "IRDAI", "SEBI", "PFRDA"],
-          "opts_hi": ["RBI", "IRDAI", "SEBI", "PFRDA"],
-          "ans": 1,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "What does 'IFSC' stand for?",
-          "q_hi": "IFSC का पूर्ण रूप क्या है?",
-          "opts": ["Indian Financial System Code", "International Financial System Code", "Indian Fund Settlement Code", "None"],
-          "opts_hi": ["Indian Financial System Code", "International Financial System Code", "Indian Fund Settlement Code", "None"],
-          "ans": 0,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Which bank paid the highest dividend to the Government of India for FY26?",
-          "q_hi": "किस बैंक ने FY26 के लिए भारत सरकार को सबसे अधिक लाभांश का भुगतान किया?",
-          "opts": ["Bank of Baroda", "Punjab National Bank", "Canara Bank", "Indian Bank"],
-          "opts_hi": ["बैंक ऑफ बड़ौदा", "पंजाब नेशनल बैंक", "केनरा बैंक", "इंडियन बैंक"],
-          "ans": 1,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "What is the full form of SEBI?",
-          "q_hi": "SEBI का पूर्ण रूप क्या है?",
-          "opts": ["Securities and Exchange Board of India", "Stock Exchange Board of India", "Securities Exchange Board", "None"],
-          "opts_hi": ["Securities and Exchange Board of India", "Stock Exchange Board of India", "Securities Exchange Board", "None"],
-          "ans": 0,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Which is the first bank in India to issue 'Green Bonds'?",
-          "q_hi": "'ग्रीन बॉन्ड' जारी करने वाला भारत का पहला बैंक कौन सा है?",
-          "opts": ["State Bank of India", "YES Bank", "ICICI Bank", "Axis Bank"],
-          "opts_hi": ["State Bank of India", "YES Bank", "ICICI Bank", "Axis Bank"],
-          "ans": 1,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "What is the repo rate?",
-          "q_hi": "रेपो रेट क्या है?",
-          "opts": ["Rate at which RBI lends to banks", "Rate at which RBI borrows from banks", "Interest on savings", "None"],
-          "opts_hi": ["वह दर जिस पर RBI बैंकों को उधार देता है", "वह दर जिस पर RBI बैंकों से उधार लेता है", "बचत पर ब्याज", "कोई नहीं"],
-          "ans": 0,
-          "subject": "General Awareness"
+          "q": "If all the letters of the word 'BANKER' are arranged in alphabetical order from left to right, how many letters will remain at the same position as in the original word?",
+          "q_hi": "यदि शब्द 'BANKER' के सभी अक्षरों को बाएँ से दाएँ वर्णानुक्रम में व्यवस्थित किया जाए, तो कितने अक्षर मूल शब्द की अपेक्षा अपने स्थान पर अपरिवर्तित रहेंगे?",
+          "opts": [
+            "None",
+            "One",
+            "Two",
+            "Three"
+          ],
+          "opts_hi": [
+            "कोई नहीं",
+            "एक",
+            "दो",
+            "तीन"
+          ],
+          "ans": 2,
+          "subject": "Reasoning Ability"
         }
       ]
     },
@@ -416,209 +924,459 @@
       "id": "sbi_po_3",
       "title": "SBI PO Full Mock Test 3 (Prelims Pattern)",
       "duration": 60,
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "correctMarks": 1,
       "negativeMarks": 0.25,
       "questions": [
         {
-          "q": "Who is the current Governor of RBI?",
-          "q_hi": "RBI के वर्तमान गवर्नर कौन हैं?",
-          "opts": ["Raghuram Rajan", "Urjit Patel", "Shaktikanta Das", "Nirmala Sitharaman"],
-          "opts_hi": ["रघुराम राजन", "उर्जित पटेल", "शक्तिकांत दास", "निर्मला सीतारमण"],
+          "q": "Read the passage and answer the question.\n\nIndia's start-up ecosystem has expanded rapidly in the last decade, with several young companies reaching billion-dollar valuations. Yet funding has recently slowed, forcing many founders to focus on profitability instead of aggressive growth. Analysts believe this correction, though painful, will produce stronger and more sustainable businesses.\n\nWhat has forced many founders to focus on profitability?",
+          "q_hi": "अनुच्छेद पढ़ें और प्रश्न का उत्तर दें।\n\nपिछले दशक में भारत का स्टार्ट-अप पारितंत्र तेज़ी से बढ़ा है, और कई युवा कंपनियाँ अरब डॉलर के मूल्यांकन तक पहुँच गई हैं। फिर भी हाल में वित्तपोषण धीमा पड़ा है, जिससे कई संस्थापक आक्रामक वृद्धि के बजाय लाभप्रदता पर ध्यान देने को विवश हुए हैं। विश्लेषकों का मानना है कि यह सुधार, भले ही कष्टदायक है, अधिक मज़बूत और टिकाऊ व्यवसाय तैयार करेगा।\n\nकिस कारण से कई संस्थापक लाभप्रदता पर ध्यान देने को विवश हुए हैं?",
+          "opts": [
+            "The rapid expansion of the ecosystem",
+            "Billion-dollar valuations",
+            "A slowdown in funding",
+            "Government restrictions"
+          ],
+          "opts_hi": [
+            "पारितंत्र का तीव्र विस्तार",
+            "अरब डॉलर के मूल्यांकन",
+            "वित्तपोषण में मंदी",
+            "सरकारी प्रतिबंध"
+          ],
           "ans": 2,
-          "subject": "General Awareness"
+          "subject": "English Language"
         },
         {
-          "q": "What is the tagline of State Bank of India?",
-          "q_hi": "स्टेट बैंक ऑफ इंडिया का टैगलाइन क्या है?",
-          "opts": ["The Banker to Every Indian", "Pure Banking Nothing Else", "India's International Bank", "A Bank for All"],
-          "opts_hi": ["The Banker to Every Indian", "Pure Banking Nothing Else", "India's International Bank", "A Bank for All"],
+          "q": "Read the passage and answer the question.\n\nIndia's start-up ecosystem has expanded rapidly in the last decade, with several young companies reaching billion-dollar valuations. Yet funding has recently slowed, forcing many founders to focus on profitability instead of aggressive growth. Analysts believe this correction, though painful, will produce stronger and more sustainable businesses.\n\nWhich of the following words is closest in meaning to 'aggressive' as used in the passage?",
+          "q_hi": "अनुच्छेद पढ़ें और प्रश्न का उत्तर दें।\n\nपिछले दशक में भारत का स्टार्ट-अप पारितंत्र तेज़ी से बढ़ा है, और कई युवा कंपनियाँ अरब डॉलर के मूल्यांकन तक पहुँच गई हैं। फिर भी हाल में वित्तपोषण धीमा पड़ा है, जिससे कई संस्थापक आक्रामक वृद्धि के बजाय लाभप्रदता पर ध्यान देने को विवश हुए हैं। विश्लेषकों का मानना है कि यह सुधार, भले ही कष्टदायक है, अधिक मज़बूत और टिकाऊ व्यवसाय तैयार करेगा।\n\nअनुच्छेद में प्रयुक्त 'aggressive' शब्द का निकटतम अर्थ कौन-सा है?",
+          "opts": [
+            "Violent",
+            "Hesitant",
+            "Hostile",
+            "Vigorous"
+          ],
+          "opts_hi": [
+            "हिंसक",
+            "झिझकने वाला",
+            "शत्रुतापूर्ण",
+            "जोशीला/तीव्र"
+          ],
+          "ans": 3,
+          "subject": "English Language"
+        },
+        {
+          "q": "Identify the part of the sentence that contains a grammatical error.\n\nThe teacher, along with her students, were invited to the ceremony held on Republic Day.",
+          "q_hi": "वाक्य के उस भाग की पहचान करें जिसमें व्याकरण संबंधी त्रुटि है।\n\nThe teacher, along with her students, were invited to the ceremony held on Republic Day.",
+          "opts": [
+            "the ceremony",
+            "held on Republic Day",
+            "The teacher, along with her students, were",
+            "invited to"
+          ],
+          "opts_hi": [
+            "the ceremony",
+            "held on Republic Day",
+            "The teacher, along with her students, were",
+            "invited to"
+          ],
+          "ans": 2,
+          "subject": "English Language"
+        },
+        {
+          "q": "Identify the part of the sentence that contains a grammatical error.\n\nHe has been living in Mumbai since five years and loves the city.",
+          "q_hi": "वाक्य के उस भाग की पहचान करें जिसमें व्याकरण संबंधी त्रुटि है।\n\nHe has been living in Mumbai since five years and loves the city.",
+          "opts": [
+            "and loves the city",
+            "He has been",
+            "living in Mumbai",
+            "since five years"
+          ],
+          "opts_hi": [
+            "and loves the city",
+            "He has been",
+            "living in Mumbai",
+            "since five years"
+          ],
+          "ans": 3,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the pair of words that best fills the blanks in the same order to make the sentence meaningful.\n\nThe regulator has ______ strict norms to ______ the misuse of customer data.",
+          "q_hi": "शब्दों के उस युग्म का चयन करें जो रिक्त स्थानों को उसी क्रम में भरकर वाक्य को सार्थक बनाए।\n\nThe regulator has ______ strict norms to ______ the misuse of customer data.",
+          "opts": [
+            "imposed, prevent",
+            "imposed, promote",
+            "removed, prevent",
+            "proposed, encourage"
+          ],
+          "opts_hi": [
+            "imposed, prevent",
+            "imposed, promote",
+            "removed, prevent",
+            "proposed, encourage"
+          ],
           "ans": 0,
-          "subject": "General Awareness"
+          "subject": "English Language"
         },
         {
-          "q": "Which bank introduced the 'Rupay' payment system?",
-          "q_hi": "'रुपे' भुगतान प्रणाली किस बैंक ने शुरू की?",
-          "opts": ["State Bank of India", "ICICI Bank", "HDFC Bank", "Axis Bank"],
-          "opts_hi": ["स्टेट बैंक ऑफ इंडिया", "ICICI बैंक", "HDFC बैंक", "एक्सिस बैंक"],
+          "q": "Choose the word that best fills the blank.\n\nHer sudden resignation took everyone by ______.",
+          "q_hi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें।\n\nHer sudden resignation took everyone by ______.",
+          "opts": [
+            "fear",
+            "shock",
+            "surprise",
+            "wonder"
+          ],
+          "opts_hi": [
+            "भय",
+            "आघात",
+            "आश्चर्य",
+            "विस्मय"
+          ],
+          "ans": 2,
+          "subject": "English Language"
+        },
+        {
+          "q": "Rearrange the following sentences (A), (B), (C) and (D) into a meaningful paragraph and choose the correct order.\n\n(A) Hence, many companies now encourage employees to work from home.\n(B) Traffic congestion in metro cities has worsened over the years.\n(C) Such stressful journeys leave workers exhausted and reduce productivity.\n(D) As a result, daily travel has become a stressful experience for millions.",
+          "q_hi": "निम्नलिखित वाक्यों (A), (B), (C) और (D) को पुनर्व्यवस्थित करके एक सार्थक अनुच्छेद बनाएँ और सही क्रम चुनें।\n\n(A) इसलिए, अब कई कंपनियाँ कर्मचारियों को घर से काम करने के लिए प्रोत्साहित करती हैं।\n(B) महानगरों में यातायात की भीड़ वर्षों में बदतर हुई है।\n(C) ऐसी तनावपूर्ण यात्राएँ कर्मचारियों को थका देती हैं और उत्पादकता घटाती हैं।\n(D) परिणामस्वरूप, रोज़ की यात्रा लाखों लोगों के लिए तनावपूर्ण अनुभव बन गई है।",
+          "opts": [
+            "DBCA",
+            "BDCA",
+            "BDAC",
+            "BCDA"
+          ],
+          "opts_hi": [
+            "DBCA",
+            "BDCA",
+            "BDAC",
+            "BCDA"
+          ],
+          "ans": 1,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the word that is most OPPOSITE in meaning to the word 'CANDID'.",
+          "q_hi": "'CANDID' शब्द का विलोम (विपरीतार्थक) शब्द चुनें।",
+          "opts": [
+            "Evasive",
+            "Open",
+            "Frank",
+            "Honest"
+          ],
+          "opts_hi": [
+            "टालमटोल करने वाला",
+            "खुला",
+            "स्पष्टवादी",
+            "ईमानदार"
+          ],
           "ans": 0,
-          "subject": "General Awareness"
+          "subject": "English Language"
         },
         {
-          "q": "What does 'RTGS' stand for?",
-          "q_hi": "RTGS का पूर्ण रूप क्या है?",
-          "opts": ["Real Time Gross Settlement", "Rapid Transfer Gross System", "Real Time Gross System", "None"],
-          "opts_hi": ["रियल टाइम ग्रॉस सेटलमेंट", "रैपिड ट्रांसफर ग्रॉस सिस्टम", "रियल टाइम ग्रॉस सिस्टम", "कोई नहीं"],
+          "q": "Choose the option that best replaces the phrase given in bold to make the sentence grammatically correct: **The furniture were delivered** yesterday.",
+          "q_hi": "मोटे अक्षरों में दिए गए वाक्यांश के स्थान पर सर्वश्रेष्ठ विकल्प चुनें ताकि वाक्य व्याकरण की दृष्टि से सही हो: **The furniture were delivered** yesterday.",
+          "opts": [
+            "The furniture are delivered",
+            "The furniture had deliver",
+            "The furniture was delivered",
+            "The furniture were delivering"
+          ],
+          "opts_hi": [
+            "The furniture are delivered",
+            "The furniture had deliver",
+            "The furniture was delivered",
+            "The furniture were delivering"
+          ],
+          "ans": 2,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the correct meaning of the idiom 'A blessing in disguise'.",
+          "q_hi": "मुहावरे 'A blessing in disguise' का सही अर्थ चुनें।",
+          "opts": [
+            "Something that seems bad but results in good",
+            "A hidden danger",
+            "A secret gift",
+            "A false promise"
+          ],
+          "opts_hi": [
+            "कोई ऐसी चीज़ जो बुरी लगे पर अच्छा परिणाम दे",
+            "एक छिपा हुआ ख़तरा",
+            "एक गुप्त उपहार",
+            "एक झूठा वादा"
+          ],
           "ans": 0,
-          "subject": "General Awareness"
+          "subject": "English Language"
         },
         {
-          "q": "Which bank launched the 'Cash Recycler Machine' first in India?",
-          "q_hi": "'कैश रीसाइक्लर मशीन' शुरू करने वाला भारत का पहला बैंक कौन सा है?",
-          "opts": ["HDFC Bank", "ICICI Bank", "Axis Bank", "State Bank of India"],
-          "opts_hi": ["HDFC बैंक", "ICICI बैंक", "एक्सिस बैंक", "स्टेट बैंक ऑफ इंडिया"],
+          "q": "What approximate value should come in place of the question mark (?) in the following question? (You are not expected to calculate the exact value.)\n\n√2025 × 12.01 + 18.98² ÷ 6.02 = ?",
+          "q_hi": "निम्नलिखित प्रश्न में प्रश्नचिह्न (?) के स्थान पर लगभग क्या मान आना चाहिए? (आपसे सटीक मान निकालने की अपेक्षा नहीं है।)\n\n√2025 × 12.01 + 18.98² ÷ 6.02 = ?",
+          "opts": [
+            "580",
+            "600",
+            "640",
+            "560"
+          ],
+          "opts_hi": [
+            "580",
+            "600",
+            "640",
+            "560"
+          ],
+          "ans": 1,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "Find the value of: (45% of 840) ÷ 14 + 5² × 3",
+          "q_hi": "मान ज्ञात करें: (840 का 45%) ÷ 14 + 5² × 3",
+          "opts": [
+            "96",
+            "102",
+            "99",
+            "108"
+          ],
+          "opts_hi": [
+            "96",
+            "102",
+            "99",
+            "108"
+          ],
+          "ans": 1,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "What should come in place of the question mark (?) in the following number series?\n\n7, 9, 15, 33, 87, ?",
+          "q_hi": "निम्नलिखित संख्या श्रृंखला में प्रश्नचिह्न (?) के स्थान पर क्या आना चाहिए?\n\n7, 9, 15, 33, 87, ?",
+          "opts": [
+            "231",
+            "249",
+            "243",
+            "261"
+          ],
+          "opts_hi": [
+            "231",
+            "249",
+            "243",
+            "261"
+          ],
+          "ans": 1,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "The difference between the compound interest and the simple interest on a certain sum at 10% per annum for 2 years is ₹150. What is the sum?",
+          "q_hi": "किसी राशि पर 10% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ₹150 है। राशि क्या है?",
+          "opts": [
+            "₹12,000",
+            "₹16,000",
+            "₹15,000",
+            "₹18,000"
+          ],
+          "opts_hi": [
+            "₹12,000",
+            "₹16,000",
+            "₹15,000",
+            "₹18,000"
+          ],
+          "ans": 2,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "A vessel contains 60 litres of a milk-water mixture in the ratio 2 : 1. How much water must be added to the mixture to make the ratio of milk to water 1 : 1?",
+          "q_hi": "एक बर्तन में दूध और पानी का 60 लीटर मिश्रण 2 : 1 के अनुपात में है। दूध और पानी का अनुपात 1 : 1 करने के लिए मिश्रण में कितना पानी मिलाना होगा?",
+          "opts": [
+            "20 litres",
+            "10 litres",
+            "30 litres",
+            "15 litres"
+          ],
+          "opts_hi": [
+            "20 लीटर",
+            "10 लीटर",
+            "30 लीटर",
+            "15 लीटर"
+          ],
           "ans": 0,
-          "subject": "General Awareness"
+          "subject": "Quantitative Aptitude"
         },
         {
-          "q": "What is the full form of FD?",
-          "q_hi": "FD का पूर्ण रूप क्या है?",
-          "opts": ["Fixed Deposit", "Flexible Deposit", "Financial Deposit", "None"],
-          "opts_hi": ["Fixed Deposit", "Flexible Deposit", "Financial Deposit", "None"],
-          "ans": 0,
-          "subject": "General Awareness"
+          "q": "The average of five numbers is 27. If one of the numbers is removed, the average of the remaining numbers becomes 25. What is the number that was removed?",
+          "q_hi": "पाँच संख्याओं का औसत 27 है। यदि उनमें से एक संख्या हटा दी जाए, तो शेष संख्याओं का औसत 25 हो जाता है। हटाई गई संख्या कौन-सी है?",
+          "opts": [
+            "30",
+            "33",
+            "37",
+            "35"
+          ],
+          "opts_hi": [
+            "30",
+            "33",
+            "37",
+            "35"
+          ],
+          "ans": 3,
+          "subject": "Quantitative Aptitude"
         },
         {
-          "q": "Which is the first fully digital bank in India?",
-          "q_hi": "भारत का पहला पूर्णतः डिजिटल बैंक कौन सा है?",
-          "opts": ["Paytm Payments Bank", "India Post Payments Bank", "NSDL Payments Bank", "Airtel Payments Bank"],
-          "opts_hi": ["पेटीएम पेमेंट्स बैंक", "इंडिया पोस्ट पेमेंट्स बैंक", "NSDL पेमेंट्स बैंक", "एयरटेल पेमेंट्स बैंक"],
-          "ans": 0,
-          "subject": "General Awareness"
+          "q": "A's salary is 25% more than B's salary. By what percent is B's salary less than A's salary?",
+          "q_hi": "A का वेतन B के वेतन से 25% अधिक है। B का वेतन A के वेतन से कितने प्रतिशत कम है?",
+          "opts": [
+            "15%",
+            "20%",
+            "25%",
+            "16%"
+          ],
+          "opts_hi": [
+            "15%",
+            "20%",
+            "25%",
+            "16%"
+          ],
+          "ans": 1,
+          "subject": "Quantitative Aptitude"
         },
         {
-          "q": "Select the option that is related to the third term in the same way as the second term is related to the first term. Earth : Planet :: Sun : ?",
-          "q_hi": "उस विकल्प का चयन करें जो तीसरे पद से उसी प्रकार संबंधित है जैसे दूसरा पद पहले पद से संबंधित है। Earth : Planet :: Sun : ?",
-          "opts": ["Star", "Galaxy", "Moon", "Satellite"],
-          "opts_hi": ["तारा", "आकाशगंगा", "चंद्रमा", "उपग्रह"],
+          "q": "In a college of 1,200 students, 40% are girls. If 25% of the boys and 30% of the girls play sports, how many students in total play sports?",
+          "q_hi": "1,200 विद्यार्थियों वाले एक कॉलेज में 40% लड़कियाँ हैं। यदि 25% लड़के और 30% लड़कियाँ खेलों में भाग लेते हैं, तो कुल कितने विद्यार्थी खेलों में भाग लेते हैं?",
+          "opts": [
+            "336",
+            "300",
+            "312",
+            "324"
+          ],
+          "opts_hi": [
+            "336",
+            "300",
+            "312",
+            "324"
+          ],
+          "ans": 3,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "Six persons — J, K, L, M, N and O — live on six different floors of a building, numbered 1 to 6 (floor 1 is the lowest and floor 6 is the topmost), with one person on each floor. L lives on the topmost floor. K lives immediately above N. J lives on a floor above O but below M. Exactly two floors are between N and J. O lives on an odd-numbered floor.\n\nWho lives on floor number 3?",
+          "q_hi": "छह व्यक्ति — J, K, L, M, N और O — एक इमारत की छह अलग-अलग मंज़िलों पर रहते हैं, जिनकी संख्या 1 से 6 है (मंज़िल 1 सबसे नीचे और मंज़िल 6 सबसे ऊपर है), प्रत्येक मंज़िल पर एक व्यक्ति रहता है। L सबसे ऊपरी मंज़िल पर रहता है। K, N के ठीक ऊपर की मंज़िल पर रहता है। J, O से ऊपर लेकिन M से नीचे की मंज़िल पर रहता है। N और J के बीच ठीक दो मंज़िलें हैं। O विषम संख्या वाली मंज़िल पर रहता है।\n\nमंज़िल संख्या 3 पर कौन रहता है?",
+          "opts": [
+            "J",
+            "K",
+            "O",
+            "M"
+          ],
+          "opts_hi": [
+            "J",
+            "K",
+            "O",
+            "M"
+          ],
+          "ans": 2,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "Six persons — J, K, L, M, N and O — live on six different floors of a building, numbered 1 to 6 (floor 1 is the lowest and floor 6 is the topmost), with one person on each floor. L lives on the topmost floor. K lives immediately above N. J lives on a floor above O but below M. Exactly two floors are between N and J. O lives on an odd-numbered floor.\n\nHow many floors are there between K and M?",
+          "q_hi": "छह व्यक्ति — J, K, L, M, N और O — एक इमारत की छह अलग-अलग मंज़िलों पर रहते हैं, जिनकी संख्या 1 से 6 है (मंज़िल 1 सबसे नीचे और मंज़िल 6 सबसे ऊपर है), प्रत्येक मंज़िल पर एक व्यक्ति रहता है। L सबसे ऊपरी मंज़िल पर रहता है। K, N के ठीक ऊपर की मंज़िल पर रहता है। J, O से ऊपर लेकिन M से नीचे की मंज़िल पर रहता है। N और J के बीच ठीक दो मंज़िलें हैं। O विषम संख्या वाली मंज़िल पर रहता है।\n\nK और M के बीच कितनी मंज़िलें हैं?",
+          "opts": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "opts_hi": [
+            "एक",
+            "दो",
+            "तीन",
+            "चार"
+          ],
+          "ans": 1,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "Six persons — J, K, L, M, N and O — live on six different floors of a building, numbered 1 to 6 (floor 1 is the lowest and floor 6 is the topmost), with one person on each floor. L lives on the topmost floor. K lives immediately above N. J lives on a floor above O but below M. Exactly two floors are between N and J. O lives on an odd-numbered floor.\n\nWho lives immediately above J?",
+          "q_hi": "छह व्यक्ति — J, K, L, M, N और O — एक इमारत की छह अलग-अलग मंज़िलों पर रहते हैं, जिनकी संख्या 1 से 6 है (मंज़िल 1 सबसे नीचे और मंज़िल 6 सबसे ऊपर है), प्रत्येक मंज़िल पर एक व्यक्ति रहता है। L सबसे ऊपरी मंज़िल पर रहता है। K, N के ठीक ऊपर की मंज़िल पर रहता है। J, O से ऊपर लेकिन M से नीचे की मंज़िल पर रहता है। N और J के बीच ठीक दो मंज़िलें हैं। O विषम संख्या वाली मंज़िल पर रहता है।\n\nJ के ठीक ऊपर की मंज़िल पर कौन रहता है?",
+          "opts": [
+            "K",
+            "L",
+            "M",
+            "O"
+          ],
+          "opts_hi": [
+            "K",
+            "L",
+            "M",
+            "O"
+          ],
+          "ans": 2,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "In the question, assuming the given statements to be true, decide which of the conclusions logically follow(s).\n\nStatements: All pens are pencils. Some pencils are erasers.\nConclusions:\nI. Some pens are erasers.\nII. No pen is an eraser.",
+          "q_hi": "प्रश्न में दिए गए कथनों को सत्य मानते हुए, तय करें कि कौन-सा/से निष्कर्ष तर्कसंगत रूप से अनुसरण करता/करते है/हैं।\n\nकथन: सभी पेन पेंसिल हैं। कुछ पेंसिल रबर हैं।\nनिष्कर्ष:\nI. कुछ पेन रबर हैं।\nII. कोई पेन रबर नहीं है।",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "या तो निष्कर्ष I या II अनुसरण करता है",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
+          "ans": 2,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "In the question, assuming the given statements to be true, decide which of the conclusions logically follow(s).\n\nStatements: Some trains are buses. No bus is a car. All cars are vans.\nConclusions:\nI. Some trains are not cars.\nII. Some vans are not buses.",
+          "q_hi": "प्रश्न में दिए गए कथनों को सत्य मानते हुए, तय करें कि कौन-सा/से निष्कर्ष तर्कसंगत रूप से अनुसरण करता/करते है/हैं।\n\nकथन: कुछ रेलगाड़ियाँ बसें हैं। कोई बस कार नहीं है। सभी कारें वैन हैं।\nनिष्कर्ष:\nI. कुछ रेलगाड़ियाँ कारें नहीं हैं।\nII. कुछ वैन बसें नहीं हैं।",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
+          "ans": 2,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "Ankit starts from point X and walks 7 m towards the east. He turns left and walks 5 m, turns left again and walks 7 m, and then turns right and walks 3 m. How far is he from point X, and in which direction?",
+          "q_hi": "अंकित बिंदु X से पूर्व दिशा में 7 m चलता है। वह बाएँ मुड़कर 5 m चलता है, फिर दोबारा बाएँ मुड़कर 7 m चलता है और उसके बाद दाएँ मुड़कर 3 m चलता है। वह बिंदु X से कितनी दूर और किस दिशा में है?",
+          "opts": [
+            "8 m, North",
+            "8 m, North-West",
+            "2 m, North",
+            "12 m, North"
+          ],
+          "opts_hi": [
+            "8 m, उत्तर",
+            "8 m, उत्तर-पश्चिम",
+            "2 m, उत्तर",
+            "12 m, उत्तर"
+          ],
           "ans": 0,
           "subject": "Reasoning Ability"
         },
         {
-          "q": "What is the full form of CGL?",
-          "q_hi": "CGL का पूर्ण रूप क्या है?",
-          "opts": ["Combined Graduate Level", "Central Graduate Level", "Combined General Level", "Central General Level"],
-          "opts_hi": ["Combined Graduate Level", "Central Graduate Level", "Combined General Level", "Central General Level"],
-          "ans": 0,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Who appoints the Chief Justice of India?",
-          "q_hi": "भारत के मुख्य न्यायाधीश की नियुक्ति कौन करता है?",
-          "opts": ["Prime Minister", "President", "Parliament", "Supreme Court Judges"],
-          "opts_hi": ["प्रधानमंत्री", "राष्ट्रपति", "संसद", "सर्वोच्च न्यायालय के न्यायाधीश"],
-          "ans": 1,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "What is the SI unit of pressure?",
-          "q_hi": "दबाव की SI इकाई क्या है?",
-          "opts": ["Newton", "Pascal", "Joule", "Watt"],
-          "opts_hi": ["न्यूटन", "पास्कल", "जूल", "वाट"],
-          "ans": 1,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Which article of Indian Constitution deals with Right to Equality?",
-          "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद समानता के अधिकार से संबंधित है?",
-          "opts": ["Article 12", "Article 14", "Article 19", "Article 21"],
-          "opts_hi": ["अनुच्छेद 12", "अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 21"],
-          "ans": 1,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "The Quit India Movement was launched in which year?",
-          "q_hi": "भारत छोड़ो आंदोलन किस वर्ष शुरू हुआ था?",
-          "opts": ["1940", "1941", "1942", "1943"],
-          "opts_hi": ["1940", "1941", "1942", "1943"],
+          "q": "Consider the number 6 3 9 5 2 7 4. If all the digits are arranged in ascending order from left to right, how many digits will remain at the same position as in the original number?",
+          "q_hi": "संख्या 6 3 9 5 2 7 4 पर विचार करें। यदि सभी अंकों को बाएँ से दाएँ आरोही क्रम में व्यवस्थित किया जाए, तो कितने अंक मूल संख्या की अपेक्षा अपने स्थान पर अपरिवर्तित रहेंगे?",
+          "opts": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "opts_hi": [
+            "एक",
+            "दो",
+            "तीन",
+            "चार"
+          ],
           "ans": 2,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Simplify: 12 + 8 ÷ 2 × 3",
-          "q_hi": "सरल करें: 12 + 8 ÷ 2 × 3",
-          "opts": ["18", "24", "30", "36"],
-          "opts_hi": ["18", "24", "30", "36"],
-          "ans": 1,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "A train travels 240 km in 4 hours. What is its speed in m/s?",
-          "q_hi": "एक ट्रेन 4 घंटे में 240 किमी की दूरी तय करती है। m/s में इसकी गति क्या है?",
-          "opts": ["16.67 m/s", "20 m/s", "60 m/s", "72 m/s"],
-          "opts_hi": ["16.67 m/s", "20 m/s", "60 m/s", "72 m/s"],
-          "ans": 0,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "Find the value of x: 2x + 3 = 4x - 7",
-          "q_hi": "x का मान ज्ञात करें: 2x + 3 = 4x - 7",
-          "opts": ["4", "5", "6", "7"],
-          "opts_hi": ["4", "5", "6", "7"],
-          "ans": 1,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "What is the area of a circle with radius 7 cm? (Take π = 22/7)",
-          "q_hi": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल क्या है? (π = 22/7 लें)",
-          "opts": ["144 cm²", "154 cm²", "164 cm²", "174 cm²"],
-          "opts_hi": ["144 सेमी²", "154 सेमी²", "164 सेमी²", "174 सेमी²"],
-          "ans": 1,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "A sum of money doubles in 5 years at simple interest. What is the rate of interest?",
-          "q_hi": "एक धनराशि साधारण ब्याज पर 5 वर्षों में दोगुनी हो जाती है। ब्याज की दर क्या है?",
-          "opts": ["10%", "15%", "20%", "25%"],
-          "opts_hi": ["10%", "15%", "20%", "25%"],
-          "ans": 2,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "The perimeter of a rectangle is 40 cm. If its length is 12 cm, find its breadth.",
-          "q_hi": "एक आयत का परिमाप 40 सेमी है। यदि इसकी लंबाई 12 सेमी है, तो इसकी चौड़ाई ज्ञात करें।",
-          "opts": ["6 cm", "8 cm", "10 cm", "12 cm"],
-          "opts_hi": ["6 सेमी", "8 सेमी", "10 सेमी", "12 सेमी"],
-          "ans": 1,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "Find the value of 2³ × 3².",
-          "q_hi": "2³ × 3² का मान ज्ञात करें।",
-          "opts": ["36", "48", "72", "108"],
-          "opts_hi": ["36", "48", "72", "108"],
-          "ans": 2,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "What is the value of (1 + tan²θ)?",
-          "q_hi": "(1 + tan²θ) का मान क्या है?",
-          "opts": ["sec²θ", "cosec²θ", "cot²θ", "sin²θ"],
-          "opts_hi": ["sec²θ", "cosec²θ", "cot²θ", "sin²θ"],
-          "ans": 0,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "What is the mean of 2, 4, 6, 8, 10?",
-          "q_hi": "2, 4, 6, 8, 10 का माध्य क्या है?",
-          "opts": ["4", "5", "6", "7"],
-          "opts_hi": ["4", "5", "6", "7"],
-          "ans": 2,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "A man buys a watch for ₹500 and sells it at a profit of 20%. What is the selling price?",
-          "q_hi": "एक व्यक्ति ₹500 में एक घड़ी खरीदता है और उसे 20% लाभ पर बेचता है। विक्रय मूल्य क्या है?",
-          "opts": ["₹550", "₹600", "₹650", "₹700"],
-          "opts_hi": ["₹550", "₹600", "₹650", "₹700"],
-          "ans": 1,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "Find the value of log₂ 32.",
-          "q_hi": "log₂ 32 का मान ज्ञात करें।",
-          "opts": ["3", "4", "5", "6"],
-          "opts_hi": ["3", "4", "5", "6"],
-          "ans": 2,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "Which article abolishes untouchability?",
-          "q_hi": "किस अनुच्छेद ने अस्पृश्यता को समाप्त किया?",
-          "opts": ["Article 14", "Article 15", "Article 16", "Article 17"],
-          "opts_hi": ["अनुच्छेद 14", "अनुच्छेद 15", "अनुच्छेद 16", "अनुच्छेद 17"],
-          "ans": 3,
-          "subject": "General Awareness"
+          "subject": "Reasoning Ability"
         }
       ]
     },
@@ -626,217 +1384,459 @@
       "id": "sbi_po_4",
       "title": "SBI PO Full Mock Test 4 (Prelims Pattern)",
       "duration": 60,
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "correctMarks": 1,
       "negativeMarks": 0.25,
       "questions": [
         {
-          "q": "Right to Freedom is guaranteed under which group of Articles?",
-          "q_hi": "स्वतंत्रता का अधिकार किस अनुच्छेद समूह के तहत सुनिश्चित किया गया है?",
-          "opts": ["Article 14-18", "Article 19-22", "Article 23-24", "Article 25-28"],
-          "opts_hi": ["अनुच्छेद 14-18", "अनुच्छेद 19-22", "अनुच्छेद 23-24", "अनुच्छेद 25-28"],
+          "q": "Read the passage and answer the question.\n\nElectric vehicles are often described as the future of transport, yet their adoption in India remains modest. High upfront costs and limited charging stations discourage many buyers. Government incentives have helped, but experts say that a reliable charging network is the real key to wider acceptance.\n\nAccording to experts, what is the real key to wider acceptance of electric vehicles?",
+          "q_hi": "अनुच्छेद पढ़ें और प्रश्न का उत्तर दें।\n\nइलेक्ट्रिक वाहनों को अक्सर परिवहन का भविष्य बताया जाता है, फिर भी भारत में उनका अपनाया जाना अभी सीमित है। ऊँची प्रारंभिक लागत और कम चार्जिंग स्टेशन कई खरीदारों को हतोत्साहित करते हैं। सरकारी प्रोत्साहनों ने मदद की है, परंतु विशेषज्ञों का कहना है कि व्यापक स्वीकार्यता की असली कुंजी एक भरोसेमंद चार्जिंग नेटवर्क है।\n\nविशेषज्ञों के अनुसार, इलेक्ट्रिक वाहनों की व्यापक स्वीकार्यता की असली कुंजी क्या है?",
+          "opts": [
+            "Bigger vehicles",
+            "A reliable charging network",
+            "Higher government incentives",
+            "Lower fuel prices"
+          ],
+          "opts_hi": [
+            "बड़े वाहन",
+            "एक भरोसेमंद चार्जिंग नेटवर्क",
+            "अधिक सरकारी प्रोत्साहन",
+            "ईंधन की कम कीमतें"
+          ],
           "ans": 1,
-          "subject": "General Awareness"
+          "subject": "English Language"
         },
         {
-          "q": "The Right to Life and Personal Liberty is guaranteed under which Article?",
-          "q_hi": "जीवन और व्यक्तिगत स्वतंत्रता का अधिकार किस अनुच्छेद के तहत सुनिश्चित किया गया है?",
-          "opts": ["Article 19", "Article 20", "Article 21", "Article 22"],
-          "opts_hi": ["अनुच्छेद 19", "अनुच्छेद 20", "अनुच्छेद 21", "अनुच्छेद 22"],
-          "ans": 2,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Which Fundamental Right was described by Dr. B.R. Ambedkar as the 'heart and soul' of the Constitution?",
-          "q_hi": "डॉ. बी.आर. आंबेडकर द्वारा संविधान का 'हृदय और आत्मा' किस मौलिक अधिकार को कहा गया था?",
-          "opts": ["Right to Equality", "Right against Exploitation", "Right to Constitutional Remedies", "Right to Freedom of Religion"],
-          "opts_hi": ["समानता का अधिकार", "शोषण के विरुद्ध अधिकार", "संवैधानिक उपचार का अधिकार", "धर्म की स्वतंत्रता का अधिकार"],
-          "ans": 2,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Who was the first Governor-General of India?",
-          "q_hi": "भारत के पहले गवर्नर-जनरल कौन थे?",
-          "opts": ["Warren Hastings", "Lord Cornwallis", "Lord Wellesley", "William Bentinck"],
-          "opts_hi": ["वारेन हेस्टिंग्स", "लॉर्ड कॉर्नवालिस", "लॉर्ड वेलेस्ली", "विलियम बेंटिक"],
-          "ans": 0,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Who is called the 'Iron Man of India'?",
-          "q_hi": "'भारत का लौह पुरुष' किसे कहा जाता है?",
-          "opts": ["Jawaharlal Nehru", "Mahatma Gandhi", "Sardar Vallabhbhai Patel", "Subhas Chandra Bose"],
-          "opts_hi": ["जवाहरलाल नेहरू", "महात्मा गांधी", "सरदार वल्लभभाई पटेल", "सुभाष चंद्र बोस"],
-          "ans": 2,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "The concept of 'Judicial Review' in the Indian Constitution is borrowed from which country?",
-          "q_hi": "भारतीय संविधान में 'न्यायिक समीक्षा' की अवधारणा किस देश से ली गई है?",
-          "opts": ["United Kingdom", "United States of America", "Canada", "Australia"],
-          "opts_hi": ["यूनाइटेड किंगडम", "संयुक्त राज्य अमेरिका", "कनाडा", "ऑस्ट्रेलिया"],
-          "ans": 1,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Which river is known as the 'Sorrow of Bengal'?",
-          "q_hi": "किस नदी को 'बंगाल का शोक' कहा जाता है?",
-          "opts": ["Ganga", "Damodar", "Brahmaputra", "Mahanadi"],
-          "opts_hi": ["गंगा", "दामोदर", "ब्रह्मपुत्र", "महानदी"],
-          "ans": 1,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Which committee recommended the establishment of NABARD?",
-          "q_hi": "NABARD की स्थापना की सिफारिश किस समिति ने की थी?",
-          "opts": ["Narasimham Committee", "Rangarajan Committee", "Shivraman Committee", "Gadgil Committee"],
-          "opts_hi": ["नरसिम्हम समिति", "रंगराजन समिति", "शिवरमन समिति", "गाडगिल समिति"],
-          "ans": 2,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "What is the capital of France?",
-          "q_hi": "फ्रांस की राजधानी क्या है?",
-          "opts": ["London", "Paris", "Berlin", "Madrid"],
-          "opts_hi": ["लंदन", "पेरिस", "बर्लिन", "मैड्रिड"],
-          "ans": 1,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "The largest ocean in the world is:",
-          "q_hi": "विश्व का सबसे बड़ा महासागर कौन सा है?",
-          "opts": ["Atlantic", "Indian", "Arctic", "Pacific"],
-          "opts_hi": ["अटलांटिक", "हिंद", "आर्कटिक", "प्रशांत"],
+          "q": "Read the passage and answer the question.\n\nElectric vehicles are often described as the future of transport, yet their adoption in India remains modest. High upfront costs and limited charging stations discourage many buyers. Government incentives have helped, but experts say that a reliable charging network is the real key to wider acceptance.\n\nWhich of the following words is closest in meaning to 'modest' as used in the passage?",
+          "q_hi": "अनुच्छेद पढ़ें और प्रश्न का उत्तर दें।\n\nइलेक्ट्रिक वाहनों को अक्सर परिवहन का भविष्य बताया जाता है, फिर भी भारत में उनका अपनाया जाना अभी सीमित है। ऊँची प्रारंभिक लागत और कम चार्जिंग स्टेशन कई खरीदारों को हतोत्साहित करते हैं। सरकारी प्रोत्साहनों ने मदद की है, परंतु विशेषज्ञों का कहना है कि व्यापक स्वीकार्यता की असली कुंजी एक भरोसेमंद चार्जिंग नेटवर्क है।\n\nअनुच्छेद में प्रयुक्त 'modest' शब्द का निकटतम अर्थ कौन-सा है?",
+          "opts": [
+            "Shy",
+            "Decent",
+            "Humble",
+            "Limited"
+          ],
+          "opts_hi": [
+            "शर्मीला",
+            "शालीन",
+            "विनम्र",
+            "सीमित"
+          ],
           "ans": 3,
-          "subject": "General Awareness"
+          "subject": "English Language"
         },
         {
-          "q": "Who wrote the national anthem of India?",
-          "q_hi": "भारत का राष्ट्रगान किसने लिखा?",
-          "opts": ["Rabindranath Tagore", "Bankim Chandra", "Subhash Chandra Bose", "Mahatma Gandhi"],
-          "opts_hi": ["रवीन्द्रनाथ टैगोर", "बंकिम चंद्र", "सुभाष चंद्र बोस", "महात्मा गांधी"],
+          "q": "Identify the part of the sentence that contains a grammatical error.\n\nThe number of applicants for the post have increased significantly this year.",
+          "q_hi": "वाक्य के उस भाग की पहचान करें जिसमें व्याकरण संबंधी त्रुटि है।\n\nThe number of applicants for the post have increased significantly this year.",
+          "opts": [
+            "have increased",
+            "significantly this year",
+            "The number of applicants",
+            "for the post"
+          ],
+          "opts_hi": [
+            "have increased",
+            "significantly this year",
+            "The number of applicants",
+            "for the post"
+          ],
           "ans": 0,
-          "subject": "General Awareness"
+          "subject": "English Language"
         },
         {
-          "q": "Which of the following is NOT a type of computer memory?",
-          "q_hi": "निम्नलिखित में से कौन सा कंप्यूटर मेमोरी का प्रकार नहीं है?",
-          "opts": ["RAM", "ROM", "CPU", "Cache"],
-          "opts_hi": ["RAM", "ROM", "CPU", "Cache"],
-          "ans": 2,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "What is the chemical symbol of Gold?",
-          "q_hi": "सोने का रासायनिक प्रतीक क्या है?",
-          "opts": ["Ag", "Au", "Fe", "Cu"],
-          "opts_hi": ["Ag", "Au", "Fe", "Cu"],
-          "ans": 1,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "Which planet is nearest to the Sun?",
-          "q_hi": "सूर्य के सबसे निकट ग्रह कौन सा है?",
-          "opts": ["Venus", "Earth", "Mercury", "Mars"],
-          "opts_hi": ["शुक्र", "पृथ्वी", "बुध", "मंगल"],
-          "ans": 2,
-          "subject": "General Awareness"
-        },
-        {
-          "q": "What is the full form of CPU?",
-          "q_hi": "CPU का पूर्ण रूप क्या है?",
-          "opts": ["Central Processing Unit", "Computer Processing Unit", "Central Program Unit", "Computer Program Unit"],
-          "opts_hi": ["सेंट्रल प्रोसेसिंग यूनिट", "कंप्यूटर प्रोसेसिंग यूनिट", "सेंट्रल प्रोग्राम यूनिट", "कंप्यूटर प्रोग्राम यूनिट"],
+          "q": "Identify the part of the sentence that contains a grammatical error.\n\nI look forward to meet you at the conference next week.",
+          "q_hi": "वाक्य के उस भाग की पहचान करें जिसमें व्याकरण संबंधी त्रुटि है।\n\nI look forward to meet you at the conference next week.",
+          "opts": [
+            "I look forward to",
+            "meet you",
+            "at the conference",
+            "next week"
+          ],
+          "opts_hi": [
+            "I look forward to",
+            "meet you",
+            "at the conference",
+            "next week"
+          ],
           "ans": 0,
-          "subject": "General Awareness"
+          "subject": "English Language"
         },
         {
-          "q": "What is the capital of Australia?",
-          "q_hi": "ऑस्ट्रेलिया की राजधानी क्या है?",
-          "opts": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
-          "opts_hi": ["सिडनी", "मेलबर्न", "कैनबरा", "ब्रिस्बेन"],
+          "q": "Choose the pair of words that best fills the blanks in the same order to make the sentence meaningful.\n\nBanks are ______ digital tools to ______ the time taken for loan approvals.",
+          "q_hi": "शब्दों के उस युग्म का चयन करें जो रिक्त स्थानों को उसी क्रम में भरकर वाक्य को सार्थक बनाए।\n\nBanks are ______ digital tools to ______ the time taken for loan approvals.",
+          "opts": [
+            "ignoring, increase",
+            "avoiding, reduce",
+            "adopting, prolong",
+            "adopting, reduce"
+          ],
+          "opts_hi": [
+            "ignoring, increase",
+            "avoiding, reduce",
+            "adopting, prolong",
+            "adopting, reduce"
+          ],
+          "ans": 3,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the word that best fills the blank.\n\nDue to a poor harvest, the prices of vegetables have ______ sharply.",
+          "q_hi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें।\n\nDue to a poor harvest, the prices of vegetables have ______ sharply.",
+          "opts": [
+            "soared",
+            "stabilised",
+            "plunged",
+            "stagnated"
+          ],
+          "opts_hi": [
+            "आसमान छू गईं/तेज़ी से बढ़ीं",
+            "स्थिर हो गईं",
+            "गिर गईं",
+            "स्थिर रहीं"
+          ],
+          "ans": 0,
+          "subject": "English Language"
+        },
+        {
+          "q": "Rearrange the following sentences (A), (B), (C) and (D) into a meaningful paragraph and choose the correct order.\n\n(A) For years, the village had no access to a proper road.\n(B) The new highway has changed that completely.\n(C) Farmers can now carry their produce to the city market in less than an hour.\n(D) Children, too, can reach the nearest school without a long walk.",
+          "q_hi": "निम्नलिखित वाक्यों (A), (B), (C) और (D) को पुनर्व्यवस्थित करके एक सार्थक अनुच्छेद बनाएँ और सही क्रम चुनें।\n\n(A) वर्षों तक गाँव में कोई उचित सड़क नहीं थी।\n(B) नए राजमार्ग ने इसे पूरी तरह बदल दिया है।\n(C) किसान अब अपनी उपज एक घंटे से भी कम समय में शहर के बाज़ार तक ले जा सकते हैं।\n(D) बच्चे भी अब बिना लंबी पैदल यात्रा के निकटतम विद्यालय पहुँच सकते हैं।",
+          "opts": [
+            "ACBD",
+            "ABDC",
+            "ABCD",
+            "BACD"
+          ],
+          "opts_hi": [
+            "ACBD",
+            "ABDC",
+            "ABCD",
+            "BACD"
+          ],
           "ans": 2,
-          "subject": "General Awareness"
+          "subject": "English Language"
         },
         {
-          "q": "Which gas is used in fire extinguishers?",
-          "q_hi": "अग्निशामक यंत्रों में कौन सी गैस का उपयोग किया जाता है?",
-          "opts": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
-          "opts_hi": ["ऑक्सीजन", "कार्बन डाइऑक्साइड", "नाइट्रोजन", "हाइड्रोजन"],
+          "q": "Choose the word that is most SIMILAR in meaning to the word 'PRUDENT'.",
+          "q_hi": "'PRUDENT' शब्द का समानार्थी शब्द चुनें।",
+          "opts": [
+            "Careless",
+            "Hasty",
+            "Reckless",
+            "Cautious"
+          ],
+          "opts_hi": [
+            "असावधान",
+            "उतावला",
+            "लापरवाह",
+            "सतर्क/विवेकी"
+          ],
+          "ans": 3,
+          "subject": "English Language"
+        },
+        {
+          "q": "Choose the option that best replaces the phrase given in bold to make the sentence grammatically correct: **I have been knowing him** since childhood.",
+          "q_hi": "मोटे अक्षरों में दिए गए वाक्यांश के स्थान पर सर्वश्रेष्ठ विकल्प चुनें ताकि वाक्य व्याकरण की दृष्टि से सही हो: **I have been knowing him** since childhood.",
+          "opts": [
+            "I had been known him",
+            "I have known him",
+            "I know him since",
+            "I am knowing him"
+          ],
+          "opts_hi": [
+            "I had been known him",
+            "I have known him",
+            "I know him since",
+            "I am knowing him"
+          ],
           "ans": 1,
-          "subject": "General Awareness"
+          "subject": "English Language"
         },
         {
-          "q": "The currency of Japan is:",
-          "q_hi": "जापान की मुद्रा है:",
-          "opts": ["Yuan", "Won", "Yen", "Ringgit"],
-          "opts_hi": ["युआन", "वोन", "येन", "रिंगित"],
-          "ans": 2,
-          "subject": "General Awareness"
+          "q": "Choose the correct meaning of the idiom 'To beat around the bush'.",
+          "q_hi": "मुहावरे 'To beat around the bush' का सही अर्थ चुनें।",
+          "opts": [
+            "To speak loudly",
+            "To avoid coming to the point",
+            "To search a garden",
+            "To hit someone"
+          ],
+          "opts_hi": [
+            "ज़ोर से बोलना",
+            "मुद्दे पर आने से बचना",
+            "बगीचे में खोजना",
+            "किसी को मारना"
+          ],
+          "ans": 1,
+          "subject": "English Language"
         },
         {
-          "q": "What is the square root of 144?",
-          "q_hi": "144 का वर्गमूल क्या है?",
-          "opts": ["10", "11", "12", "13"],
-          "opts_hi": ["10", "11", "12", "13"],
+          "q": "What approximate value should come in place of the question mark (?) in the following question? (You are not expected to calculate the exact value.)\n\n25.01% of 799.9 + 11.98 × 8.02 − 49.97 = ?",
+          "q_hi": "निम्नलिखित प्रश्न में प्रश्नचिह्न (?) के स्थान पर लगभग क्या मान आना चाहिए? (आपसे सटीक मान निकालने की अपेक्षा नहीं है।)\n\n799.9 का 25.01% + 11.98 × 8.02 − 49.97 = ?",
+          "opts": [
+            "236",
+            "246",
+            "256",
+            "226"
+          ],
+          "opts_hi": [
+            "236",
+            "246",
+            "256",
+            "226"
+          ],
+          "ans": 1,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "The sum of two numbers is 25 and the sum of their squares is 313. What is the product of the two numbers?",
+          "q_hi": "दो संख्याओं का योग 25 है और उनके वर्गों का योग 313 है। दोनों संख्याओं का गुणनफल क्या है?",
+          "opts": [
+            "150",
+            "144",
+            "156",
+            "162"
+          ],
+          "opts_hi": [
+            "150",
+            "144",
+            "156",
+            "162"
+          ],
           "ans": 2,
           "subject": "Quantitative Aptitude"
         },
         {
-          "q": "If x = 5, find the value of 2x + 3.",
-          "q_hi": "यदि x = 5 है, तो 2x + 3 का मान ज्ञात करें।",
-          "opts": ["10", "11", "12", "13"],
-          "opts_hi": ["10", "11", "12", "13"],
+          "q": "A trader sells two articles at ₹1,200 each. On one he gains 20% and on the other he loses 20%. What is his overall gain or loss percentage?",
+          "q_hi": "एक व्यापारी दो वस्तुएँ ₹1,200 प्रति वस्तु की दर से बेचता है। एक पर उसे 20% लाभ और दूसरी पर 20% हानि होती है। उसका कुल लाभ या हानि प्रतिशत क्या है?",
+          "opts": [
+            "4% loss",
+            "2% loss",
+            "No gain, no loss",
+            "4% gain"
+          ],
+          "opts_hi": [
+            "4% हानि",
+            "2% हानि",
+            "न लाभ, न हानि",
+            "4% लाभ"
+          ],
+          "ans": 0,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "A sum of money becomes three times itself in 8 years at simple interest. In how many years will it become five times itself at the same rate?",
+          "q_hi": "साधारण ब्याज पर कोई धनराशि 8 वर्षों में स्वयं की तीन गुनी हो जाती है। उसी दर से वह कितने वर्षों में स्वयं की पाँच गुनी हो जाएगी?",
+          "opts": [
+            "20 years",
+            "16 years",
+            "12 years",
+            "14 years"
+          ],
+          "opts_hi": [
+            "20 वर्ष",
+            "16 वर्ष",
+            "12 वर्ष",
+            "14 वर्ष"
+          ],
+          "ans": 1,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "A car covers the first 60 km of its journey at 30 km/h and the next 60 km at 45 km/h. What is its average speed for the whole journey?",
+          "q_hi": "एक कार अपनी यात्रा के पहले 60 km 30 km/h की चाल से और अगले 60 km 45 km/h की चाल से तय करती है। पूरी यात्रा के लिए उसकी औसत चाल क्या है?",
+          "opts": [
+            "40 km/h",
+            "38 km/h",
+            "36 km/h",
+            "37.5 km/h"
+          ],
+          "opts_hi": [
+            "40 km/h",
+            "38 km/h",
+            "36 km/h",
+            "37.5 km/h"
+          ],
+          "ans": 2,
+          "subject": "Quantitative Aptitude"
+        },
+        {
+          "q": "Two fair dice are thrown simultaneously. What is the probability that the sum of the numbers on the top faces is 8?",
+          "q_hi": "दो निष्पक्ष पासे एक साथ फेंके जाते हैं। ऊपरी फलकों की संख्याओं का योग 8 होने की प्रायिकता क्या है?",
+          "opts": [
+            "1/6",
+            "7/36",
+            "1/9",
+            "5/36"
+          ],
+          "opts_hi": [
+            "1/6",
+            "7/36",
+            "1/9",
+            "5/36"
+          ],
           "ans": 3,
           "subject": "Quantitative Aptitude"
         },
         {
-          "q": "What is 25% of 200?",
-          "q_hi": "200 का 25% कितना है?",
-          "opts": ["25", "50", "75", "100"],
-          "opts_hi": ["25", "50", "75", "100"],
-          "ans": 1,
-          "subject": "Quantitative Aptitude"
-        },
-        {
-          "q": "If 3x + 5 = 20, find x.",
-          "q_hi": "यदि 3x + 5 = 20 है, तो x ज्ञात करें।",
-          "opts": ["3", "4", "5", "6"],
-          "opts_hi": ["3", "4", "5", "6"],
+          "q": "In a school, the ratio of boys to girls is 7 : 5 and the total number of students is 1,200. If 60% of the boys and 40% of the girls are scholarship holders, how many students hold scholarships?",
+          "q_hi": "एक विद्यालय में लड़कों और लड़कियों का अनुपात 7 : 5 है और कुल विद्यार्थियों की संख्या 1,200 है। यदि 60% लड़के और 40% लड़कियाँ छात्रवृत्ति धारक हैं, तो कितने विद्यार्थी छात्रवृत्ति धारक हैं?",
+          "opts": [
+            "600",
+            "640",
+            "620",
+            "580"
+          ],
+          "opts_hi": [
+            "600",
+            "640",
+            "620",
+            "580"
+          ],
           "ans": 2,
           "subject": "Quantitative Aptitude"
         },
         {
-          "q": "Synonym of 'Happy'?",
-          "q_hi": "'Happy' का पर्यायवाची शब्द?",
-          "opts": ["Sad", "Joyful", "Angry", "Tired"],
-          "opts_hi": ["उदास", "प्रसन्न", "क्रोधित", "थका"],
+          "q": "Six persons — U, V, W, X, Y and Z — visit a library on six different days of a week, from Monday to Saturday, one person per day. W visits on Monday. Y visits on the day immediately before X. Exactly two persons visit between X and U (X visits before U). V visits after Z but not on Saturday.\n\nWho visits the library on Tuesday?",
+          "q_hi": "छह व्यक्ति — U, V, W, X, Y और Z — एक सप्ताह के छह अलग-अलग दिनों, सोमवार से शनिवार तक, एक पुस्तकालय जाते हैं, प्रतिदिन एक व्यक्ति। W सोमवार को जाता है। Y, X के ठीक पहले वाले दिन जाता है। X और U के बीच ठीक दो व्यक्ति जाते हैं (X, U से पहले जाता है)। V, Z के बाद जाता है लेकिन शनिवार को नहीं।\n\nमंगलवार को पुस्तकालय कौन जाता है?",
+          "opts": [
+            "X",
+            "Y",
+            "Z",
+            "V"
+          ],
+          "opts_hi": [
+            "X",
+            "Y",
+            "Z",
+            "V"
+          ],
           "ans": 1,
-          "subject": "English Language"
+          "subject": "Reasoning Ability"
         },
         {
-          "q": "Antonym of 'Dark'?",
-          "q_hi": "'Dark' का विलोम शब्द?",
-          "opts": ["Light", "Black", "Night", "Dim"],
-          "opts_hi": ["प्रकाश", "काला", "रात", "मंद"],
+          "q": "Six persons — U, V, W, X, Y and Z — visit a library on six different days of a week, from Monday to Saturday, one person per day. W visits on Monday. Y visits on the day immediately before X. Exactly two persons visit between X and U (X visits before U). V visits after Z but not on Saturday.\n\nHow many persons visit the library between W and Z?",
+          "q_hi": "छह व्यक्ति — U, V, W, X, Y और Z — एक सप्ताह के छह अलग-अलग दिनों, सोमवार से शनिवार तक, एक पुस्तकालय जाते हैं, प्रतिदिन एक व्यक्ति। W सोमवार को जाता है। Y, X के ठीक पहले वाले दिन जाता है। X और U के बीच ठीक दो व्यक्ति जाते हैं (X, U से पहले जाता है)। V, Z के बाद जाता है लेकिन शनिवार को नहीं।\n\nW और Z के बीच कितने व्यक्ति पुस्तकालय जाते हैं?",
+          "opts": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "opts_hi": [
+            "एक",
+            "दो",
+            "तीन",
+            "चार"
+          ],
+          "ans": 1,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "Six persons — U, V, W, X, Y and Z — visit a library on six different days of a week, from Monday to Saturday, one person per day. W visits on Monday. Y visits on the day immediately before X. Exactly two persons visit between X and U (X visits before U). V visits after Z but not on Saturday.\n\nWho visits the library immediately after V?",
+          "q_hi": "छह व्यक्ति — U, V, W, X, Y और Z — एक सप्ताह के छह अलग-अलग दिनों, सोमवार से शनिवार तक, एक पुस्तकालय जाते हैं, प्रतिदिन एक व्यक्ति। W सोमवार को जाता है। Y, X के ठीक पहले वाले दिन जाता है। X और U के बीच ठीक दो व्यक्ति जाते हैं (X, U से पहले जाता है)। V, Z के बाद जाता है लेकिन शनिवार को नहीं।\n\nV के ठीक बाद पुस्तकालय कौन जाता है?",
+          "opts": [
+            "U",
+            "X",
+            "Z",
+            "Y"
+          ],
+          "opts_hi": [
+            "U",
+            "X",
+            "Z",
+            "Y"
+          ],
           "ans": 0,
-          "subject": "English Language"
+          "subject": "Reasoning Ability"
         },
         {
-          "q": "Fill in the blank: She is _______ than her sister.",
-          "q_hi": "रिक्त स्थान भरें: She is _______ than her sister.",
-          "opts": ["tall", "taller", "tallest", "more tall"],
-          "opts_hi": ["tall", "taller", "tallest", "more tall"],
-          "ans": 1,
-          "subject": "English Language"
+          "q": "In the question, assuming the given statements to be true, decide which of the conclusions logically follow(s).\n\nStatements: Only a few books are magazines. Some magazines are journals. All journals are papers.\nConclusions:\nI. Some magazines are papers.\nII. Some books are journals.",
+          "q_hi": "प्रश्न में दिए गए कथनों को सत्य मानते हुए, तय करें कि कौन-सा/से निष्कर्ष तर्कसंगत रूप से अनुसरण करता/करते है/हैं।\n\nकथन: केवल कुछ पुस्तकें पत्रिकाएँ हैं। कुछ पत्रिकाएँ जर्नल हैं। सभी जर्नल पेपर हैं।\nनिष्कर्ष:\nI. कुछ पत्रिकाएँ पेपर हैं।\nII. कुछ पुस्तकें जर्नल हैं।",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
+          "ans": 0,
+          "subject": "Reasoning Ability"
         },
         {
-          "q": "What is the meaning of 'Diligent'?",
-          "q_hi": "'Diligent' का अर्थ क्या है?",
-          "opts": ["Lazy", "Hardworking", "Slow", "Careless"],
-          "opts_hi": ["आलसी", "मेहनती", "धीमा", "लापरवाह"],
+          "q": "In the question, assuming the given statements to be true, decide which of the conclusions logically follow(s).\n\nStatements: Some pins are nails. No nail is a screw. Some screws are bolts.\nConclusions:\nI. Some pins are screws.\nII. Some pins are not screws.",
+          "q_hi": "प्रश्न में दिए गए कथनों को सत्य मानते हुए, तय करें कि कौन-सा/से निष्कर्ष तर्कसंगत रूप से अनुसरण करता/करते है/हैं।\n\nकथन: कुछ पिन कील हैं। कोई कील पेंच नहीं है। कुछ पेंच बोल्ट हैं।\nनिष्कर्ष:\nI. कुछ पिन पेंच हैं।\nII. कुछ पिन पेंच नहीं हैं।",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
           "ans": 1,
-          "subject": "English Language"
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "Rahul walks 15 m towards the west, turns right and walks 6 m, and then turns right again and walks 7 m. How far is he from his starting point, and in which direction?",
+          "q_hi": "राहुल पश्चिम दिशा में 15 m चलता है, दाएँ मुड़कर 6 m चलता है, और फिर दोबारा दाएँ मुड़कर 7 m चलता है। वह अपने प्रारंभिक बिंदु से कितनी दूर और किस दिशा में है?",
+          "opts": [
+            "10 m, North-West",
+            "12 m, North-West",
+            "8 m, West",
+            "10 m, North-East"
+          ],
+          "opts_hi": [
+            "10 m, उत्तर-पश्चिम",
+            "12 m, उत्तर-पश्चिम",
+            "8 m, पश्चिम",
+            "10 m, उत्तर-पूर्व"
+          ],
+          "ans": 0,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "Five persons A, B, C, D and E are of different heights. A is taller than B but shorter than C. D is taller than C. E is shorter than B. Who is the third tallest?",
+          "q_hi": "पाँच व्यक्ति A, B, C, D और E अलग-अलग ऊँचाई के हैं। A, B से लंबा है लेकिन C से छोटा है। D, C से लंबा है। E, B से छोटा है। तीसरा सबसे लंबा कौन है?",
+          "opts": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "opts_hi": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "ans": 0,
+          "subject": "Reasoning Ability"
+        },
+        {
+          "q": "How many pairs of letters are there in the word 'DECIMAL' such that each pair has as many letters between them in the word (in both forward and backward directions) as there are between them in the English alphabetical series?",
+          "q_hi": "शब्द 'DECIMAL' में अक्षरों के ऐसे कितने युग्म हैं जिनके बीच शब्द में (आगे और पीछे दोनों दिशाओं में) उतने ही अक्षर हैं जितने अंग्रेज़ी वर्णमाला क्रम में उनके बीच हैं?",
+          "opts": [
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "opts_hi": [
+            "दो",
+            "तीन",
+            "चार",
+            "कोई नहीं"
+          ],
+          "ans": 1,
+          "subject": "Reasoning Ability"
         }
       ]
     }
