@@ -287,28 +287,28 @@
             "id": "ibps_po_1",
             "title": "IBPS PO Full Mock Test 1 (Prelims Pattern)",
             "duration": 60,
-            "difficulty": "Medium",
+            "difficulty": "Hard",
             "questionCount": 25
           },
           {
             "id": "ibps_po_2",
             "title": "IBPS PO Full Mock Test 2 (Prelims Pattern)",
             "duration": 60,
-            "difficulty": "Medium",
+            "difficulty": "Hard",
             "questionCount": 25
           },
           {
             "id": "ibps_po_3",
             "title": "IBPS PO Full Mock Test 3 (Prelims Pattern)",
             "duration": 60,
-            "difficulty": "Medium",
+            "difficulty": "Hard",
             "questionCount": 25
           },
           {
             "id": "ibps_po_4",
             "title": "IBPS PO Full Mock Test 4 (Prelims Pattern)",
             "duration": 60,
-            "difficulty": "Medium",
+            "difficulty": "Hard",
             "questionCount": 25
           }
         ]
@@ -363,28 +363,28 @@
             "title": "RRB NTPC Full Mock Test 1 (CBT 1 Pattern)",
             "duration": 90,
             "difficulty": "Medium",
-            "questionCount": 25
+            "questionCount": 100
           },
           {
             "id": "rrb_ntpc_2",
             "title": "RRB NTPC Full Mock Test 2 (CBT 1 Pattern)",
             "duration": 90,
             "difficulty": "Medium",
-            "questionCount": 25
+            "questionCount": 100
           },
           {
             "id": "rrb_ntpc_3",
             "title": "RRB NTPC Full Mock Test 3 (CBT 1 Pattern)",
             "duration": 90,
-            "difficulty": "Hard",
-            "questionCount": 25
+            "difficulty": "Medium",
+            "questionCount": 100
           },
           {
             "id": "rrb_ntpc_4",
             "title": "RRB NTPC Full Mock Test 4 (CBT 1 Pattern)",
             "duration": 90,
-            "difficulty": "Hard",
-            "questionCount": 25
+            "difficulty": "Medium",
+            "questionCount": 100
           }
         ]
       },
