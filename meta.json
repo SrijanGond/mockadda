@@ -287,28 +287,28 @@
             "id": "ibps_po_1",
             "title": "IBPS PO Full Mock Test 1 (Prelims Pattern)",
             "duration": 60,
-            "difficulty": "Medium",
+            "difficulty": "Hard",
             "questionCount": 25
           },
           {
             "id": "ibps_po_2",
             "title": "IBPS PO Full Mock Test 2 (Prelims Pattern)",
             "duration": 60,
-            "difficulty": "Medium",
+            "difficulty": "Hard",
             "questionCount": 25
           },
           {
             "id": "ibps_po_3",
             "title": "IBPS PO Full Mock Test 3 (Prelims Pattern)",
             "duration": 60,
-            "difficulty": "Medium",
+            "difficulty": "Hard",
             "questionCount": 25
           },
           {
             "id": "ibps_po_4",
             "title": "IBPS PO Full Mock Test 4 (Prelims Pattern)",
             "duration": 60,
-            "difficulty": "Medium",
+            "difficulty": "Hard",
             "questionCount": 25
           }
         ]
@@ -449,16 +449,16 @@
           },
           {
             "id": "ctet_3",
-            "title": "CTET Full Mock Test 3 (Paper 2 – Maths & Science)",
+            "title": "CTET Full Mock Test 3 (Paper 2 Pattern)",
             "duration": 150,
-            "difficulty": "Medium",
+            "difficulty": "Hard",
             "questionCount": 25
           },
           {
             "id": "ctet_4",
-            "title": "CTET Full Mock Test 4 (Paper 2 – Social Studies)",
+            "title": "CTET Full Mock Test 4 (Paper 2 Pattern)",
             "duration": 150,
-            "difficulty": "Medium",
+            "difficulty": "Hard",
             "questionCount": 25
           }
         ]
@@ -470,30 +470,30 @@
           {
             "id": "kvs_1",
             "title": "KVS Full Mock Test 1 (Teacher Pattern)",
-            "duration": 180,
+            "duration": 120,
             "difficulty": "Medium",
-            "questionCount": 25
+            "questionCount": 100
           },
           {
             "id": "kvs_2",
             "title": "KVS Full Mock Test 2 (Teacher Pattern)",
-            "duration": 180,
+            "duration": 120,
             "difficulty": "Medium",
-            "questionCount": 25
+            "questionCount": 100
           },
           {
             "id": "kvs_3",
             "title": "KVS Full Mock Test 3 (Teacher Pattern)",
-            "duration": 180,
-            "difficulty": "Hard",
-            "questionCount": 25
+            "duration": 120,
+            "difficulty": "Medium",
+            "questionCount": 100
           },
           {
             "id": "kvs_4",
             "title": "KVS Full Mock Test 4 (Teacher Pattern)",
-            "duration": 180,
-            "difficulty": "Hard",
-            "questionCount": 25
+            "duration": 120,
+            "difficulty": "Medium",
+            "questionCount": 100
           }
         ]
       },
