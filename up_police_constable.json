@@ -2,877 +2,1841 @@
   "tests": [
     {
       "id": "up_police_constable_1",
-      "title": "UP Police Constable Full Mock Test 1 (CBT Pattern)",
+      "title": "UP Police Constable Full Mock Test 1 (UPPRPB Pattern)",
       "duration": 120,
       "difficulty": "Medium",
       "correctMarks": 2,
       "negativeMarks": 0.25,
       "questions": [
         {
-          "q": "Which of the following is the capital of Uttar Pradesh?",
-          "q_hi": "उत्तर प्रदेश की राजधानी निम्नलिखित में से कौन सी है?",
-          "opts": ["Agra", "Lucknow", "Prayagraj", "Varanasi"],
-          "opts_hi": ["आगरा", "लखनऊ", "प्रयागराज", "वाराणसी"],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which river flows through Lucknow?",
-          "q_hi": "लखनऊ से कौन सी नदी बहती है?",
-          "opts": ["Ganga", "Yamuna", "Gomti", "Sarayu"],
-          "opts_hi": ["गंगा", "यमुना", "गोमती", "सरयू"],
+          "q": "The Gomti river originates from a lake near which district of Uttar Pradesh?",
+          "q_hi": "गोमती नदी उत्तर प्रदेश के किस जिले के पास स्थित एक झील से निकलती है?",
+          "opts": [
+            "Aligarh",
+            "Saharanpur",
+            "Pilibhit",
+            "Bijnor"
+          ],
+          "opts_hi": [
+            "अलीगढ़",
+            "सहारनपुर",
+            "पीलीभीत",
+            "बिजनौर"
+          ],
           "ans": 2,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which of the following is the largest district of Uttar Pradesh by area?",
-          "q_hi": "उत्तर प्रदेश का क्षेत्रफल की दृष्टि से सबसे बड़ा जिला निम्नलिखित में से कौन सा है?",
-          "opts": ["Lucknow", "Prayagraj", "Lakhimpur Kheri", "Varanasi"],
-          "opts_hi": ["लखनऊ", "प्रयागराज", "लखीमपुर खीरी", "वाराणसी"],
-          "ans": 2,
+          "q": "The Purvanchal Expressway connects Lucknow with which district?",
+          "q_hi": "पूर्वांचल एक्सप्रेसवे लखनऊ को किस जिले से जोड़ता है?",
+          "opts": [
+            "Ghazipur",
+            "Ballia",
+            "Varanasi",
+            "Gorakhpur"
+          ],
+          "opts_hi": [
+            "गाज़ीपुर",
+            "बलिया",
+            "वाराणसी",
+            "गोरखपुर"
+          ],
+          "ans": 0,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which of the following is the smallest district of Uttar Pradesh by area?",
-          "q_hi": "उत्तर प्रदेश का क्षेत्रफल की दृष्टि से सबसे छोटा जिला निम्नलिखित में से कौन सा है?",
-          "opts": ["Mahoba", "Hathras", "Ghaziabad", "Budaun"],
-          "opts_hi": ["महोबा", "हाथरस", "गाजियाबाद", "बदायूं"],
+          "q": "The Kakori Train Action, led by Ram Prasad Bismil and his comrades, took place in which year?",
+          "q_hi": "राम प्रसाद बिस्मिल और उनके साथियों द्वारा किया गया काकोरी ट्रेन एक्शन किस वर्ष हुआ था?",
+          "opts": [
+            "1922",
+            "1925",
+            "1928",
+            "1930"
+          ],
+          "opts_hi": [
+            "1922",
+            "1925",
+            "1928",
+            "1930"
+          ],
           "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following cities is NOT located on the banks of the River Ganga in Uttar Pradesh?",
-          "q_hi": "उत्तर प्रदेश में निम्नलिखित में से कौन सा शहर गंगा नदी के तट पर स्थित नहीं है?",
-          "opts": ["Kanpur", "Varanasi", "Prayagraj", "Lucknow"],
-          "opts_hi": ["कानपुर", "वाराणसी", "प्रयागराज", "लखनऊ"],
-          "ans": 3,
           "subject": "General Knowledge"
         },
         {
           "q": "Who was the first Chief Minister of Uttar Pradesh?",
-          "q_hi": "उत्तर प्रदेश के पहले मुख्यमंत्री कौन थे?",
-          "opts": ["Govind Ballabh Pant", "Sampurnanand", "C.B. Gupta", "Charan Singh"],
-          "opts_hi": ["गोविंद बल्लभ पंत", "संपूर्णानंद", "सी.बी. गुप्ता", "चरण सिंह"],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the largest tiger reserve in India?",
-          "q_hi": "भारत का सबसे बड़ा टाइगर रिजर्व निम्नलिखित में से कौन सा है?",
-          "opts": ["Corbett Tiger Reserve", "Bandhavgarh Tiger Reserve", "Nagarjunsagar-Srisailam Tiger Reserve", "Sundarbans Tiger Reserve"],
-          "opts_hi": ["कॉर्बेट टाइगर रिजर्व", "बांधवगढ़ टाइगर रिजर्व", "नागार्जुनसागर-श्रीशैलम टाइगर रिजर्व", "सुंदरवन टाइगर रिजर्व"],
+          "q_hi": "उत्तर प्रदेश के प्रथम मुख्यमंत्री कौन थे?",
+          "opts": [
+            "Sampurnanand",
+            "Sucheta Kripalani",
+            "Govind Ballabh Pant",
+            "Charan Singh"
+          ],
+          "opts_hi": [
+            "सम्पूर्णानन्द",
+            "सुचेता कृपलानी",
+            "गोविंद बल्लभ पंत",
+            "चरण सिंह"
+          ],
           "ans": 2,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which of the following is the first national park of India?",
-          "q_hi": "भारत का पहला राष्ट्रीय उद्यान निम्नलिखित में से कौन सा है?",
-          "opts": ["Kanha National Park", "Jim Corbett National Park", "Bandhavgarh National Park", "Kaziranga National Park"],
-          "opts_hi": ["कान्हा राष्ट्रीय उद्यान", "जिम कॉर्बेट राष्ट्रीय उद्यान", "बांधवगढ़ राष्ट्रीय उद्यान", "काजीरंगा राष्ट्रीय उद्यान"],
+          "q": "Who gave the slogan 'Do or Die' during the Quit India Movement of 1942?",
+          "q_hi": "1942 के भारत छोड़ो आंदोलन के दौरान 'करो या मरो' का नारा किसने दिया?",
+          "opts": [
+            "Subhas Chandra Bose",
+            "Jawaharlal Nehru",
+            "Sardar Vallabhbhai Patel",
+            "Mahatma Gandhi"
+          ],
+          "opts_hi": [
+            "सुभाष चंद्र बोस",
+            "जवाहरलाल नेहरू",
+            "सरदार वल्लभभाई पटेल",
+            "महात्मा गांधी"
+          ],
+          "ans": 3,
+          "subject": "General Knowledge"
+        },
+        {
+          "q": "Which of the following states is NOT crossed by the Tropic of Cancer?",
+          "q_hi": "निम्नलिखित में से कौन-सा राज्य कर्क रेखा से होकर नहीं गुज़रता?",
+          "opts": [
+            "Tripura",
+            "Gujarat",
+            "Jharkhand",
+            "Odisha"
+          ],
+          "opts_hi": [
+            "त्रिपुरा",
+            "गुजरात",
+            "झारखंड",
+            "ओडिशा"
+          ],
+          "ans": 3,
+          "subject": "General Knowledge"
+        },
+        {
+          "q": "Which vitamin is synthesised in the human skin on exposure to sunlight?",
+          "q_hi": "सूर्य के प्रकाश के संपर्क में आने पर मानव त्वचा में कौन-सा विटामिन संश्लेषित होता है?",
+          "opts": [
+            "Vitamin C",
+            "Vitamin D",
+            "Vitamin A",
+            "Vitamin B12"
+          ],
+          "opts_hi": [
+            "विटामिन C",
+            "विटामिन D",
+            "विटामिन A",
+            "विटामिन B12"
+          ],
           "ans": 1,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which of the following is the longest river in India?",
-          "q_hi": "भारत की सबसे लंबी नदी निम्नलिखित में से कौन सी है?",
-          "opts": ["Ganga", "Godavari", "Brahmaputra", "Yamuna"],
-          "opts_hi": ["गंगा", "गोदावरी", "ब्रह्मपुत्र", "यमुना"],
-          "ans": 0,
-          "subject": "General Knowledge"
+          "q": "Choose the synonym of the word 'सूर्य'.",
+          "q_hi": "'सूर्य' शब्द का पर्यायवाची चुनिए।",
+          "opts": [
+            "सागर",
+            "दिनकर",
+            "निशाकर",
+            "जलज"
+          ],
+          "opts_hi": [
+            "सागर",
+            "दिनकर",
+            "निशाकर",
+            "जलज"
+          ],
+          "ans": 1,
+          "subject": "General Hindi"
         },
         {
-          "q": "Which river is known as the 'Sorrow of Bihar'?",
-          "q_hi": "किस नदी को 'बिहार का शोक' कहा जाता है?",
-          "opts": ["Ganga", "Damodar", "Kosi", "Mahanadi"],
-          "opts_hi": ["गंगा", "दामोदर", "कोसी", "महानदी"],
+          "q": "Choose the antonym of the word 'उत्कर्ष'.",
+          "q_hi": "'उत्कर्ष' शब्द का विलोम चुनिए।",
+          "opts": [
+            "आकर्ष",
+            "निकर्ष",
+            "अपकर्ष",
+            "संघर्ष"
+          ],
+          "opts_hi": [
+            "आकर्ष",
+            "निकर्ष",
+            "अपकर्ष",
+            "संघर्ष"
+          ],
           "ans": 2,
-          "subject": "General Knowledge"
+          "subject": "General Hindi"
         },
         {
-          "q": "Which of the following is the highest mountain peak in India?",
-          "q_hi": "भारत की सबसे ऊँची पर्वत चोटी निम्नलिखित में से कौन सी है?",
-          "opts": ["K2", "Kanchenjunga", "Mount Everest", "Nanda Devi"],
-          "opts_hi": ["के2", "कंचनजंगा", "माउंट एवरेस्ट", "नंदा देवी"],
+          "q": "What is the meaning of the idiom 'आँखों का तारा'?",
+          "q_hi": "मुहावरे 'आँखों का तारा' का अर्थ क्या है?",
+          "opts": [
+            "चालाक व्यक्ति",
+            "अत्यंत प्रिय",
+            "बहुत सुंदर",
+            "अंधा व्यक्ति"
+          ],
+          "opts_hi": [
+            "चालाक व्यक्ति",
+            "अत्यंत प्रिय",
+            "बहुत सुंदर",
+            "अंधा व्यक्ति"
+          ],
           "ans": 1,
-          "subject": "General Knowledge"
+          "subject": "General Hindi"
         },
         {
-          "q": "What is 25% of 200?",
-          "q_hi": "200 का 25% कितना है?",
-          "opts": ["25", "50", "75", "100"],
-          "opts_hi": ["25", "50", "75", "100"],
-          "ans": 1,
+          "q": "Choose the correct splitting (sandhi-viched) of the word 'विद्यालय'.",
+          "q_hi": "'विद्यालय' शब्द का सही संधि-विच्छेद चुनिए।",
+          "opts": [
+            "विद्य + आलय",
+            "विद्या + लय",
+            "विद + यालय",
+            "विद्या + आलय"
+          ],
+          "opts_hi": [
+            "विद्य + आलय",
+            "विद्या + लय",
+            "विद + यालय",
+            "विद्या + आलय"
+          ],
+          "ans": 3,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "Choose the one word that can replace the phrase 'जो पहले कभी न हुआ हो'.",
+          "q_hi": "'जो पहले कभी न हुआ हो' के लिए एक शब्द चुनिए।",
+          "opts": [
+            "अभूतपूर्व",
+            "असंभव",
+            "अनादि",
+            "अकल्पनीय"
+          ],
+          "opts_hi": [
+            "अभूतपूर्व",
+            "असंभव",
+            "अनादि",
+            "अकल्पनीय"
+          ],
+          "ans": 0,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "Who is the author of the novel 'Godan'?",
+          "q_hi": "'गोदान' उपन्यास के रचयिता कौन हैं?",
+          "opts": [
+            "Premchand",
+            "Phanishwarnath Renu",
+            "Jaishankar Prasad",
+            "Yashpal"
+          ],
+          "opts_hi": [
+            "प्रेमचंद",
+            "फणीश्वरनाथ रेणु",
+            "जयशंकर प्रसाद",
+            "यशपाल"
+          ],
+          "ans": 0,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "What is 35% of 640?",
+          "q_hi": "640 का 35% कितना होता है?",
+          "opts": [
+            "256",
+            "196",
+            "224",
+            "240"
+          ],
+          "opts_hi": [
+            "256",
+            "196",
+            "224",
+            "240"
+          ],
+          "ans": 2,
           "subject": "Mathematics"
         },
         {
-          "q": "If x = 5, find the value of 2x + 3.",
-          "q_hi": "यदि x = 5 है, तो 2x + 3 का मान ज्ञात करें।",
-          "opts": ["10", "11", "12", "13"],
-          "opts_hi": ["10", "11", "12", "13"],
+          "q": "The ratio of two numbers is 3 : 5 and their sum is 96. What is the larger number?",
+          "q_hi": "दो संख्याओं का अनुपात 3 : 5 है और उनका योग 96 है। बड़ी संख्या क्या है?",
+          "opts": [
+            "64",
+            "48",
+            "54",
+            "60"
+          ],
+          "opts_hi": [
+            "64",
+            "48",
+            "54",
+            "60"
+          ],
           "ans": 3,
           "subject": "Mathematics"
         },
         {
-          "q": "LCM of 15 and 20 is?",
-          "q_hi": "15 और 20 का लघुत्तम समापवर्त्य (LCM) है?",
-          "opts": ["40", "50", "60", "80"],
-          "opts_hi": ["40", "50", "60", "80"],
+          "q": "The average of five consecutive odd numbers is 31. What is the largest of these numbers?",
+          "q_hi": "पाँच क्रमागत विषम संख्याओं का औसत 31 है। इनमें सबसे बड़ी संख्या कौन-सी है?",
+          "opts": [
+            "35",
+            "37",
+            "39",
+            "33"
+          ],
+          "opts_hi": [
+            "35",
+            "37",
+            "39",
+            "33"
+          ],
+          "ans": 0,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A shopkeeper buys an article for ₹800 and sells it for ₹920. What is his profit percentage?",
+          "q_hi": "एक दुकानदार किसी वस्तु को ₹800 में ख़रीदकर ₹920 में बेचता है। उसका लाभ प्रतिशत क्या है?",
+          "opts": [
+            "15%",
+            "18%",
+            "12%",
+            "14%"
+          ],
+          "opts_hi": [
+            "15%",
+            "18%",
+            "12%",
+            "14%"
+          ],
+          "ans": 0,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A can complete a piece of work in 15 days and B can complete it in 10 days. In how many days will they complete it working together?",
+          "q_hi": "A किसी कार्य को 15 दिनों में और B उसे 10 दिनों में पूरा कर सकता है। साथ मिलकर काम करने पर वे उसे कितने दिनों में पूरा करेंगे?",
+          "opts": [
+            "5 days",
+            "6 days",
+            "8 days",
+            "12 days"
+          ],
+          "opts_hi": [
+            "5 दिन",
+            "6 दिन",
+            "8 दिन",
+            "12 दिन"
+          ],
+          "ans": 1,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A train 150 m long passes a pole in 15 seconds. What is the speed of the train in km/h?",
+          "q_hi": "150 m लंबी एक रेलगाड़ी एक खंभे को 15 सेकंड में पार करती है। रेलगाड़ी की चाल km/h में कितनी है?",
+          "opts": [
+            "54 km/h",
+            "30 km/h",
+            "36 km/h",
+            "45 km/h"
+          ],
+          "opts_hi": [
+            "54 km/h",
+            "30 km/h",
+            "36 km/h",
+            "45 km/h"
+          ],
           "ans": 2,
           "subject": "Mathematics"
         },
         {
-          "q": "If 30% of a number is 90, what is the number?",
-          "q_hi": "यदि किसी संख्या का 30% = 90 है, तो संख्या क्या है?",
-          "opts": ["270", "280", "300", "320"],
-          "opts_hi": ["270", "280", "300", "320"],
+          "q": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+          "q_hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 6, 12, 20, 30, ?",
+          "opts": [
+            "40",
+            "42",
+            "44",
+            "36"
+          ],
+          "opts_hi": [
+            "40",
+            "42",
+            "44",
+            "36"
+          ],
+          "ans": 1,
+          "subject": "General Reasoning"
+        },
+        {
+          "q": "Doctor : Hospital :: Teacher : ?",
+          "q_hi": "डॉक्टर : अस्पताल :: शिक्षक : ?",
+          "opts": [
+            "Class",
+            "Book",
+            "School",
+            "Student"
+          ],
+          "opts_hi": [
+            "कक्षा",
+            "पुस्तक",
+            "विद्यालय",
+            "विद्यार्थी"
+          ],
           "ans": 2,
-          "subject": "Mathematics"
+          "subject": "General Reasoning"
         },
         {
-          "q": "A shopkeeper sells a product for ₹840 at 20% profit. Cost price is?",
-          "q_hi": "एक दुकानदार ₹840 में 20% लाभ पर बेचता है। क्रय मूल्य क्या है?",
-          "opts": ["₹680", "₹700", "₹720", "₹750"],
-          "opts_hi": ["₹680", "₹700", "₹720", "₹750"],
-          "ans": 1,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "What is the HCF of 144, 180 and 192?",
-          "q_hi": "144, 180 और 192 का म.स.प. (HCF) क्या है?",
-          "opts": ["12", "24", "36", "48"],
-          "opts_hi": ["12", "24", "36", "48"],
-          "ans": 0,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "What is the LCM of 24, 36 and 40?",
-          "q_hi": "24, 36 और 40 का ल.स.प. (LCM) क्या है?",
-          "opts": ["360", "720", "180", "120"],
-          "opts_hi": ["360", "720", "180", "120"],
-          "ans": 0,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "Complete the series: A, C, F, J, ?",
-          "q_hi": "श्रृंखला पूरी करें: A, C, F, J, ?",
-          "opts": ["O", "P", "Q", "R"],
-          "opts_hi": ["O", "P", "Q", "R"],
+          "q": "Find the odd one out: Apple, Mango, Potato, Banana",
+          "q_hi": "विषम को छाँटिए: सेब, आम, आलू, केला",
+          "opts": [
+            "Potato",
+            "Banana",
+            "Apple",
+            "Mango"
+          ],
+          "opts_hi": [
+            "आलू",
+            "केला",
+            "सेब",
+            "आम"
+          ],
           "ans": 0,
           "subject": "General Reasoning"
         },
         {
-          "q": "Select the correct option: 8 : 512 :: 7 : ?",
-          "q_hi": "सही विकल्प चुनें: 8 : 512 :: 7 : ?",
-          "opts": ["343", "349", "280", "324"],
-          "opts_hi": ["343", "349", "280", "324"],
+          "q": "If 'CAT' is coded as 'DBU', how will 'DOG' be coded in the same language?",
+          "q_hi": "यदि 'CAT' को 'DBU' लिखा जाता है, तो उसी भाषा में 'DOG' को कैसे लिखा जाएगा?",
+          "opts": [
+            "EPH",
+            "EOH",
+            "FPH",
+            "CPF"
+          ],
+          "opts_hi": [
+            "EPH",
+            "EOH",
+            "FPH",
+            "CPF"
+          ],
           "ans": 0,
           "subject": "General Reasoning"
         },
         {
-          "q": "Find the odd one out: 2, 3, 5, 7, 11, 13, 17, 19, 21, 23",
-          "q_hi": "विषम ज्ञात करें: 2, 3, 5, 7, 11, 13, 17, 19, 21, 23",
-          "opts": ["21", "19", "17", "23"],
-          "opts_hi": ["21", "19", "17", "23"],
-          "ans": 0,
+          "q": "Pointing to a man, a woman said, \"He is the son of my mother's only brother.\" How is the man related to the woman?",
+          "q_hi": "एक पुरुष की ओर संकेत करते हुए एक महिला ने कहा, \"वह मेरी माँ के इकलौते भाई का पुत्र है।\" वह पुरुष उस महिला का क्या लगता है?",
+          "opts": [
+            "Uncle",
+            "Nephew",
+            "Brother",
+            "Cousin"
+          ],
+          "opts_hi": [
+            "चाचा/मामा",
+            "भतीजा/भांजा",
+            "भाई",
+            "चचेरा/ममेरा भाई"
+          ],
+          "ans": 3,
           "subject": "General Reasoning"
         },
         {
-          "q": "A person walks 5 km east, then turns right and walks 10 km, then turns right and walks 5 km. How far is he from the starting point?",
-          "q_hi": "एक व्यक्ति 5 किमी पूर्व चलता है, फिर दाएँ मुड़ता है और 10 किमी चलता है, फिर दाएँ मुड़ता है और 5 किमी चलता है। वह आरंभिक बिंदु से कितनी दूर है?",
-          "opts": ["5 km", "10 km", "15 km", "20 km"],
-          "opts_hi": ["5 किमी", "10 किमी", "15 किमी", "20 किमी"],
-          "ans": 1,
+          "q": "A man walks 10 m towards the north, turns right and walks 6 m, then turns right again and walks 10 m. How far and in which direction is he from the starting point?",
+          "q_hi": "एक व्यक्ति उत्तर की ओर 10 m चलता है, दाएँ मुड़कर 6 m चलता है, फिर दोबारा दाएँ मुड़कर 10 m चलता है। वह प्रारंभिक बिंदु से कितनी दूर और किस दिशा में है?",
+          "opts": [
+            "6 m West",
+            "10 m East",
+            "16 m North",
+            "6 m East"
+          ],
+          "opts_hi": [
+            "6 m पश्चिम",
+            "10 m पूर्व",
+            "16 m उत्तर",
+            "6 m पूर्व"
+          ],
+          "ans": 3,
           "subject": "General Reasoning"
-        },
-        {
-          "q": "If A is the brother of B, and B is the father of C, how is A related to C?",
-          "q_hi": "यदि A, B का भाई है, और B, C का पिता है, तो A, C से किस प्रकार संबंधित है?",
-          "opts": ["Father", "Uncle", "Grandfather", "Brother"],
-          "opts_hi": ["पिता", "चाचा", "दादा", "भाई"],
-          "ans": 1,
-          "subject": "General Reasoning"
-        },
-        {
-          "q": "Synonym of 'Happy'?",
-          "q_hi": "'Happy' का पर्यायवाची शब्द?",
-          "opts": ["Sad", "Joyful", "Angry", "Tired"],
-          "opts_hi": ["उदास", "प्रसन्न", "क्रोधित", "थका"],
-          "ans": 1,
-          "subject": "General Hindi"
-        },
-        {
-          "q": "Antonym of 'Dark'?",
-          "q_hi": "'Dark' का विलोम शब्द?",
-          "opts": ["Light", "Black", "Night", "Dim"],
-          "opts_hi": ["प्रकाश", "काला", "रात", "मंद"],
-          "ans": 0,
-          "subject": "General Hindi"
-        },
-        {
-          "q": "Fill in the blank: She is _______ than her sister.",
-          "q_hi": "रिक्त स्थान भरें: She is _______ than her sister.",
-          "opts": ["tall", "taller", "tallest", "more tall"],
-          "opts_hi": ["tall", "taller", "tallest", "more tall"],
-          "ans": 1,
-          "subject": "General Hindi"
         }
       ]
     },
     {
       "id": "up_police_constable_2",
-      "title": "UP Police Constable Full Mock Test 2 (CBT Pattern)",
+      "title": "UP Police Constable Full Mock Test 2 (UPPRPB Pattern)",
       "duration": 120,
       "difficulty": "Medium",
       "correctMarks": 2,
       "negativeMarks": 0.25,
       "questions": [
         {
-          "q": "Who was the first Governor-General of India?",
-          "q_hi": "भारत के पहले गवर्नर-जनरल कौन थे?",
-          "opts": ["Warren Hastings", "Lord Cornwallis", "Lord Wellesley", "William Bentinck"],
-          "opts_hi": ["वारेन हेस्टिंग्स", "लॉर्ड कॉर्नवालिस", "लॉर्ड वेलेस्ली", "विलियम बेंटिक"],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Who is called the 'Iron Man of India'?",
-          "q_hi": "भारत का लौह पुरुष किसे कहा जाता है?",
-          "opts": ["Jawaharlal Nehru", "Mahatma Gandhi", "Sardar Vallabhbhai Patel", "Subhas Chandra Bose"],
-          "opts_hi": ["जवाहरलाल नेहरू", "महात्मा गांधी", "सरदार वल्लभभाई पटेल", "सुभाष चंद्र बोस"],
-          "ans": 2,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Who is the current President of India?",
-          "q_hi": "भारत के वर्तमान राष्ट्रपति कौन हैं?",
-          "opts": ["Ram Nath Kovind", "Droupadi Murmu", "Pranab Mukherjee", "Narendra Modi"],
-          "opts_hi": ["राम नाथ कोविन्द", "द्रौपदी मुर्मू", "प्रणब मुखर्जी", "नरेंद्र मोदी"],
+          "q": "Which city of Uttar Pradesh is known as 'Pital Nagari' (Brass City) for its brassware industry?",
+          "q_hi": "उत्तर प्रदेश का कौन-सा शहर अपने पीतल उद्योग के कारण 'पीतल नगरी' के नाम से जाना जाता है?",
+          "opts": [
+            "Firozabad",
+            "Moradabad",
+            "Aligarh",
+            "Mirzapur"
+          ],
+          "opts_hi": [
+            "फ़िरोज़ाबाद",
+            "मुरादाबाद",
+            "अलीगढ़",
+            "मिर्ज़ापुर"
+          ],
           "ans": 1,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which of the following is the largest state of India by area?",
-          "q_hi": "क्षेत्रफल की दृष्टि से भारत का सबसे बड़ा राज्य कौन सा है?",
-          "opts": ["Madhya Pradesh", "Maharashtra", "Uttar Pradesh", "Rajasthan"],
-          "opts_hi": ["मध्य प्रदेश", "महाराष्ट्र", "उत्तर प्रदेश", "राजस्थान"],
+          "q": "Who was the first woman Governor of Uttar Pradesh?",
+          "q_hi": "उत्तर प्रदेश की प्रथम महिला राज्यपाल कौन थीं?",
+          "opts": [
+            "Sarojini Naidu",
+            "Vijaya Lakshmi Pandit",
+            "Sucheta Kripalani",
+            "Padmaja Naidu"
+          ],
+          "opts_hi": [
+            "सरोजिनी नायडू",
+            "विजया लक्ष्मी पंडित",
+            "सुचेता कृपलानी",
+            "पद्मजा नायडू"
+          ],
+          "ans": 0,
+          "subject": "General Knowledge"
+        },
+        {
+          "q": "The Battle of Plassey was fought in which year?",
+          "q_hi": "प्लासी का युद्ध किस वर्ष लड़ा गया था?",
+          "opts": [
+            "1764",
+            "1857",
+            "1757",
+            "1761"
+          ],
+          "opts_hi": [
+            "1764",
+            "1857",
+            "1757",
+            "1761"
+          ],
+          "ans": 2,
+          "subject": "General Knowledge"
+        },
+        {
+          "q": "What is the minimum age required to become a member of the Lok Sabha?",
+          "q_hi": "लोकसभा का सदस्य बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+          "opts": [
+            "25 years",
+            "30 years",
+            "35 years",
+            "21 years"
+          ],
+          "opts_hi": [
+            "25 वर्ष",
+            "30 वर्ष",
+            "35 वर्ष",
+            "21 वर्ष"
+          ],
+          "ans": 0,
+          "subject": "General Knowledge"
+        },
+        {
+          "q": "Which gas forms the largest part of the Earth's atmosphere?",
+          "q_hi": "पृथ्वी के वायुमंडल का सबसे बड़ा भाग कौन-सी गैस बनाती है?",
+          "opts": [
+            "Carbon dioxide",
+            "Argon",
+            "Oxygen",
+            "Nitrogen"
+          ],
+          "opts_hi": [
+            "कार्बन डाइऑक्साइड",
+            "आर्गन",
+            "ऑक्सीजन",
+            "नाइट्रोजन"
+          ],
           "ans": 3,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which of the following is the smallest state of India by area?",
-          "q_hi": "क्षेत्रफल की दृष्टि से भारत का सबसे छोटा राज्य कौन सा है?",
-          "opts": ["Sikkim", "Tripura", "Goa", "Mizoram"],
-          "opts_hi": ["सिक्किम", "त्रिपुरा", "गोवा", "मिजोरम"],
+          "q": "The Bharatiya Nyaya Sanhita, 2023 has replaced which earlier law?",
+          "q_hi": "भारतीय न्याय संहिता, 2023 ने किस पूर्ववर्ती कानून का स्थान लिया है?",
+          "opts": [
+            "Arms Act, 1959",
+            "Code of Criminal Procedure, 1973",
+            "Indian Penal Code, 1860",
+            "Indian Evidence Act, 1872"
+          ],
+          "opts_hi": [
+            "शस्त्र अधिनियम, 1959",
+            "दंड प्रक्रिया संहिता, 1973",
+            "भारतीय दंड संहिता, 1860",
+            "भारतीय साक्ष्य अधिनियम, 1872"
+          ],
           "ans": 2,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which state has the longest coastline in India?",
-          "q_hi": "भारत में सबसे लंबी तटर रेखा वाला राज्य कौन सा है?",
-          "opts": ["Andhra Pradesh", "Gujarat", "Tamil Nadu", "Maharashtra"],
-          "opts_hi": ["आंध्र प्रदेश", "गुजरात", "तमिलनाडु", "महाराष्ट्र"],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which planet is known as the 'Red Planet'?",
-          "q_hi": "किस ग्रह को 'लाल ग्रह' के नाम से जाना जाता है?",
-          "opts": ["Venus", "Mars", "Jupiter", "Saturn"],
-          "opts_hi": ["शुक्र", "मंगल", "बृहस्पति", "शनि"],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "What is the chemical symbol of water?",
-          "q_hi": "पानी का रासायनिक प्रतीक क्या है?",
-          "opts": ["H2O", "CO2", "NaCl", "HCl"],
-          "opts_hi": ["H2O", "CO2", "NaCl", "HCl"],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "What is the full form of CPU?",
-          "q_hi": "CPU का पूर्ण रूप क्या है?",
-          "opts": ["Central Processing Unit", "Computer Processing Unit", "Central Program Unit", "Computer Program Unit"],
-          "opts_hi": ["सेंट्रल प्रोसेसिंग यूनिट", "कंप्यूटर प्रोसेसिंग यूनिट", "सेंट्रल प्रोग्राम यूनिट", "कंप्यूटर प्रोग्राम यूनिट"],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which gas is used in fire extinguishers?",
-          "q_hi": "अग्निशामक यंत्रों में कौन सी गैस का उपयोग किया जाता है?",
-          "opts": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
-          "opts_hi": ["ऑक्सीजन", "कार्बन डाइऑक्साइड", "नाइट्रोजन", "हाइड्रोजन"],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "What is the capital of Australia?",
-          "q_hi": "ऑस्ट्रेलिया की राजधानी क्या है?",
-          "opts": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
-          "opts_hi": ["सिडनी", "मेलबर्न", "कैनबरा", "ब्रिस्बेन"],
+          "q": "Identify the type of compound (samas) in the word 'यथाशक्ति'.",
+          "q_hi": "'यथाशक्ति' शब्द में कौन-सा समास है?",
+          "opts": [
+            "तत्पुरुष",
+            "द्वंद्व",
+            "अव्ययीभाव",
+            "बहुव्रीहि"
+          ],
+          "opts_hi": [
+            "तत्पुरुष",
+            "द्वंद्व",
+            "अव्ययीभाव",
+            "बहुव्रीहि"
+          ],
           "ans": 2,
-          "subject": "General Knowledge"
+          "subject": "General Hindi"
         },
         {
-          "q": "What is the square root of 144?",
-          "q_hi": "144 का वर्गमूल क्या है?",
-          "opts": ["10", "11", "12", "13"],
-          "opts_hi": ["10", "11", "12", "13"],
+          "q": "Choose the antonym of the word 'स्थावर'.",
+          "q_hi": "'स्थावर' शब्द का विलोम चुनिए।",
+          "opts": [
+            "स्थिर",
+            "अटल",
+            "अचल",
+            "जंगम"
+          ],
+          "opts_hi": [
+            "स्थिर",
+            "अटल",
+            "अचल",
+            "जंगम"
+          ],
+          "ans": 3,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "What is the meaning of the idiom 'नाक में दम करना'?",
+          "q_hi": "मुहावरे 'नाक में दम करना' का अर्थ क्या है?",
+          "opts": [
+            "नाक साफ़ करना",
+            "बहुत परेशान करना",
+            "बहुत ख़ुश करना",
+            "साँस रोकना"
+          ],
+          "opts_hi": [
+            "नाक साफ़ करना",
+            "बहुत परेशान करना",
+            "बहुत ख़ुश करना",
+            "साँस रोकना"
+          ],
+          "ans": 1,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "What is the meaning of the proverb 'ऊँट के मुँह में जीरा'?",
+          "q_hi": "लोकोक्ति 'ऊँट के मुँह में जीरा' का आशय क्या है?",
+          "opts": [
+            "बिना श्रम के लाभ होना",
+            "बड़ा आदमी होना",
+            "बहुत अधिक वस्तु मिलना",
+            "आवश्यकता से बहुत कम वस्तु मिलना"
+          ],
+          "opts_hi": [
+            "बिना श्रम के लाभ होना",
+            "बड़ा आदमी होना",
+            "बहुत अधिक वस्तु मिलना",
+            "आवश्यकता से बहुत कम वस्तु मिलना"
+          ],
+          "ans": 3,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "Choose the correctly spelt word.",
+          "q_hi": "शुद्ध वर्तनी वाला शब्द चुनिए।",
+          "opts": [
+            "प्रतिक्षा",
+            "प्रतीक्षा",
+            "प्रतिक्छा",
+            "परतीक्षा"
+          ],
+          "opts_hi": [
+            "प्रतिक्षा",
+            "प्रतीक्षा",
+            "प्रतिक्छा",
+            "परतीक्षा"
+          ],
+          "ans": 1,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "Choose the synonym of the word 'अग्नि'.",
+          "q_hi": "'अग्नि' शब्द का पर्यायवाची चुनिए।",
+          "opts": [
+            "पादप",
+            "पवन",
+            "पावक",
+            "पयोधि"
+          ],
+          "opts_hi": [
+            "पादप",
+            "पवन",
+            "पावक",
+            "पयोधि"
+          ],
           "ans": 2,
-          "subject": "Mathematics"
+          "subject": "General Hindi"
         },
         {
-          "q": "Complete the series: 1, 4, 9, 16, ?",
-          "q_hi": "श्रृंखला पूरी करें: 1, 4, 9, 16, ?",
-          "opts": ["20", "21", "22", "25"],
-          "opts_hi": ["20", "21", "22", "25"],
+          "q": "Who is the author of the epic poem 'Kamayani'?",
+          "q_hi": "'कामायनी' महाकाव्य के रचयिता कौन हैं?",
+          "opts": [
+            "Sumitranandan Pant",
+            "Suryakant Tripathi 'Nirala'",
+            "Jaishankar Prasad",
+            "Mahadevi Verma"
+          ],
+          "opts_hi": [
+            "सुमित्रानंदन पंत",
+            "सूर्यकांत त्रिपाठी 'निराला'",
+            "जयशंकर प्रसाद",
+            "महादेवी वर्मा"
+          ],
+          "ans": 2,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "Simplify: 144 ÷ 12 × 3 + 18 − 7",
+          "q_hi": "सरल कीजिए: 144 ÷ 12 × 3 + 18 − 7",
+          "opts": [
+            "51",
+            "57",
+            "43",
+            "47"
+          ],
+          "opts_hi": [
+            "51",
+            "57",
+            "43",
+            "47"
+          ],
           "ans": 3,
           "subject": "Mathematics"
         },
         {
-          "q": "If 3x + 5 = 20, find x.",
-          "q_hi": "यदि 3x + 5 = 20 है, तो x ज्ञात करें।",
-          "opts": ["3", "4", "5", "6"],
-          "opts_hi": ["3", "4", "5", "6"],
-          "ans": 2,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "Simplify: 12 + 8 ÷ 2 × 3",
-          "q_hi": "सरल करें: 12 + 8 ÷ 2 × 3",
-          "opts": ["18", "24", "30", "36"],
-          "opts_hi": ["18", "24", "30", "36"],
+          "q": "What is the simple interest on ₹5,000 at 8% per annum for 3 years?",
+          "q_hi": "₹5,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज कितना होगा?",
+          "opts": [
+            "₹1,000",
+            "₹1,200",
+            "₹1,500",
+            "₹1,600"
+          ],
+          "opts_hi": [
+            "₹1,000",
+            "₹1,200",
+            "₹1,500",
+            "₹1,600"
+          ],
           "ans": 1,
           "subject": "Mathematics"
         },
         {
-          "q": "A train travels 240 km in 4 hours. What is its speed in m/s?",
-          "q_hi": "एक ट्रेन 4 घंटे में 240 किमी की दूरी तय करती है। m/s में इसकी गति क्या है?",
-          "opts": ["16.67 m/s", "20 m/s", "60 m/s", "72 m/s"],
-          "opts_hi": ["16.67 m/s", "20 m/s", "60 m/s", "72 m/s"],
-          "ans": 0,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "Find the value of x: 2x + 3 = 4x - 7",
-          "q_hi": "x का मान ज्ञात करें: 2x + 3 = 4x - 7",
-          "opts": ["4", "5", "6", "7"],
-          "opts_hi": ["4", "5", "6", "7"],
+          "q": "What is the LCM of 12, 18 and 24?",
+          "q_hi": "12, 18 और 24 का ल.स. (LCM) क्या है?",
+          "opts": [
+            "48",
+            "72",
+            "144",
+            "36"
+          ],
+          "opts_hi": [
+            "48",
+            "72",
+            "144",
+            "36"
+          ],
           "ans": 1,
           "subject": "Mathematics"
         },
         {
-          "q": "What is the area of a circle with radius 7 cm? (Take π = 22/7)",
-          "q_hi": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल क्या है? (π = 22/7 लें)",
-          "opts": ["144 cm²", "154 cm²", "164 cm²", "174 cm²"],
-          "opts_hi": ["144 सेमी²", "154 सेमी²", "164 सेमी²", "174 सेमी²"],
-          "ans": 1,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "Which number will replace the question mark? 2, 5, 10, 17, ?",
-          "q_hi": "प्रश्न चिह्न के स्थान पर कौन सी संख्या आएगी? 2, 5, 10, 17, ?",
-          "opts": ["24", "26", "28", "30"],
-          "opts_hi": ["24", "26", "28", "30"],
-          "ans": 1,
-          "subject": "General Reasoning"
-        },
-        {
-          "q": "What comes next in the series: 2, 6, 12, 20, 30, ?",
-          "q_hi": "श्रृंखला में आगे क्या आएगा: 2, 6, 12, 20, 30, ?",
-          "opts": ["36", "38", "40", "42"],
-          "opts_hi": ["36", "38", "40", "42"],
+          "q": "If the cost price of 15 articles is equal to the selling price of 12 articles, what is the profit percentage?",
+          "q_hi": "यदि 15 वस्तुओं का क्रय मूल्य 12 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+          "opts": [
+            "30%",
+            "15%",
+            "20%",
+            "25%"
+          ],
+          "opts_hi": [
+            "30%",
+            "15%",
+            "20%",
+            "25%"
+          ],
           "ans": 3,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "What is the area of a circle of radius 7 cm? (Take π = 22/7)",
+          "q_hi": "7 cm त्रिज्या वाले वृत्त का क्षेत्रफल क्या है? (π = 22/7 लीजिए)",
+          "opts": [
+            "154 cm²",
+            "176 cm²",
+            "308 cm²",
+            "44 cm²"
+          ],
+          "opts_hi": [
+            "154 cm²",
+            "176 cm²",
+            "308 cm²",
+            "44 cm²"
+          ],
+          "ans": 0,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A man's age is three times his son's age. After 12 years, he will be twice as old as his son. What is the present age of the son?",
+          "q_hi": "एक व्यक्ति की आयु उसके पुत्र की आयु की तीन गुनी है। 12 वर्ष बाद वह अपने पुत्र से दोगुनी आयु का होगा। पुत्र की वर्तमान आयु क्या है?",
+          "opts": [
+            "14 years",
+            "16 years",
+            "10 years",
+            "12 years"
+          ],
+          "opts_hi": [
+            "14 वर्ष",
+            "16 वर्ष",
+            "10 वर्ष",
+            "12 वर्ष"
+          ],
+          "ans": 3,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "Find the next letter in the series: B, E, H, K, ?",
+          "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: B, E, H, K, ?",
+          "opts": [
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "opts_hi": [
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "ans": 1,
           "subject": "General Reasoning"
         },
         {
-          "q": "Find the odd one out: 11, 13, 17, 19, 21, 23",
-          "q_hi": "विषम ज्ञात करें: 11, 13, 17, 19, 21, 23",
-          "opts": ["11", "19", "21", "23"],
-          "opts_hi": ["11", "19", "21", "23"],
+          "q": "Find the next number in the series: 3, 9, 27, 81, ?",
+          "q_hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 3, 9, 27, 81, ?",
+          "opts": [
+            "243",
+            "324",
+            "162",
+            "216"
+          ],
+          "opts_hi": [
+            "243",
+            "324",
+            "162",
+            "216"
+          ],
+          "ans": 0,
+          "subject": "General Reasoning"
+        },
+        {
+          "q": "In a row of 31 students, Ravi is 12th from the left end. What is his position from the right end?",
+          "q_hi": "31 विद्यार्थियों की एक पंक्ति में रवि बाएँ छोर से 12वें स्थान पर है। दाएँ छोर से उसका स्थान क्या है?",
+          "opts": [
+            "20th",
+            "21st",
+            "18th",
+            "19th"
+          ],
+          "opts_hi": [
+            "20वाँ",
+            "21वाँ",
+            "18वाँ",
+            "19वाँ"
+          ],
+          "ans": 0,
+          "subject": "General Reasoning"
+        },
+        {
+          "q": "If today is Wednesday, what day of the week will it be after 45 days?",
+          "q_hi": "यदि आज बुधवार है, तो 45 दिन बाद सप्ताह का कौन-सा दिन होगा?",
+          "opts": [
+            "Monday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opts_hi": [
+            "सोमवार",
+            "शुक्रवार",
+            "शनिवार",
+            "रविवार"
+          ],
           "ans": 2,
           "subject": "General Reasoning"
         },
         {
-          "q": "Which word is correctly spelled?",
-          "q_hi": "कौन सा शब्द सही वर्तनी वाला है?",
-          "opts": ["Seperate", "Separate", "Seperete", "Seprate"],
-          "opts_hi": ["Seperate", "Separate", "Seperete", "Seprate"],
-          "ans": 1,
-          "subject": "General Hindi"
-        },
-        {
-          "q": "What is the meaning of 'Diligent'?",
-          "q_hi": "'Diligent' का अर्थ क्या है?",
-          "opts": ["Lazy", "Hardworking", "Slow", "Careless"],
-          "opts_hi": ["आलसी", "मेहनती", "धीमा", "लापरवाह"],
-          "ans": 1,
-          "subject": "General Hindi"
-        },
-        {
-          "q": "Which of the following is a conjunction?",
-          "q_hi": "निम्नलिखित में से कौन सा संयोजक (Conjunction) है?",
-          "opts": ["and", "run", "book", "fast"],
-          "opts_hi": ["and", "run", "book", "fast"],
+          "q": "What is the angle between the hour hand and the minute hand of a clock at 3:00?",
+          "q_hi": "घड़ी में 3:00 बजे घंटे की सुई और मिनट की सुई के बीच कितना कोण होता है?",
+          "opts": [
+            "90°",
+            "120°",
+            "60°",
+            "75°"
+          ],
+          "opts_hi": [
+            "90°",
+            "120°",
+            "60°",
+            "75°"
+          ],
           "ans": 0,
-          "subject": "General Hindi"
+          "subject": "General Reasoning"
         },
         {
-          "q": "What is the synonym of 'Fast'?",
-          "q_hi": "'Fast' का पर्यायवाची शब्द क्या है?",
-          "opts": ["Slow", "Quick", "Lazy", "Calm"],
-          "opts_hi": ["धीमा", "त्वरित", "आलसी", "शांत"],
-          "ans": 1,
-          "subject": "General Hindi"
+          "q": "Statements: All pens are books. All books are papers.\nConclusions:\nI. All pens are papers.\nII. All papers are books.",
+          "q_hi": "कथन: सभी पेन पुस्तकें हैं। सभी पुस्तकें कागज़ हैं।\nनिष्कर्ष:\nI. सभी पेन कागज़ हैं।\nII. सभी कागज़ पुस्तकें हैं।",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both I and II follow",
+            "Neither I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "I और II दोनों अनुसरण करते हैं",
+            "न तो I और न ही II अनुसरण करता है"
+          ],
+          "ans": 0,
+          "subject": "General Reasoning"
         }
       ]
     },
     {
       "id": "up_police_constable_3",
-      "title": "UP Police Constable Full Mock Test 3 (CBT Pattern)",
+      "title": "UP Police Constable Full Mock Test 3 (UPPRPB Pattern)",
       "duration": 120,
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "correctMarks": 2,
       "negativeMarks": 0.25,
       "questions": [
         {
-          "q": "Which of the following is the largest district of Uttar Pradesh by area?",
-          "q_hi": "उत्तर प्रदेश का क्षेत्रफल की दृष्टि से सबसे बड़ा जिला निम्नलिखित में से कौन सा है?",
-          "opts": ["Lakhimpur Kheri", "Prayagraj", "Lucknow", "Varanasi"],
-          "opts_hi": ["लखीमपुर खीरी", "प्रयागराज", "लखनऊ", "वाराणसी"],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the smallest district of Uttar Pradesh by area?",
-          "q_hi": "उत्तर प्रदेश का क्षेत्रफल की दृष्टि से सबसे छोटा जिला निम्नलिखित में से कौन सा है?",
-          "opts": ["Hathras", "Mahoba", "Ghaziabad", "Budaun"],
-          "opts_hi": ["हाथरस", "महोबा", "गाजियाबाद", "बदायूं"],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is NOT a district of Uttar Pradesh?",
-          "q_hi": "उत्तर प्रदेश का जिला निम्नलिखित में से कौन सा नहीं है?",
-          "opts": ["Gonda", "Bahraich", "Rampur", "Haldwani"],
-          "opts_hi": ["गोंडा", "बहराइच", "रामपुर", "हल्द्वानी"],
-          "ans": 3,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is NOT correctly matched with respect to the geographical features of Uttar Pradesh?",
-          "q_hi": "उत्तर प्रदेश की भौगोलिक विशेषताओं के संबंध में निम्नलिखित में से कौन सा सही सुमेलित नहीं है?",
+          "q": "Dudhwa National Park is located in which district of Uttar Pradesh?",
+          "q_hi": "दुधवा राष्ट्रीय उद्यान उत्तर प्रदेश के किस जिले में स्थित है?",
           "opts": [
-            "Vindhyachal Hills - Southern UP",
-            "Shivalik Hills - Northern UP",
-            "Bundelkhand Plateau - Eastern UP",
-            "Gangetic Plain - Central UP"
+            "Bahraich",
+            "Lakhimpur Kheri",
+            "Mirzapur",
+            "Pilibhit"
           ],
           "opts_hi": [
-            "विंध्याचल पहाड़ियाँ - दक्षिणी UP",
-            "शिवालिक पहाड़ियाँ - उत्तरी UP",
-            "बुंदेलखंड पठार - पूर्वी UP",
-            "गंगा का मैदान - मध्य UP"
+            "बहराइच",
+            "लखीमपुर खीरी",
+            "मिर्ज़ापुर",
+            "पीलीभीत"
+          ],
+          "ans": 1,
+          "subject": "General Knowledge"
+        },
+        {
+          "q": "Who founded the city of Fatehpur Sikri?",
+          "q_hi": "फ़तेहपुर सीकरी नगर की स्थापना किसने की?",
+          "opts": [
+            "Babur",
+            "Humayun",
+            "Akbar",
+            "Shah Jahan"
+          ],
+          "opts_hi": [
+            "बाबर",
+            "हुमायूँ",
+            "अकबर",
+            "शाहजहाँ"
           ],
           "ans": 2,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which of the following cities is NOT located on the banks of the River Ganga in Uttar Pradesh?",
-          "q_hi": "उत्तर प्रदेश में निम्नलिखित में से कौन सा शहर गंगा नदी के तट पर स्थित नहीं है?",
-          "opts": ["Kanpur", "Varanasi", "Prayagraj", "Lucknow"],
-          "opts_hi": ["कानपुर", "वाराणसी", "प्रयागराज", "लखनऊ"],
+          "q": "Which river is known as the 'Dakshin Ganga' (Ganga of the South)?",
+          "q_hi": "किस नदी को 'दक्षिण गंगा' कहा जाता है?",
+          "opts": [
+            "Kaveri",
+            "Mahanadi",
+            "Krishna",
+            "Godavari"
+          ],
+          "opts_hi": [
+            "कावेरी",
+            "महानदी",
+            "कृष्णा",
+            "गोदावरी"
+          ],
           "ans": 3,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which of the following is the largest producer of sugarcane in India?",
-          "q_hi": "भारत में सबसे बड़ा गन्ना उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": ["Maharashtra", "Uttar Pradesh", "Karnataka", "Tamil Nadu"],
-          "opts_hi": ["महाराष्ट्र", "उत्तर प्रदेश", "कर्नाटक", "तमिलनाडु"],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which state produces the maximum rice in India?",
-          "q_hi": "भारत में सबसे अधिक चावल उत्पादन करने वाला राज्य कौन सा है?",
-          "opts": ["Uttar Pradesh", "West Bengal", "Punjab", "Andhra Pradesh"],
-          "opts_hi": ["उत्तर प्रदेश", "पश्चिम बंगाल", "पंजाब", "आंध्र प्रदेश"],
-          "ans": 1,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which state is the largest producer of wheat in India?",
-          "q_hi": "भारत में गेहूं का सबसे बड़ा उत्पादक राज्य कौन सा है?",
-          "opts": ["Punjab", "Haryana", "Uttar Pradesh", "Madhya Pradesh"],
-          "opts_hi": ["पंजाब", "हरियाणा", "उत्तर प्रदेश", "मध्य प्रदेश"],
-          "ans": 2,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which state is the largest producer of milk in India?",
-          "q_hi": "भारत में दूध का सबसे बड़ा उत्पादक राज्य कौन सा है?",
-          "opts": ["Uttar Pradesh", "Rajasthan", "Gujarat", "Punjab"],
-          "opts_hi": ["उत्तर प्रदेश", "राजस्थान", "गुजरात", "पंजाब"],
+          "q": "How many Fundamental Rights are guaranteed to Indian citizens by the Constitution at present?",
+          "q_hi": "वर्तमान में संविधान द्वारा भारतीय नागरिकों को कितने मौलिक अधिकार प्रदान किए गए हैं?",
+          "opts": [
+            "Six",
+            "Seven",
+            "Eight",
+            "Five"
+          ],
+          "opts_hi": [
+            "छह",
+            "सात",
+            "आठ",
+            "पाँच"
+          ],
           "ans": 0,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which state is the largest producer of coal in India?",
-          "q_hi": "भारत में कोयले का सबसे बड़ा उत्पादक राज्य कौन सा है?",
-          "opts": ["Jharkhand", "Odisha", "Chhattisgarh", "West Bengal"],
-          "opts_hi": ["झारखंड", "ओडिशा", "छत्तीसगढ़", "पश्चिम बंगाल"],
+          "q": "What is the SI unit of force?",
+          "q_hi": "बल का SI मात्रक क्या है?",
+          "opts": [
+            "Newton",
+            "Pascal",
+            "Joule",
+            "Watt"
+          ],
+          "opts_hi": [
+            "न्यूटन",
+            "पास्कल",
+            "जूल",
+            "वाट"
+          ],
           "ans": 0,
           "subject": "General Knowledge"
         },
         {
-          "q": "A sum of money doubles in 5 years at simple interest. What is the rate of interest?",
-          "q_hi": "एक धनराशि साधारण ब्याज पर 5 वर्षों में दोगुनी हो जाती है। ब्याज की दर क्या है?",
-          "opts": ["10%", "15%", "20%", "25%"],
-          "opts_hi": ["10%", "15%", "20%", "25%"],
-          "ans": 2,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "The perimeter of a rectangle is 40 cm. If its length is 12 cm, find its breadth.",
-          "q_hi": "एक आयत का परिमाप 40 सेमी है। यदि इसकी लंबाई 12 सेमी है, तो इसकी चौड़ाई ज्ञात करें।",
-          "opts": ["6 cm", "8 cm", "10 cm", "12 cm"],
-          "opts_hi": ["6 सेमी", "8 सेमी", "10 सेमी", "12 सेमी"],
-          "ans": 1,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "Find the value of 2³ × 3².",
-          "q_hi": "2³ × 3² का मान ज्ञात करें।",
-          "opts": ["36", "48", "72", "108"],
-          "opts_hi": ["36", "48", "72", "108"],
-          "ans": 2,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "What is the value of (1 + tan²θ)?",
-          "q_hi": "(1 + tan²θ) का मान क्या है?",
-          "opts": ["sec²θ", "cosec²θ", "cot²θ", "sin²θ"],
-          "opts_hi": ["sec²θ", "cosec²θ", "cot²θ", "sin²θ"],
+          "q": "The single emergency helpline number for police, fire and ambulance services in India (ERSS) is:",
+          "q_hi": "भारत में पुलिस, अग्निशमन और एम्बुलेंस सेवाओं के लिए एकल आपातकालीन हेल्पलाइन नंबर (ERSS) कौन-सा है?",
+          "opts": [
+            "112",
+            "100",
+            "101",
+            "108"
+          ],
+          "opts_hi": [
+            "112",
+            "100",
+            "101",
+            "108"
+          ],
           "ans": 0,
-          "subject": "Mathematics"
+          "subject": "General Knowledge"
         },
         {
-          "q": "What is the mean of 2, 4, 6, 8, 10?",
-          "q_hi": "2, 4, 6, 8, 10 का माध्य क्या है?",
-          "opts": ["4", "5", "6", "7"],
-          "opts_hi": ["4", "5", "6", "7"],
+          "q": "Identify the type of compound (samas) in the word 'पीतांबर'.",
+          "q_hi": "'पीतांबर' शब्द में कौन-सा समास है?",
+          "opts": [
+            "द्विगु",
+            "तत्पुरुष",
+            "बहुव्रीहि",
+            "कर्मधारय"
+          ],
+          "opts_hi": [
+            "द्विगु",
+            "तत्पुरुष",
+            "बहुव्रीहि",
+            "कर्मधारय"
+          ],
           "ans": 2,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "Choose the tatsam form of the word 'मोती'.",
+          "q_hi": "'मोती' शब्द का तत्सम रूप चुनिए।",
+          "opts": [
+            "हीरक",
+            "मौक्तिक",
+            "रत्न",
+            "मणि"
+          ],
+          "opts_hi": [
+            "हीरक",
+            "मौक्तिक",
+            "रत्न",
+            "मणि"
+          ],
+          "ans": 1,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "Which of the following words is masculine?",
+          "q_hi": "निम्नलिखित में से कौन-सा शब्द पुल्लिंग है?",
+          "opts": [
+            "दही",
+            "बात",
+            "चिट्ठी",
+            "रोटी"
+          ],
+          "opts_hi": [
+            "दही",
+            "बात",
+            "चिट्ठी",
+            "रोटी"
+          ],
+          "ans": 0,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "What is the meaning of the idiom 'अंगूठा दिखाना'?",
+          "q_hi": "मुहावरे 'अंगूठा दिखाना' का अर्थ क्या है?",
+          "opts": [
+            "अंगूठा दिखाकर पूछना",
+            "ऐन मौके पर साफ़ इनकार कर देना",
+            "उँगली से इशारा करना",
+            "अपमान सहना"
+          ],
+          "opts_hi": [
+            "अंगूठा दिखाकर पूछना",
+            "ऐन मौके पर साफ़ इनकार कर देना",
+            "उँगली से इशारा करना",
+            "अपमान सहना"
+          ],
+          "ans": 1,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "The word 'कनक' has which two meanings?",
+          "q_hi": "'कनक' शब्द के कौन-से दो अर्थ हैं?",
+          "opts": [
+            "सोना और धतूरा",
+            "आम और आँख",
+            "चाँदी और लोहा",
+            "जल और अग्नि"
+          ],
+          "opts_hi": [
+            "सोना और धतूरा",
+            "आम और आँख",
+            "चाँदी और लोहा",
+            "जल और अग्नि"
+          ],
+          "ans": 0,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "Who is the author of 'Madhushala'?",
+          "q_hi": "'मधुशाला' के रचयिता कौन हैं?",
+          "opts": [
+            "Harivansh Rai Bachchan",
+            "Ramdhari Singh 'Dinkar'",
+            "Agyeya",
+            "Maithilisharan Gupt"
+          ],
+          "opts_hi": [
+            "हरिवंशराय बच्चन",
+            "रामधारी सिंह 'दिनकर'",
+            "अज्ञेय",
+            "मैथिलीशरण गुप्त"
+          ],
+          "ans": 0,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "What is the value of 15² − 13²?",
+          "q_hi": "15² − 13² का मान क्या है?",
+          "opts": [
+            "64",
+            "46",
+            "52",
+            "56"
+          ],
+          "opts_hi": [
+            "64",
+            "46",
+            "52",
+            "56"
+          ],
+          "ans": 3,
           "subject": "Mathematics"
         },
         {
-          "q": "A man buys a watch for ₹500 and sells it at a profit of 20%. What is the selling price?",
-          "q_hi": "एक व्यक्ति ₹500 में एक घड़ी खरीदता है और उसे 20% लाभ पर बेचता है। विक्रय मूल्य क्या है?",
-          "opts": ["₹550", "₹600", "₹650", "₹700"],
-          "opts_hi": ["₹550", "₹600", "₹650", "₹700"],
+          "q": "What is the compound interest on ₹10,000 at 10% per annum for 2 years, compounded annually?",
+          "q_hi": "₹10,000 पर 10% वार्षिक दर से 2 वर्षों का वार्षिक चक्रवृद्धि ब्याज कितना होगा?",
+          "opts": [
+            "₹2,000",
+            "₹2,100",
+            "₹2,200",
+            "₹2,400"
+          ],
+          "opts_hi": [
+            "₹2,000",
+            "₹2,100",
+            "₹2,200",
+            "₹2,400"
+          ],
           "ans": 1,
           "subject": "Mathematics"
         },
         {
-          "q": "Find the value of log₂ 32.",
-          "q_hi": "log₂ 32 का मान ज्ञात करें।",
-          "opts": ["3", "4", "5", "6"],
-          "opts_hi": ["3", "4", "5", "6"],
+          "q": "A and B invest ₹6,000 and ₹9,000 respectively in a business. In what ratio will they share the profit?",
+          "q_hi": "A और B किसी व्यवसाय में क्रमशः ₹6,000 और ₹9,000 का निवेश करते हैं। वे लाभ को किस अनुपात में बाँटेंगे?",
+          "opts": [
+            "3 : 2",
+            "1 : 2",
+            "3 : 4",
+            "2 : 3"
+          ],
+          "opts_hi": [
+            "3 : 2",
+            "1 : 2",
+            "3 : 4",
+            "2 : 3"
+          ],
+          "ans": 3,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "The speed of a boat in still water is 10 km/h and the speed of the stream is 2 km/h. How much time will it take to travel 48 km downstream?",
+          "q_hi": "शांत जल में नाव की चाल 10 km/h और धारा की चाल 2 km/h है। धारा के अनुकूल 48 km जाने में कितना समय लगेगा?",
+          "opts": [
+            "6 hours",
+            "3 hours",
+            "4 hours",
+            "5 hours"
+          ],
+          "opts_hi": [
+            "6 घंटे",
+            "3 घंटे",
+            "4 घंटे",
+            "5 घंटे"
+          ],
           "ans": 2,
           "subject": "Mathematics"
         },
         {
-          "q": "Select the correct option: 2, 3, 5, 7, 11, ?",
-          "q_hi": "सही विकल्प चुनें: 2, 3, 5, 7, 11, ?",
-          "opts": ["12", "13", "14", "15"],
-          "opts_hi": ["12", "13", "14", "15"],
+          "q": "What is the HCF of 36 and 60?",
+          "q_hi": "36 और 60 का म.स. (HCF) क्या है?",
+          "opts": [
+            "18",
+            "24",
+            "6",
+            "12"
+          ],
+          "opts_hi": [
+            "18",
+            "24",
+            "6",
+            "12"
+          ],
+          "ans": 3,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "If x + 1/x = 5, what is the value of x² + 1/x²?",
+          "q_hi": "यदि x + 1/x = 5 है, तो x² + 1/x² का मान क्या है?",
+          "opts": [
+            "27",
+            "21",
+            "23",
+            "25"
+          ],
+          "opts_hi": [
+            "27",
+            "21",
+            "23",
+            "25"
+          ],
+          "ans": 2,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "The perimeter of a rectangle is 56 cm and its length is 16 cm. What is its area?",
+          "q_hi": "एक आयत का परिमाप 56 cm और उसकी लंबाई 16 cm है। उसका क्षेत्रफल क्या है?",
+          "opts": [
+            "224 cm²",
+            "160 cm²",
+            "176 cm²",
+            "192 cm²"
+          ],
+          "opts_hi": [
+            "224 cm²",
+            "160 cm²",
+            "176 cm²",
+            "192 cm²"
+          ],
+          "ans": 3,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "Find the odd one out: 8, 27, 64, 100",
+          "q_hi": "विषम को छाँटिए: 8, 27, 64, 100",
+          "opts": [
+            "64",
+            "100",
+            "8",
+            "27"
+          ],
+          "opts_hi": [
+            "64",
+            "100",
+            "8",
+            "27"
+          ],
           "ans": 1,
           "subject": "General Reasoning"
         },
         {
-          "q": "What comes next in the series? 2, 6, 18, 54, 162, ?",
-          "q_hi": "श्रृंखला में आगे क्या आएगा? 2, 6, 18, 54, 162, ?",
-          "opts": ["324", "432", "486", "540"],
-          "opts_hi": ["324", "432", "486", "540"],
+          "q": "Pen : Write :: Knife : ?",
+          "q_hi": "पेन : लिखना :: चाकू : ?",
+          "opts": [
+            "Steel",
+            "Cut",
+            "Sharp",
+            "Kitchen"
+          ],
+          "opts_hi": [
+            "इस्पात",
+            "काटना",
+            "तेज़",
+            "रसोई"
+          ],
+          "ans": 1,
+          "subject": "General Reasoning"
+        },
+        {
+          "q": "In a certain code language, 'MOTHER' is written as 'NPUIFS'. How will 'SISTER' be written in that code?",
+          "q_hi": "एक निश्चित कूट भाषा में 'MOTHER' को 'NPUIFS' लिखा जाता है। उसी कूट में 'SISTER' को कैसे लिखा जाएगा?",
+          "opts": [
+            "SJTUFS",
+            "TITUFS",
+            "TJTUFS",
+            "TJSUFS"
+          ],
+          "opts_hi": [
+            "SJTUFS",
+            "TITUFS",
+            "TJTUFS",
+            "TJSUFS"
+          ],
           "ans": 2,
           "subject": "General Reasoning"
         },
         {
-          "q": "Select the option that is related to the third term in the same way as the second term is related to the first term. Earth : Planet :: Sun : ?",
-          "q_hi": "उस विकल्प का चयन करें जो तीसरे पद से उसी प्रकार संबंधित है जैसे दूसरा पद पहले पद से संबंधित है। Earth : Planet :: Sun : ?",
-          "opts": ["Star", "Galaxy", "Moon", "Satellite"],
-          "opts_hi": ["तारा", "आकाशगंगा", "चंद्रमा", "उपग्रह"],
+          "q": "A is the brother of B. B is the sister of C. C is the father of D. How is A related to D?",
+          "q_hi": "A, B का भाई है। B, C की बहन है। C, D का पिता है। A, D का क्या लगता है?",
+          "opts": [
+            "Brother",
+            "Grandfather",
+            "Father",
+            "Uncle"
+          ],
+          "opts_hi": [
+            "भाई",
+            "दादा/नाना",
+            "पिता",
+            "चाचा/मामा"
+          ],
+          "ans": 3,
+          "subject": "General Reasoning"
+        },
+        {
+          "q": "Facing east, a man turns right, then turns right again, and then turns left. In which direction is he facing now?",
+          "q_hi": "पूर्व की ओर मुख किए हुए एक व्यक्ति दाएँ मुड़ता है, फिर दोबारा दाएँ मुड़ता है और फिर बाएँ मुड़ता है। अब उसका मुख किस दिशा में है?",
+          "opts": [
+            "South",
+            "East",
+            "West",
+            "North"
+          ],
+          "opts_hi": [
+            "दक्षिण",
+            "पूर्व",
+            "पश्चिम",
+            "उत्तर"
+          ],
           "ans": 0,
           "subject": "General Reasoning"
         },
         {
-          "q": "What is the meaning of 'Benevolent'?",
-          "q_hi": "'Benevolent' का अर्थ क्या है?",
-          "opts": ["Cruel", "Kind", "Angry", "Sad"],
-          "opts_hi": ["क्रूर", "दयालु", "क्रोधित", "उदास"],
-          "ans": 1,
-          "subject": "General Hindi"
-        },
-        {
-          "q": "What is the antonym of 'Beautiful'?",
-          "q_hi": "'Beautiful' का विलोम शब्द क्या है?",
-          "opts": ["Ugly", "Pretty", "Lovely", "Attractive"],
-          "opts_hi": ["बदसूरत", "सुंदर", "प्यारा", "आकर्षक"],
-          "ans": 0,
-          "subject": "General Hindi"
-        },
-        {
-          "q": "What is the plural of 'Child'?",
-          "q_hi": "'Child' का बहुवचन क्या है?",
-          "opts": ["Childs", "Children", "Childes", "Childen"],
-          "opts_hi": ["Childs", "Children", "Childes", "Childen"],
-          "ans": 1,
-          "subject": "General Hindi"
-        },
-        {
-          "q": "Which of the following is a proper noun?",
-          "q_hi": "निम्नलिखित में से कौन सा व्यक्तिवाचक संज्ञा है?",
-          "opts": ["City", "Country", "India", "River"],
-          "opts_hi": ["City", "Country", "India", "River"],
+          "q": "Find the next number in the series: 5, 11, 23, 47, ?",
+          "q_hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 5, 11, 23, 47, ?",
+          "opts": [
+            "91",
+            "93",
+            "95",
+            "97"
+          ],
+          "opts_hi": [
+            "91",
+            "93",
+            "95",
+            "97"
+          ],
           "ans": 2,
-          "subject": "General Hindi"
-        },
-        {
-          "q": "Choose the correct article: She is _______ best student in the class.",
-          "q_hi": "सही आर्टिकल चुनें: She is _______ best student in the class.",
-          "opts": ["a", "an", "the", "No article"],
-          "opts_hi": ["a", "an", "the", "No article"],
-          "ans": 2,
-          "subject": "General Hindi"
+          "subject": "General Reasoning"
         }
       ]
     },
     {
       "id": "up_police_constable_4",
-      "title": "UP Police Constable Full Mock Test 4 (CBT Pattern)",
+      "title": "UP Police Constable Full Mock Test 4 (UPPRPB Pattern)",
       "duration": 120,
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "correctMarks": 2,
       "negativeMarks": 0.25,
       "questions": [
         {
-          "q": "Which of the following is the largest district of Uttar Pradesh by area?",
-          "q_hi": "उत्तर प्रदेश का क्षेत्रफल की दृष्टि से सबसे बड़ा जिला निम्नलिखित में से कौन सा है?",
-          "opts": ["Lakhimpur Kheri", "Prayagraj", "Lucknow", "Varanasi"],
-          "opts_hi": ["लखीमपुर खीरी", "प्रयागराज", "लखनऊ", "वाराणसी"],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is the smallest district of Uttar Pradesh by area?",
-          "q_hi": "उत्तर प्रदेश का क्षेत्रफल की दृष्टि से सबसे छोटा जिला निम्नलिखित में से कौन सा है?",
-          "opts": ["Hathras", "Mahoba", "Ghaziabad", "Budaun"],
-          "opts_hi": ["हाथरस", "महोबा", "गाजियाबाद", "बदायूं"],
-          "ans": 0,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is NOT a district of Uttar Pradesh?",
-          "q_hi": "उत्तर प्रदेश का जिला निम्नलिखित में से कौन सा नहीं है?",
-          "opts": ["Gonda", "Bahraich", "Rampur", "Haldwani"],
-          "opts_hi": ["गोंडा", "बहराइच", "रामपुर", "हल्द्वानी"],
-          "ans": 3,
-          "subject": "General Knowledge"
-        },
-        {
-          "q": "Which of the following is NOT correctly matched with respect to the geographical features of Uttar Pradesh?",
-          "q_hi": "उत्तर प्रदेश की भौगोलिक विशेषताओं के संबंध में निम्नलिखित में से कौन सा सही सुमेलित नहीं है?",
+          "q": "The State bird of Uttar Pradesh is:",
+          "q_hi": "उत्तर प्रदेश का राज्य पक्षी है:",
           "opts": [
-            "Vindhyachal Hills - Southern UP",
-            "Shivalik Hills - Northern UP",
-            "Bundelkhand Plateau - Eastern UP",
-            "Gangetic Plain - Central UP"
+            "Parrot",
+            "Peacock",
+            "Sarus Crane",
+            "Koel"
           ],
           "opts_hi": [
-            "विंध्याचल पहाड़ियाँ - दक्षिणी UP",
-            "शिवालिक पहाड़ियाँ - उत्तरी UP",
-            "बुंदेलखंड पठार - पूर्वी UP",
-            "गंगा का मैदान - मध्य UP"
+            "तोता",
+            "मोर",
+            "सारस क्रेन",
+            "कोयल"
           ],
           "ans": 2,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which of the following cities is NOT located on the banks of the River Ganga in Uttar Pradesh?",
-          "q_hi": "उत्तर प्रदेश में निम्नलिखित में से कौन सा शहर गंगा नदी के तट पर स्थित नहीं है?",
-          "opts": ["Kanpur", "Varanasi", "Prayagraj", "Lucknow"],
-          "opts_hi": ["कानपुर", "वाराणसी", "प्रयागराज", "लखनऊ"],
+          "q": "Which of the following districts of Uttar Pradesh shares an international border with Nepal?",
+          "q_hi": "उत्तर प्रदेश का निम्नलिखित में से कौन-सा जिला नेपाल के साथ अंतरराष्ट्रीय सीमा साझा करता है?",
+          "opts": [
+            "Maharajganj",
+            "Azamgarh",
+            "Gorakhpur",
+            "Deoria"
+          ],
+          "opts_hi": [
+            "महराजगंज",
+            "आज़मगढ़",
+            "गोरखपुर",
+            "देवरिया"
+          ],
+          "ans": 0,
+          "subject": "General Knowledge"
+        },
+        {
+          "q": "The principal seat of the High Court of Uttar Pradesh is at:",
+          "q_hi": "उत्तर प्रदेश के उच्च न्यायालय की मुख्य पीठ कहाँ स्थित है?",
+          "opts": [
+            "Kanpur",
+            "Varanasi",
+            "Lucknow",
+            "Prayagraj"
+          ],
+          "opts_hi": [
+            "कानपुर",
+            "वाराणसी",
+            "लखनऊ",
+            "प्रयागराज"
+          ],
           "ans": 3,
           "subject": "General Knowledge"
         },
         {
-          "q": "Who was the first Chief Minister of Uttar Pradesh?",
-          "q_hi": "उत्तर प्रदेश के पहले मुख्यमंत्री कौन थे?",
-          "opts": ["Govind Ballabh Pant", "Sampurnanand", "C.B. Gupta", "Charan Singh"],
-          "opts_hi": ["गोविंद बल्लभ पंत", "संपूर्णानंद", "सी.बी. गुप्ता", "चरण सिंह"],
+          "q": "Article 21 of the Indian Constitution deals with:",
+          "q_hi": "भारतीय संविधान का अनुच्छेद 21 किससे संबंधित है?",
+          "opts": [
+            "Protection of life and personal liberty",
+            "Right to constitutional remedies",
+            "Right to equality",
+            "Freedom of speech"
+          ],
+          "opts_hi": [
+            "प्राण और दैहिक स्वतंत्रता का संरक्षण",
+            "संवैधानिक उपचारों का अधिकार",
+            "समता का अधिकार",
+            "वाक्-स्वातंत्र्य"
+          ],
           "ans": 0,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which of the following is the largest producer of tea in India?",
-          "q_hi": "भारत में चाय का सबसे बड़ा उत्पादक राज्य निम्नलिखित में से कौन सा है?",
-          "opts": ["West Bengal", "Assam", "Tamil Nadu", "Kerala"],
-          "opts_hi": ["पश्चिम बंगाल", "असम", "तमिलनाडु", "केरल"],
+          "q": "Chandrayaan-3 made a soft landing near the Moon's south pole in which year?",
+          "q_hi": "चंद्रयान-3 ने किस वर्ष चंद्रमा के दक्षिणी ध्रुव के पास सॉफ़्ट लैंडिंग की?",
+          "opts": [
+            "2021",
+            "2023",
+            "2024",
+            "2019"
+          ],
+          "opts_hi": [
+            "2021",
+            "2023",
+            "2024",
+            "2019"
+          ],
           "ans": 1,
           "subject": "General Knowledge"
         },
         {
-          "q": "Which state is the largest producer of jute in India?",
-          "q_hi": "भारत में जूट का सबसे बड़ा उत्पादक राज्य कौन सा है?",
-          "opts": ["West Bengal", "Bihar", "Assam", "Andhra Pradesh"],
-          "opts_hi": ["पश्चिम बंगाल", "बिहार", "असम", "आंध्र प्रदेश"],
+          "q": "The Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 has replaced which earlier law?",
+          "q_hi": "भारतीय नागरिक सुरक्षा संहिता (BNSS), 2023 ने किस पूर्ववर्ती कानून का स्थान लिया है?",
+          "opts": [
+            "Police Act, 1861",
+            "Indian Penal Code, 1860",
+            "Code of Criminal Procedure, 1973",
+            "Indian Evidence Act, 1872"
+          ],
+          "opts_hi": [
+            "पुलिस अधिनियम, 1861",
+            "भारतीय दंड संहिता, 1860",
+            "दंड प्रक्रिया संहिता, 1973",
+            "भारतीय साक्ष्य अधिनियम, 1872"
+          ],
+          "ans": 2,
+          "subject": "General Knowledge"
+        },
+        {
+          "q": "Identify the type of compound (samas) in the word 'राजपुत्र'.",
+          "q_hi": "'राजपुत्र' शब्द में कौन-सा समास है?",
+          "opts": [
+            "तत्पुरुष",
+            "अव्ययीभाव",
+            "बहुव्रीहि",
+            "द्वंद्व"
+          ],
+          "opts_hi": [
+            "तत्पुरुष",
+            "अव्ययीभाव",
+            "बहुव्रीहि",
+            "द्वंद्व"
+          ],
           "ans": 0,
-          "subject": "General Knowledge"
+          "subject": "General Hindi"
         },
         {
-          "q": "Which state is the largest producer of cotton in India?",
-          "q_hi": "भारत में कपास का सबसे बड़ा उत्पादक राज्य कौन सा है?",
-          "opts": ["Maharashtra", "Gujarat", "Tamil Nadu", "Andhra Pradesh"],
-          "opts_hi": ["महाराष्ट्र", "गुजरात", "तमिलनाडु", "आंध्र प्रदेश"],
+          "q": "Choose the correct splitting (sandhi-viched) of the word 'सूर्योदय'.",
+          "q_hi": "'सूर्योदय' शब्द का सही संधि-विच्छेद चुनिए।",
+          "opts": [
+            "सूर्य + दय",
+            "सूर्यो + दय",
+            "सूर + योदय",
+            "सूर्य + उदय"
+          ],
+          "opts_hi": [
+            "सूर्य + दय",
+            "सूर्यो + दय",
+            "सूर + योदय",
+            "सूर्य + उदय"
+          ],
+          "ans": 3,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "Choose the antonym of the word 'आस्तिक'.",
+          "q_hi": "'आस्तिक' शब्द का विलोम चुनिए।",
+          "opts": [
+            "भक्त",
+            "नास्तिक",
+            "अनास्तिक",
+            "विश्वासी"
+          ],
+          "opts_hi": [
+            "भक्त",
+            "नास्तिक",
+            "अनास्तिक",
+            "विश्वासी"
+          ],
           "ans": 1,
-          "subject": "General Knowledge"
+          "subject": "General Hindi"
         },
         {
-          "q": "Which state is the largest producer of spices in India?",
-          "q_hi": "भारत में मसालों का सबसे बड़ा उत्पादक राज्य कौन सा है?",
-          "opts": ["Kerala", "Andhra Pradesh", "Karnataka", "Tamil Nadu"],
-          "opts_hi": ["केरल", "आंध्र प्रदेश", "कर्नाटक", "तमिलनाडु"],
+          "q": "What is the meaning of the idiom 'चुल्लू भर पानी में डूब मरना'?",
+          "q_hi": "मुहावरे 'चुल्लू भर पानी में डूब मरना' का अर्थ क्या है?",
+          "opts": [
+            "आत्महत्या करना",
+            "बहुत ग़रीब होना",
+            "बहुत प्यासा होना",
+            "अत्यंत लज्जित होना"
+          ],
+          "opts_hi": [
+            "आत्महत्या करना",
+            "बहुत ग़रीब होना",
+            "बहुत प्यासा होना",
+            "अत्यंत लज्जित होना"
+          ],
+          "ans": 3,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "Choose the one word that can replace the phrase 'जिसका कोई शत्रु न जन्मा हो'.",
+          "q_hi": "'जिसका कोई शत्रु न जन्मा हो' के लिए एक शब्द चुनिए।",
+          "opts": [
+            "शत्रुघ्न",
+            "अजातशत्रु",
+            "अरिंदम",
+            "सर्वशत्रु"
+          ],
+          "opts_hi": [
+            "शत्रुघ्न",
+            "अजातशत्रु",
+            "अरिंदम",
+            "सर्वशत्रु"
+          ],
+          "ans": 1,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "Who is the author of the novel 'Chandrakanta'?",
+          "q_hi": "'चंद्रकांता' उपन्यास के लेखक कौन हैं?",
+          "opts": [
+            "Premchand",
+            "Jainendra Kumar",
+            "Devaki Nandan Khatri",
+            "Bharatendu Harishchandra"
+          ],
+          "opts_hi": [
+            "प्रेमचंद",
+            "जैनेंद्र कुमार",
+            "देवकीनंदन खत्री",
+            "भारतेंदु हरिश्चंद्र"
+          ],
+          "ans": 2,
+          "subject": "General Hindi"
+        },
+        {
+          "q": "20% of a number is 48. What is 45% of the same number?",
+          "q_hi": "किसी संख्या का 20% 48 है। उसी संख्या का 45% कितना होगा?",
+          "opts": [
+            "96",
+            "108",
+            "120",
+            "132"
+          ],
+          "opts_hi": [
+            "96",
+            "108",
+            "120",
+            "132"
+          ],
+          "ans": 1,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "The average of 10 numbers is 24. When one number is removed, the average of the remaining numbers becomes 22. What is the number removed?",
+          "q_hi": "10 संख्याओं का औसत 24 है। एक संख्या हटाने पर शेष संख्याओं का औसत 22 हो जाता है। हटाई गई संख्या कौन-सी है?",
+          "opts": [
+            "38",
+            "40",
+            "42",
+            "44"
+          ],
+          "opts_hi": [
+            "38",
+            "40",
+            "42",
+            "44"
+          ],
+          "ans": 2,
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A pipe can fill a tank in 12 hours, but due to a leak it takes 15 hours. In how many hours can the leak alone empty the full tank?",
+          "q_hi": "एक पाइप किसी टंकी को 12 घंटे में भर सकता है, लेकिन रिसाव के कारण उसे 15 घंटे लगते हैं। केवल रिसाव भरी टंकी को कितने घंटे में खाली कर देगा?",
+          "opts": [
+            "60 hours",
+            "75 hours",
+            "90 hours",
+            "45 hours"
+          ],
+          "opts_hi": [
+            "60 घंटे",
+            "75 घंटे",
+            "90 घंटे",
+            "45 घंटे"
+          ],
           "ans": 0,
-          "subject": "General Knowledge"
+          "subject": "Mathematics"
         },
         {
-          "q": "What is the area of a circle with radius 7 cm? (Take π = 22/7)",
-          "q_hi": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल क्या है? (π = 22/7 लें)",
-          "opts": ["144 cm²", "154 cm²", "164 cm²", "174 cm²"],
-          "opts_hi": ["144 सेमी²", "154 सेमी²", "164 सेमी²", "174 सेमी²"],
+          "q": "The marked price of an article is ₹500 and a discount of 12% is given. What is the selling price?",
+          "q_hi": "एक वस्तु का अंकित मूल्य ₹500 है और उस पर 12% की छूट दी जाती है। विक्रय मूल्य क्या है?",
+          "opts": [
+            "₹430",
+            "₹440",
+            "₹450",
+            "₹420"
+          ],
+          "opts_hi": [
+            "₹430",
+            "₹440",
+            "₹450",
+            "₹420"
+          ],
           "ans": 1,
           "subject": "Mathematics"
         },
         {
-          "q": "A sum of money doubles in 5 years at simple interest. What is the rate of interest?",
-          "q_hi": "एक धनराशि साधारण ब्याज पर 5 वर्षों में दोगुनी हो जाती है। ब्याज की दर क्या है?",
-          "opts": ["10%", "15%", "20%", "25%"],
-          "opts_hi": ["10%", "15%", "20%", "25%"],
+          "q": "What is the sum of the first 20 natural numbers?",
+          "q_hi": "पहली 20 प्राकृत संख्याओं का योग क्या है?",
+          "opts": [
+            "200",
+            "205",
+            "210",
+            "220"
+          ],
+          "opts_hi": [
+            "200",
+            "205",
+            "210",
+            "220"
+          ],
           "ans": 2,
           "subject": "Mathematics"
         },
         {
-          "q": "The perimeter of a rectangle is 40 cm. If its length is 12 cm, find its breadth.",
-          "q_hi": "एक आयत का परिमाप 40 सेमी है। यदि इसकी लंबाई 12 सेमी है, तो इसकी चौड़ाई ज्ञात करें।",
-          "opts": ["6 cm", "8 cm", "10 cm", "12 cm"],
-          "opts_hi": ["6 सेमी", "8 सेमी", "10 सेमी", "12 सेमी"],
-          "ans": 1,
+          "q": "A car travels 240 km in 4 hours. At the same speed, how far will it travel in 7 hours?",
+          "q_hi": "एक कार 4 घंटे में 240 km चलती है। उसी चाल से वह 7 घंटे में कितनी दूरी तय करेगी?",
+          "opts": [
+            "450 km",
+            "380 km",
+            "400 km",
+            "420 km"
+          ],
+          "opts_hi": [
+            "450 km",
+            "380 km",
+            "400 km",
+            "420 km"
+          ],
+          "ans": 3,
           "subject": "Mathematics"
         },
         {
-          "q": "Find the value of 2³ × 3².",
-          "q_hi": "2³ × 3² का मान ज्ञात करें।",
-          "opts": ["36", "48", "72", "108"],
-          "opts_hi": ["36", "48", "72", "108"],
-          "ans": 2,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "What is the value of (1 + tan²θ)?",
-          "q_hi": "(1 + tan²θ) का मान क्या है?",
-          "opts": ["sec²θ", "cosec²θ", "cot²θ", "sin²θ"],
-          "opts_hi": ["sec²θ", "cosec²θ", "cot²θ", "sin²θ"],
+          "q": "Find the next number in the series: 7, 14, 28, 56, ?",
+          "q_hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 7, 14, 28, 56, ?",
+          "opts": [
+            "112",
+            "120",
+            "84",
+            "98"
+          ],
+          "opts_hi": [
+            "112",
+            "120",
+            "84",
+            "98"
+          ],
           "ans": 0,
-          "subject": "Mathematics"
+          "subject": "General Reasoning"
         },
         {
-          "q": "What is the mean of 2, 4, 6, 8, 10?",
-          "q_hi": "2, 4, 6, 8, 10 का माध्य क्या है?",
-          "opts": ["4", "5", "6", "7"],
-          "opts_hi": ["4", "5", "6", "7"],
-          "ans": 2,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "A man buys a watch for ₹500 and sells it at a profit of 20%. What is the selling price?",
-          "q_hi": "एक व्यक्ति ₹500 में एक घड़ी खरीदता है और उसे 20% लाभ पर बेचता है। विक्रय मूल्य क्या है?",
-          "opts": ["₹550", "₹600", "₹650", "₹700"],
-          "opts_hi": ["₹550", "₹600", "₹650", "₹700"],
-          "ans": 1,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "Find the value of log₂ 32.",
-          "q_hi": "log₂ 32 का मान ज्ञात करें।",
-          "opts": ["3", "4", "5", "6"],
-          "opts_hi": ["3", "4", "5", "6"],
-          "ans": 2,
-          "subject": "Mathematics"
-        },
-        {
-          "q": "Select the correct option: 2, 3, 5, 7, 11, ?",
-          "q_hi": "सही विकल्प चुनें: 2, 3, 5, 7, 11, ?",
-          "opts": ["12", "13", "14", "15"],
-          "opts_hi": ["12", "13", "14", "15"],
+          "q": "Delhi : India :: Lucknow : ?",
+          "q_hi": "दिल्ली : भारत :: लखनऊ : ?",
+          "opts": [
+            "Uttarakhand",
+            "Uttar Pradesh",
+            "Madhya Pradesh",
+            "Bihar"
+          ],
+          "opts_hi": [
+            "उत्तराखंड",
+            "उत्तर प्रदेश",
+            "मध्य प्रदेश",
+            "बिहार"
+          ],
           "ans": 1,
           "subject": "General Reasoning"
         },
         {
-          "q": "What comes next in the series? 2, 6, 18, 54, 162, ?",
-          "q_hi": "श्रृंखला में आगे क्या आएगा? 2, 6, 18, 54, 162, ?",
-          "opts": ["324", "432", "486", "540"],
-          "opts_hi": ["324", "432", "486", "540"],
+          "q": "Find the odd one out: Lion, Tiger, Leopard, Cow",
+          "q_hi": "विषम को छाँटिए: शेर, बाघ, तेंदुआ, गाय",
+          "opts": [
+            "Tiger",
+            "Leopard",
+            "Cow",
+            "Lion"
+          ],
+          "opts_hi": [
+            "बाघ",
+            "तेंदुआ",
+            "गाय",
+            "शेर"
+          ],
           "ans": 2,
           "subject": "General Reasoning"
         },
         {
-          "q": "Select the option that is related to the third term in the same way as the second term is related to the first term. Earth : Planet :: Sun : ?",
-          "q_hi": "उस विकल्प का चयन करें जो तीसरे पद से उसी प्रकार संबंधित है जैसे दूसरा पद पहले पद से संबंधित है। Earth : Planet :: Sun : ?",
-          "opts": ["Star", "Galaxy", "Moon", "Satellite"],
-          "opts_hi": ["तारा", "आकाशगंगा", "चंद्रमा", "उपग्रह"],
+          "q": "What is the sum of the alphabetical position values of the letters of the word 'BAG'? (A = 1, B = 2, ...)",
+          "q_hi": "शब्द 'BAG' के अक्षरों के वर्णमाला क्रम-मानों का योग क्या है? (A = 1, B = 2, ...)",
+          "opts": [
+            "11",
+            "8",
+            "9",
+            "10"
+          ],
+          "opts_hi": [
+            "11",
+            "8",
+            "9",
+            "10"
+          ],
+          "ans": 3,
+          "subject": "General Reasoning"
+        },
+        {
+          "q": "A is taller than B, B is taller than C, and D is taller than A. Who is the shortest?",
+          "q_hi": "A, B से लंबा है, B, C से लंबा है और D, A से लंबा है। सबसे छोटा कौन है?",
+          "opts": [
+            "C",
+            "D",
+            "A",
+            "B"
+          ],
+          "opts_hi": [
+            "C",
+            "D",
+            "A",
+            "B"
+          ],
           "ans": 0,
           "subject": "General Reasoning"
         },
         {
-          "q": "What is the meaning of 'Benevolent'?",
-          "q_hi": "'Benevolent' का अर्थ क्या है?",
-          "opts": ["Cruel", "Kind", "Angry", "Sad"],
-          "opts_hi": ["क्रूर", "दयालु", "क्रोधित", "उदास"],
-          "ans": 1,
-          "subject": "General Hindi"
+          "q": "Starting from a point, a girl walks 8 m towards the south, then turns west and walks 15 m. How far is she from the starting point?",
+          "q_hi": "एक बिंदु से शुरू करके एक लड़की दक्षिण की ओर 8 m चलती है, फिर पश्चिम की ओर मुड़कर 15 m चलती है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+          "opts": [
+            "20 m",
+            "23 m",
+            "15 m",
+            "17 m"
+          ],
+          "opts_hi": [
+            "20 m",
+            "23 m",
+            "15 m",
+            "17 m"
+          ],
+          "ans": 3,
+          "subject": "General Reasoning"
         },
         {
-          "q": "What is the antonym of 'Beautiful'?",
-          "q_hi": "'Beautiful' का विलोम शब्द क्या है?",
-          "opts": ["Ugly", "Pretty", "Lovely", "Attractive"],
-          "opts_hi": ["बदसूरत", "सुंदर", "प्यारा", "आकर्षक"],
+          "q": "If the 5th of a month falls on a Monday, on which day does the 26th of the same month fall?",
+          "q_hi": "यदि किसी महीने की 5 तारीख़ सोमवार को पड़ती है, तो उसी महीने की 26 तारीख़ किस दिन पड़ेगी?",
+          "opts": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Sunday"
+          ],
+          "opts_hi": [
+            "सोमवार",
+            "मंगलवार",
+            "बुधवार",
+            "रविवार"
+          ],
           "ans": 0,
-          "subject": "General Hindi"
-        },
-        {
-          "q": "What is the plural of 'Child'?",
-          "q_hi": "'Child' का बहुवचन क्या है?",
-          "opts": ["Childs", "Children", "Childes", "Childen"],
-          "opts_hi": ["Childs", "Children", "Childes", "Childen"],
-          "ans": 1,
-          "subject": "General Hindi"
-        },
-        {
-          "q": "Which of the following is a proper noun?",
-          "q_hi": "निम्नलिखित में से कौन सा व्यक्तिवाचक संज्ञा है?",
-          "opts": ["City", "Country", "India", "River"],
-          "opts_hi": ["City", "Country", "India", "River"],
-          "ans": 2,
-          "subject": "General Hindi"
-        },
-        {
-          "q": "Choose the correct article: She is _______ best student in the class.",
-          "q_hi": "सही आर्टिकल चुनें: She is _______ best student in the class.",
-          "opts": ["a", "an", "the", "No article"],
-          "opts_hi": ["a", "an", "the", "No article"],
-          "ans": 2,
-          "subject": "General Hindi"
+          "subject": "General Reasoning"
         }
       ]
     }
