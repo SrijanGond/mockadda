@@ -205,7 +205,7 @@ button{font-family:'DM Sans',sans-serif;cursor:pointer;}
 <body>
 <div id="app"><div id="seoSnapshot" style="max-width:640px;margin:32px auto;padding:0 20px;font-family:'DM Sans',sans-serif;color:#0f172a;line-height:1.6;"><p style="font-size:13px;"><a href="/">ReadyMadeQuiz</a> › <a href="/police/up-police-constable">UP Police Constable</a> › Mock Test 2</p>
 <h1 style="font-size:24px;margin-bottom:8px;">UP Police Constable Mock Test 2 – Free Online Test</h1>
-<p>UP Police Constable Full Mock Test 2 (UPPRPB Pattern): 150 questions · 300 marks · 120 minutes · Medium level · 0.25 negative marking per wrong answer.</p>
+<p>UP Police Constable Full Mock Test 2 (UPPRPB Pattern): 150 questions · 300 marks · 120 minutes · Medium level · 0.5 negative marking per wrong answer.</p>
 <p>Take this UP Police Constable mock test free in Hindi or English. Attempt it under timed conditions, then use the review to see the correct answer and explanation for every question you missed.</p>
 <h2 style="font-size:18px;margin:20px 0 8px;">What this test covers</h2><table style="font-size:14px;margin-bottom:8px;"><tr><td style="padding:3px 16px 3px 0;">General Knowledge</td><td>38 questions</td></tr><tr><td style="padding:3px 16px 3px 0;">General Hindi</td><td>37 questions</td></tr><tr><td style="padding:3px 16px 3px 0;">Mathematics</td><td>38 questions</td></tr><tr><td style="padding:3px 16px 3px 0;">General Reasoning</td><td>37 questions</td></tr></table>
 <h2 style="font-size:18px;margin:20px 0 8px;">Sample questions from this test (with answers)</h2><ol><li style="margin-bottom:14px;"><p style="margin:0 0 4px;"><strong>How many states and Union Territories does India have at present?</strong></p>
@@ -838,7 +838,9 @@ const HARD_MAX_QUESTIONS = 100;
 // Per-exam override of the 100-question ceiling for exams whose real paper is
 // longer than 100 questions (UP Super TET = 120 questions). Any exam not
 // listed here keeps the standard HARD_MAX_QUESTIONS ceiling.
-const HARD_MAX_BY_EXAM = { up_si: 160, super_tet: 120, uptet: 150, bpsc_tre: 150 };
+// IMPORTANT: when a new exam has more than 100 questions per test, add its exam
+// key (as in meta.json) here, or the test screen will silently cut it to 100.
+const HARD_MAX_BY_EXAM = { up_si: 160, super_tet: 120, uptet: 150, bpsc_tre: 150, up_police_constable: 150, roaro_prelims: 200 };
 function hardMaxFor(examKey){ return HARD_MAX_BY_EXAM[examKey] || HARD_MAX_QUESTIONS; }
 
 function capQuestionsPerSection(questions, examKey, testId){
