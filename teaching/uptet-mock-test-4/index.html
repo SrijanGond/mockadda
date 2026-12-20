@@ -837,11 +837,28 @@ const FLAT_CAP_BY_TEST = {
 const HARD_MAX_QUESTIONS = 100;
 // Per-exam override of the 100-question ceiling for exams whose real paper is
 // longer than 100 questions (UP Super TET = 120 questions). Any exam not
-// listed here keeps the standard HARD_MAX_QUESTIONS ceiling.
-// IMPORTANT: when a new exam has more than 100 questions per test, add its exam
-// key (as in meta.json) here, or the test screen will silently cut it to 100.
+// listed here keeps the standard HARD_MAX_QUESTIONS ceiling (see declaredCountFor below:
+// meta.json's questionCount now raises the ceiling automatically).
 const HARD_MAX_BY_EXAM = { up_si: 160, super_tet: 120, uptet: 150, bpsc_tre: 150, up_police_constable: 150, roaro_prelims: 200 };
-function hardMaxFor(examKey){ return HARD_MAX_BY_EXAM[examKey] || HARD_MAX_QUESTIONS; }
+// AUTOMATIC CEILING: a test may show up to the number of questions its own entry in meta.json
+// declares ("questionCount"), so a new exam with 120/150/200 questions per test works without
+// editing this file. The list above is only a backup. The default of 100 still applies when
+// meta.json says 100 or less (this keeps the section caps for SSC CGL / CHSL / UPSSSC PET intact).
+function declaredCountFor(examKey, testId){
+  try{
+    for(const cat of Object.values(DATA || {})){
+      const ex = cat && cat.exams && cat.exams[examKey];
+      if(ex){
+        const t = (ex.tests || []).find(x => x.id === testId);
+        return (t && Number(t.questionCount)) || 0;
+      }
+    }
+  }catch(e){}
+  return 0;
+}
+function hardMaxFor(examKey, testId){
+  return Math.max(HARD_MAX_BY_EXAM[examKey] || HARD_MAX_QUESTIONS, declaredCountFor(examKey, testId));
+}
 
 function capQuestionsPerSection(questions, examKey, testId){
   if(testId && FLAT_CAP_BY_TEST.hasOwnProperty(testId)){
@@ -849,9 +866,9 @@ function capQuestionsPerSection(questions, examKey, testId){
   }
   const capConfig = SECTION_CAP_BY_EXAM[examKey];
   const aliases = SUBJECT_ALIASES_BY_EXAM[examKey];
-  if(!capConfig) return questions.slice(0, hardMaxFor(examKey));
+  if(!capConfig) return questions.slice(0, hardMaxFor(examKey, testId));
   const hasSubjects = questions.some(q=>q.subject);
-  if(!hasSubjects) return questions.slice(0, hardMaxFor(examKey));
+  if(!hasSubjects) return questions.slice(0, hardMaxFor(examKey, testId));
   const counts={};
   const kept = questions.filter(q=>{
     let subj = (q.subject || 'General').trim();
@@ -861,7 +878,7 @@ function capQuestionsPerSection(questions, examKey, testId){
     if(cap == null) return true; // subject not in the per-subject map — leave uncapped
     return counts[subj] <= cap;
   });
-  return kept.slice(0, hardMaxFor(examKey));
+  return kept.slice(0, hardMaxFor(examKey, testId));
 }
 
 // Groups questions into one contiguous run per subject, in first-appearance
