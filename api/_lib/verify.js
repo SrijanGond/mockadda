@@ -45,6 +45,29 @@ const PRODUCTS = {
     desc: '4 new full-length practice papers for UP Super TET and UPTET (Sets 1–4, 120 questions each), English and Hindi, with answer key and explanations',
     fileName: 'ReadyMadeQuiz_UP_Super_TET_UPTET_Practice_Pack_3.pdf',
   },
+  uptet_p1: {
+    exam: 'uptet', kind: 'pack', note: 'uptet_p1_pack', price: paise('UPTET_P1_PRICE_PAISE', 1900), live: flag('UPTET_P1_LIVE'),
+    title: 'Paper 1 Practice Pack — Sets 1–3', name: 'UPTET Paper 1 Practice Pack',
+    desc: '3 full-length UPTET Paper 1 practice papers (150 questions each, Classes 1–5), English and Hindi, with answer key and explanations',
+    fileName: 'ReadyMadeQuiz_UPTET_Paper1_Practice_Pack.pdf',
+  },
+  rrbd: {
+    exam: 'rrb_group_d', kind: 'pack', note: 'rrbd_pack', price: paise('RRBD_PRICE_PAISE', 9900), live: flag('RRBD_LIVE'),
+    title: 'Pack 1 — Tests 1–5', name: 'RRB Group D Test Pack',
+    desc: '5 full-length RRB Group D CBT-pattern papers (about 100 questions each), English and Hindi, with answer key and explanations',
+    fileName: 'ReadyMadeQuiz_RRB_Group_D_Test_Pack.pdf',
+  },
+  rrbd2: {
+    exam: 'rrb_group_d', kind: 'pack', note: 'rrbd2_pack', price: paise('RRBD2_PRICE_PAISE', 9900), live: flag('RRBD2_LIVE'),
+    title: 'Pack 2 — Tests 6–10', name: 'RRB Group D Test Pack 2',
+    desc: '5 more full-length RRB Group D CBT-pattern papers (Tests 6–10), English and Hindi, with answer key and explanations',
+    fileName: 'ReadyMadeQuiz_RRB_Group_D_Test_Pack_2.pdf',
+  },
+  rrbd_all: {
+    exam: 'rrb_group_d', kind: 'bundle', includes: ['rrbd', 'rrbd2'], note: 'rrbd_all', price: paise('RRBD_ALL_PRICE_PAISE', 14900), live: flag('RRBD_ALL_LIVE'),
+    title: 'All tests — Packs 1 + 2 (Tests 1–10)', name: 'RRB Group D Complete Pack (Tests 1–10)',
+    desc: 'Both packs together at a lower price',
+  },
   supertet_all: {
     exam: 'super_tet', kind: 'bundle', includes: ['supertet', 'supertet2'], note: 'supertet_all', price: paise('SUPERTET_ALL_PRICE_PAISE', 14900), live: flag('SUPERTET_ALL_LIVE'),
     title: 'All tests — Packs 1 + 2 (Tests 1–10)', name: 'UP Super TET Complete Pack (Tests 1–10)',
