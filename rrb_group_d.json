@@ -10009,6 +10009,2015 @@
           "exp_hi": "मालगुडी डेज़ आर. के. नारायण ने लिखी है और इसकी कहानियाँ काल्पनिक कस्बे मालगुडी पर आधारित हैं।"
         }
       ]
+    },
+    {
+      "id": "rrb_group_d_6",
+      "title": "rrb_group_d_6",
+      "duration": 90,
+      "correctMarks": 1,
+      "negativeMarks": 0.33,
+      "questions": [
+        {
+          "q": "A student observes that a tissue in the leaf of a plant contains chloroplasts and carries out photosynthesis. Which tissue is this?",
+          "q_hi": "एक विद्यार्थी देखता है कि पौधे की पत्ती के एक ऊतक में क्लोरोप्लास्ट होते हैं और वह प्रकाश संश्लेषण करता है। यह कौन-सा ऊतक है?",
+          "opts": [
+            "Chlorenchyma",
+            "Phloem",
+            "Collenchyma",
+            "Sclerenchyma"
+          ],
+          "opts_hi": [
+            "क्लोरेनकाइमा",
+            "फ्लोएम",
+            "स्थूलकोण ऊतक",
+            "दृढ़ोतक"
+          ],
+          "ans": 0,
+          "exp_en": "Parenchyma containing chloroplasts is called chlorenchyma and performs photosynthesis.",
+          "exp_hi": "क्लोरोप्लास्ट युक्त पैरेनकाइमा को क्लोरेनकाइमा कहते हैं, जो प्रकाश संश्लेषण करता है।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A student heats a mixture of ethanol and excess concentrated sulphuric acid at 443 K. Which product is mainly formed?",
+          "q_hi": "एक विद्यार्थी एथेनॉल और सांद्र सल्फ्यूरिक अम्ल (आधिक्य में) के मिश्रण को 443 K पर गर्म करता है। मुख्य उत्पाद कौन-सा बनेगा?",
+          "opts": [
+            "Ethanoic acid",
+            "Ethyl ethanoate",
+            "Ethane",
+            "Ethene"
+          ],
+          "opts_hi": [
+            "एथेनोइक अम्ल",
+            "एथिल एथेनोएट",
+            "एथेन",
+            "एथीन"
+          ],
+          "ans": 3,
+          "exp_en": "Hot concentrated H2SO4 acts as a dehydrating agent, removing water from ethanol to give ethene (C2H5OH → C2H4 + H2O).",
+          "exp_hi": "गर्म सांद्र H2SO4 निर्जलीकारक का काम करता है और एथेनॉल से जल निकालकर एथीन देता है (C2H5OH → C2H4 + H2O)।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A student adds a few drops of dilute hydrochloric acid to a test tube containing a piece of magnesium ribbon and notices bubbles forming. Which gas is released, and what is the test for it?",
+          "q_hi": "एक विद्यार्थी मैग्नीशियम रिबन वाली परखनली में तनु हाइड्रोक्लोरिक अम्ल की कुछ बूँदें डालता है और बुलबुले बनते देखता है। कौन-सी गैस निकलती है और उसकी जाँच क्या है?",
+          "opts": [
+            "Chlorine; bleaches moist litmus paper",
+            "Oxygen; relights a glowing splinter",
+            "Hydrogen; burns with a pop sound",
+            "Carbon dioxide; turns lime water milky"
+          ],
+          "opts_hi": [
+            "क्लोरीन; नम लिटमस पत्र को रंगहीन कर देती है",
+            "ऑक्सीजन; सुलगती तीली को फिर जला देती है",
+            "हाइड्रोजन; पॉप की ध्वनि के साथ जलती है",
+            "कार्बन डाइऑक्साइड; चूने के पानी को दूधिया करती है"
+          ],
+          "ans": 2,
+          "exp_en": "Mg + 2HCl → MgCl2 + H2. Hydrogen burns with a pop sound near a flame.",
+          "exp_hi": "Mg + 2HCl → MgCl2 + H2। हाइड्रोजन लौ के पास पॉप ध्वनि के साथ जलती है।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A ray of light travels from air into a glass slab of refractive index 1.5. If the speed of light in air is 3 × 10⁸ m/s, what is its speed in glass?",
+          "q_hi": "प्रकाश की किरण वायु से 1.5 अपवर्तनांक वाले काँच के स्लैब में जाती है। यदि वायु में प्रकाश की चाल 3 × 10⁸ m/s है, तो काँच में उसकी चाल कितनी होगी?",
+          "opts": [
+            "2 × 10⁸ m/s",
+            "1.5 × 10⁸ m/s",
+            "6 × 10⁸ m/s",
+            "4.5 × 10⁸ m/s"
+          ],
+          "opts_hi": [
+            "2 × 10⁸ m/s",
+            "1.5 × 10⁸ m/s",
+            "6 × 10⁸ m/s",
+            "4.5 × 10⁸ m/s"
+          ],
+          "ans": 0,
+          "exp_en": "v = c/n = 3 × 10⁸ / 1.5 = 2 × 10⁸ m/s.",
+          "exp_hi": "v = c/n = 3 × 10⁸ / 1.5 = 2 × 10⁸ m/s।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A biologist observes that in a cell, a double-membraned organelle with inner folds called cristae is producing ATP. Which organelle is this?",
+          "q_hi": "एक जीवविज्ञानी देखता है कि कोशिका में क्रिस्टी नामक आंतरिक वलनों वाला एक द्विकलीय कोशिकांग ATP बना रहा है। यह कौन-सा कोशिकांग है?",
+          "opts": [
+            "Endoplasmic reticulum",
+            "Golgi apparatus",
+            "Lysosome",
+            "Mitochondrion"
+          ],
+          "opts_hi": [
+            "अंतःप्रद्रव्यी जालिका",
+            "गॉल्जी उपकरण",
+            "लयनकाय (लाइसोसोम)",
+            "माइटोकॉन्ड्रिया"
+          ],
+          "ans": 3,
+          "exp_en": "Mitochondria have a double membrane with cristae and are the site of ATP production, the 'powerhouse of the cell'.",
+          "exp_hi": "माइटोकॉन्ड्रिया में द्विकलीय झिल्ली और क्रिस्टी होती है तथा यह ATP उत्पादन का स्थल है, इसे कोशिका का ऊर्जा गृह कहते हैं।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A student heats a mixture of iron filings and sulphur powder and obtains a black compound, iron sulphide. Which type of reaction is this?",
+          "q_hi": "एक विद्यार्थी लौह चूर्ण और सल्फर चूर्ण के मिश्रण को गर्म करता है और काला यौगिक आयरन सल्फाइड प्राप्त करता है। यह किस प्रकार की अभिक्रिया है?",
+          "opts": [
+            "Decomposition reaction",
+            "Displacement reaction",
+            "Double displacement reaction",
+            "Combination reaction"
+          ],
+          "opts_hi": [
+            "अपघटन अभिक्रिया",
+            "विस्थापन अभिक्रिया",
+            "द्विविस्थापन अभिक्रिया",
+            "संयोजन अभिक्रिया"
+          ],
+          "ans": 3,
+          "exp_en": "Fe + S → FeS. Two elements combine to form a single compound, so it is a combination reaction.",
+          "exp_hi": "Fe + S → FeS। दो तत्व मिलकर एक यौगिक बनाते हैं, अतः यह संयोजन अभिक्रिया है।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A person is carrying out a pitch test with a sound wave of frequency 500 Hz travelling at 340 m/s in air. What is its wavelength?",
+          "q_hi": "500 Hz आवृत्ति की एक ध्वनि तरंग वायु में 340 m/s की चाल से चलती है। उसकी तरंगदैर्ध्य कितनी है?",
+          "opts": [
+            "170000 m",
+            "0.68 m",
+            "6.8 m",
+            "1.47 m"
+          ],
+          "opts_hi": [
+            "170000 m",
+            "0.68 m",
+            "6.8 m",
+            "1.47 m"
+          ],
+          "ans": 1,
+          "exp_en": "λ = v/f = 340/500 = 0.68 m.",
+          "exp_hi": "λ = v/f = 340/500 = 0.68 m।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A student heats a blue crystalline salt and finds that it turns white as water vapour is released. The blue salt is most likely:",
+          "q_hi": "एक विद्यार्थी एक नीले क्रिस्टलीय लवण को गर्म करता है और देखता है कि जलवाष्प निकलने पर वह नीले से सफेद हो जाता है। यह नीला लवण संभवतः कौन सा है?",
+          "opts": [
+            "Anhydrous copper sulphate",
+            "Hydrated copper sulphate",
+            "Sodium chloride",
+            "Calcium carbonate"
+          ],
+          "opts_hi": [
+            "निर्जल कॉपर सल्फेट",
+            "जलयोजित कॉपर सल्फेट",
+            "सोडियम क्लोराइड",
+            "कैल्सियम कार्बोनेट"
+          ],
+          "ans": 1,
+          "exp_en": "Blue CuSO4·5H2O loses its water of crystallisation on heating and becomes white anhydrous CuSO4.",
+          "exp_hi": "नीला CuSO4·5H2O गर्म करने पर क्रिस्टल जल खोकर सफेद निर्जल CuSO4 बन जाता है।",
+          "subject": "General Science"
+        },
+        {
+          "q": "In a food chain, grass → grasshopper → frog → snake → eagle, which organism is the secondary consumer?",
+          "q_hi": "खाद्य श्रृंखला घास → टिड्डा → मेंढक → साँप → बाज़ में द्वितीयक उपभोक्ता कौन सा जीव है?",
+          "opts": [
+            "Snake",
+            "Frog",
+            "Eagle",
+            "Grasshopper"
+          ],
+          "opts_hi": [
+            "साँप",
+            "मेंढक",
+            "बाज़",
+            "टिड्डा"
+          ],
+          "ans": 1,
+          "exp_en": "Grass is the producer, grasshopper is the primary consumer, and the frog, which eats the grasshopper, is the secondary consumer.",
+          "exp_hi": "घास उत्पादक है, टिड्डा प्राथमिक उपभोक्ता है और टिड्डे को खाने वाला मेंढक द्वितीयक उपभोक्ता है।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A student notices that a magnetic compass needle deflects when placed near a wire carrying electric current. Which conclusion is correct?",
+          "q_hi": "एक विद्यार्थी देखता है कि धारावाही तार के पास रखने पर दिशासूचक सुई विक्षेपित हो जाती है। कौन सा निष्कर्ष सही है?",
+          "opts": [
+            "The wire becomes a permanent magnet",
+            "The wire attracts all metals",
+            "Electric current produces a magnetic field around the wire",
+            "The compass needle is charged by the current"
+          ],
+          "opts_hi": [
+            "तार स्थायी चुंबक बन जाता है",
+            "तार सभी धातुओं को आकर्षित करता है",
+            "विद्युत धारा तार के चारों ओर चुंबकीय क्षेत्र उत्पन्न करती है",
+            "धारा से दिशासूचक सुई आवेशित हो जाती है"
+          ],
+          "ans": 2,
+          "exp_en": "This is Oersted's observation: a current-carrying conductor produces a magnetic field around it, which deflects the compass needle.",
+          "exp_hi": "यह ऑर्स्टेड का प्रेक्षण है: धारावाही चालक अपने चारों ओर चुंबकीय क्षेत्र उत्पन्न करता है, जो सुई को विक्षेपित करता है।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A heater of resistance 50 Ω is connected to a 100 V supply. How much heat is produced in 30 seconds?",
+          "q_hi": "50 Ω प्रतिरोध वाले एक हीटर को 100 V की आपूर्ति से जोड़ा गया है। 30 सेकंड में कितनी ऊष्मा उत्पन्न होगी?",
+          "opts": [
+            "1500 J",
+            "3000 J",
+            "15000 J",
+            "6000 J"
+          ],
+          "opts_hi": [
+            "1500 J",
+            "3000 J",
+            "15000 J",
+            "6000 J"
+          ],
+          "ans": 3,
+          "exp_en": "P = V²/R = 100²/50 = 200 W, so H = P × t = 200 × 30 = 6000 J.",
+          "exp_hi": "P = V²/R = 100²/50 = 200 W, अतः H = P × t = 200 × 30 = 6000 J।",
+          "subject": "General Science"
+        },
+        {
+          "q": "In which organelle of a plant cell does the process of photosynthesis take place, and which pigment captures the light energy?",
+          "q_hi": "पादप कोशिका के किस कोशिकांग में प्रकाश संश्लेषण होता है और कौन-सा वर्णक प्रकाश ऊर्जा ग्रहण करता है?",
+          "opts": [
+            "Mitochondria; carotene",
+            "Chloroplast; chlorophyll",
+            "Golgi apparatus; chlorophyll",
+            "Vacuole; xanthophyll"
+          ],
+          "opts_hi": [
+            "माइटोकॉन्ड्रिया; कैरोटीन",
+            "हरितलवक; क्लोरोफिल",
+            "गॉल्जी उपकरण; क्लोरोफिल",
+            "रिक्तिका; ज़ैंथोफिल"
+          ],
+          "ans": 1,
+          "exp_en": "Photosynthesis occurs in chloroplasts, where chlorophyll absorbs light energy.",
+          "exp_hi": "प्रकाश संश्लेषण हरितलवक में होता है, जहाँ क्लोरोफिल प्रकाश ऊर्जा अवशोषित करता है।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A heater of resistance 50 Ω is connected to a 220 V supply. What is the power consumed by the heater?",
+          "q_hi": "50 Ω प्रतिरोध वाला एक हीटर 220 V की आपूर्ति से जोड़ा गया है। हीटर द्वारा खपत की गई शक्ति कितनी है?",
+          "opts": [
+            "264 W",
+            "4.4 W",
+            "11000 W",
+            "968 W"
+          ],
+          "opts_hi": [
+            "264 W",
+            "4.4 W",
+            "11000 W",
+            "968 W"
+          ],
+          "ans": 3,
+          "exp_en": "P = V²/R = 220² / 50 = 48400 / 50 = 968 W.",
+          "exp_hi": "P = V²/R = 220² / 50 = 48400 / 50 = 968 W।",
+          "subject": "General Science"
+        },
+        {
+          "q": "Light travels from air into a glass slab in which its speed is 2 × 10⁸ m/s. Taking the speed of light in air as 3 × 10⁸ m/s, which statement about the refraction is correct?",
+          "q_hi": "प्रकाश वायु से एक काँच के स्लैब में जाता है जिसमें उसकी चाल 2 × 10⁸ m/s है। वायु में प्रकाश की चाल 3 × 10⁸ m/s मानें तो अपवर्तन के बारे में कौन-सा कथन सही है?",
+          "opts": [
+            "The ray bends away from the normal",
+            "The ray bends towards the normal",
+            "The ray passes undeviated at all angles of incidence",
+            "The ray bends towards the normal only if the angle of incidence is 0°"
+          ],
+          "opts_hi": [
+            "किरण अभिलंब से दूर मुड़ती है",
+            "किरण अभिलंब की ओर मुड़ती है",
+            "किरण सभी आपतन कोणों पर बिना विचलन के निकलती है",
+            "किरण केवल तब अभिलंब की ओर मुड़ती है जब आपतन कोण 0° हो"
+          ],
+          "ans": 1,
+          "exp_en": "Light slows down in the denser medium (glass), so it bends towards the normal. A ray bends only when it is incident obliquely.",
+          "exp_hi": "सघन माध्यम (काँच) में प्रकाश की चाल घटती है, इसलिए वह अभिलंब की ओर मुड़ता है। (तिरछे आपतन पर ही मुड़ाव होता है।)",
+          "subject": "General Science"
+        },
+        {
+          "q": "A student heats a small amount of calcium carbonate strongly in a test tube and notices a colourless gas that turns lime water milky. Which type of reaction has occurred?",
+          "q_hi": "एक विद्यार्थी परखनली में थोड़ा कैल्शियम कार्बोनेट तेज़ गर्म करता है और एक रंगहीन गैस निकलती है जो चूने के पानी को दूधिया कर देती है। यह किस प्रकार की अभिक्रिया है?",
+          "opts": [
+            "Combination reaction",
+            "Displacement reaction",
+            "Thermal decomposition reaction",
+            "Double displacement reaction"
+          ],
+          "opts_hi": [
+            "संयोजन अभिक्रिया",
+            "विस्थापन अभिक्रिया",
+            "ऊष्मीय अपघटन अभिक्रिया",
+            "द्विविस्थापन अभिक्रिया"
+          ],
+          "ans": 2,
+          "exp_en": "CaCO3 → CaO + CO2 on heating. One compound breaks into simpler substances by heat, and CO2 turns lime water milky.",
+          "exp_hi": "CaCO3 → CaO + CO2 (गर्म करने पर)। एक यौगिक ऊष्मा से सरल पदार्थों में टूटता है और CO2 चूने के पानी को दूधिया करती है।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A biologist observes a cell organelle that is double-membraned, has its own DNA and ribosomes, and releases energy in the form of ATP. Which organelle is it?",
+          "q_hi": "एक जीवविज्ञानी एक कोशिकांग देखता है जो दोहरी झिल्ली वाला है, जिसमें अपना DNA और राइबोसोम हैं तथा जो ATP के रूप में ऊर्जा मुक्त करता है। यह कौन-सा कोशिकांग है?",
+          "opts": [
+            "Golgi apparatus",
+            "Lysosome",
+            "Mitochondrion",
+            "Endoplasmic reticulum"
+          ],
+          "opts_hi": [
+            "गॉल्जी उपकरण",
+            "लाइसोसोम",
+            "माइटोकॉन्ड्रिया",
+            "अंतर्द्रव्यी जालिका"
+          ],
+          "ans": 2,
+          "exp_en": "Mitochondria are double-membraned, have their own DNA and ribosomes, and produce ATP (the 'powerhouse of the cell').",
+          "exp_hi": "माइटोकॉन्ड्रिया दोहरी झिल्ली वाले होते हैं, उनमें अपना DNA और राइबोसोम होते हैं और वे ATP बनाते हैं (कोशिका का ऊर्जा-घर)।",
+          "subject": "General Science"
+        },
+        {
+          "q": "An electric heater rated 220 V draws a current of 5 A. How much electrical energy does it consume in 2 hours of operation?",
+          "q_hi": "220 V पर चलने वाला एक विद्युत हीटर 5 A धारा लेता है। 2 घंटे चलने पर यह कितनी विद्युत ऊर्जा खर्च करेगा?",
+          "opts": [
+            "1.1 kWh",
+            "8.8 kWh",
+            "2.2 kWh",
+            "4.4 kWh"
+          ],
+          "opts_hi": [
+            "1.1 kWh",
+            "8.8 kWh",
+            "2.2 kWh",
+            "4.4 kWh"
+          ],
+          "ans": 2,
+          "exp_en": "P = VI = 220 × 5 = 1100 W = 1.1 kW. Energy = 1.1 × 2 = 2.2 kWh.",
+          "exp_hi": "P = VI = 220 × 5 = 1100 W = 1.1 kW। ऊर्जा = 1.1 × 2 = 2.2 kWh।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A student observes that a magnesium ribbon burns with a dazzling white flame in air to form a white powder. Which type of reaction is this?",
+          "q_hi": "एक विद्यार्थी देखता है कि मैग्नीशियम की पट्टी हवा में चमकदार सफेद लौ के साथ जलकर सफेद चूर्ण बनाती है। यह किस प्रकार की अभिक्रिया है?",
+          "opts": [
+            "Displacement reaction",
+            "Double displacement reaction",
+            "Decomposition reaction",
+            "Combination reaction"
+          ],
+          "opts_hi": [
+            "विस्थापन अभिक्रिया",
+            "द्विविस्थापन अभिक्रिया",
+            "अपघटन अभिक्रिया",
+            "संयोजन अभिक्रिया"
+          ],
+          "ans": 3,
+          "exp_en": "2Mg + O2 → 2MgO: two substances combine to form one product, so it is a combination reaction.",
+          "exp_hi": "2Mg + O2 → 2MgO: दो पदार्थ मिलकर एक उत्पाद बनाते हैं, अतः यह संयोजन अभिक्रिया है।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A farmer keeps a plant in a dark room for several days. Its green leaves turn pale yellow and the plant becomes weak. Which process is directly affected by the lack of light?",
+          "q_hi": "एक किसान पौधे को कई दिनों तक अँधेरे कमरे में रखता है। उसकी हरी पत्तियाँ हल्की पीली पड़ जाती हैं और पौधा कमज़ोर हो जाता है। प्रकाश की कमी से सीधे किस प्रक्रिया पर प्रभाव पड़ता है?",
+          "opts": [
+            "Transpiration",
+            "Photosynthesis",
+            "Translocation of water",
+            "Absorption of minerals by root hair"
+          ],
+          "opts_hi": [
+            "वाष्पोत्सर्जन",
+            "प्रकाश संश्लेषण",
+            "जल का स्थानांतरण",
+            "मूल रोम द्वारा खनिजों का अवशोषण"
+          ],
+          "ans": 1,
+          "exp_en": "Photosynthesis needs light energy to make food; without light, food production stops and the plant weakens.",
+          "exp_hi": "प्रकाश संश्लेषण के लिए प्रकाश ऊर्जा आवश्यक है; प्रकाश न मिलने पर भोजन निर्माण रुक जाता है और पौधा कमज़ोर हो जाता है।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A student prepares a solution by dissolving 15 g of sugar in enough water to make the total mass of the solution 120 g. What is the mass percentage of sugar in the solution?",
+          "q_hi": "एक विद्यार्थी 15 g चीनी को पर्याप्त पानी में घोलकर 120 g द्रव्यमान का विलयन बनाता है। विलयन में चीनी का द्रव्यमान प्रतिशत कितना है?",
+          "opts": [
+            "10%",
+            "12.5%",
+            "17.5%",
+            "15%"
+          ],
+          "opts_hi": [
+            "10%",
+            "12.5%",
+            "17.5%",
+            "15%"
+          ],
+          "ans": 1,
+          "exp_en": "Mass percentage = (15/120) × 100 = 12.5%. The 120 g is the total mass of the solution, not of the water.",
+          "exp_hi": "द्रव्यमान प्रतिशत = (15/120) × 100 = 12.5%। यहाँ 120 g विलयन का कुल द्रव्यमान है, पानी का नहीं।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A botanist examines a section of a plant stem and finds a tissue made of dead cells with thick, lignified walls that carries water and minerals upward from the roots to the leaves. Which tissue is this?",
+          "q_hi": "एक वनस्पति विज्ञानी पौधे के तने के एक काट का परीक्षण करता है और पाता है कि एक ऊतक मृत कोशिकाओं से बना है, जिनकी भित्तियाँ मोटी और लिग्निन युक्त हैं, और यह जल तथा खनिजों को जड़ों से पत्तियों तक ऊपर की ओर पहुँचाता है। यह कौन-सा ऊतक है?",
+          "opts": [
+            "Collenchyma",
+            "Phloem",
+            "Parenchyma",
+            "Xylem"
+          ],
+          "opts_hi": [
+            "स्थूलकोण ऊतक (कोलेंकाइमा)",
+            "फ्लोएम",
+            "मृदूतक (पैरेंकाइमा)",
+            "जाइलम"
+          ],
+          "ans": 3,
+          "exp_en": "Xylem (tracheids and vessels) consists mainly of dead cells with lignified walls and conducts water and minerals upward. Phloem carries food, and collenchyma and parenchyma do not conduct water over long distances.",
+          "exp_hi": "जाइलम (ट्रैकीड और वाहिकाएँ) मुख्यतः लिग्निन युक्त मृत कोशिकाओं से बना होता है और जल व खनिजों को ऊपर की ओर पहुँचाता है। फ्लोएम भोजन का परिवहन करता है, जबकि स्थूलकोण ऊतक और मृदूतक लंबी दूरी तक जल का परिवहन नहीं करते।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A heater coil of resistance 25 Ω carries a current of 4 A for 10 seconds. How much heat is produced in the coil?",
+          "q_hi": "25 Ω प्रतिरोध की एक हीटर कुंडली से 10 सेकंड तक 4 A धारा प्रवाहित होती है। कुंडली में कितनी ऊष्मा उत्पन्न होगी?",
+          "opts": [
+            "1000 J",
+            "6400 J",
+            "4000 J",
+            "2000 J"
+          ],
+          "opts_hi": [
+            "1000 J",
+            "6400 J",
+            "4000 J",
+            "2000 J"
+          ],
+          "ans": 2,
+          "exp_en": "H = I²Rt = 4 × 4 × 25 × 10 = 4000 J.",
+          "exp_hi": "H = I²Rt = 4 × 4 × 25 × 10 = 4000 J।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A student places an object 30 cm in front of a convex lens of focal length 20 cm. What is the magnification produced by the lens?",
+          "q_hi": "एक विद्यार्थी 20 cm फोकस दूरी वाले उत्तल लेंस के सामने 30 cm की दूरी पर एक वस्तु रखता है। लेंस द्वारा उत्पन्न आवर्धन क्या होगा?",
+          "opts": [
+            "-2",
+            "+2",
+            "+0.5",
+            "-0.5"
+          ],
+          "opts_hi": [
+            "-2",
+            "+2",
+            "+0.5",
+            "-0.5"
+          ],
+          "ans": 0,
+          "exp_en": "Using u = -30 cm and f = +20 cm in the lens formula, 1/v = 1/f + 1/u = 1/20 - 1/30 = 1/60, so v = +60 cm. Magnification m = v/u = 60/(-30) = -2. The image is real and inverted.",
+          "exp_hi": "u = -30 cm और f = +20 cm को लेंस सूत्र में रखने पर 1/v = 1/f + 1/u = 1/20 - 1/30 = 1/60, अतः v = +60 cm। आवर्धन m = v/u = 60/(-30) = -2। प्रतिबिंब वास्तविक और उलटा है।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A student drops separate pieces of copper, magnesium and silver into three test tubes, each containing iron(II) sulphate solution. In which test tube(s) will a displacement reaction occur?",
+          "q_hi": "एक विद्यार्थी तीन परखनलियों में, जिनमें प्रत्येक में आयरन(II) सल्फेट विलयन है, क्रमशः कॉपर, मैग्नीशियम और सिल्वर के टुकड़े डालता है। किस/किन परखनली(यों) में विस्थापन अभिक्रिया होगी?",
+          "opts": [
+            "Copper only",
+            "Copper and silver",
+            "Magnesium only",
+            "Silver only"
+          ],
+          "opts_hi": [
+            "केवल कॉपर",
+            "कॉपर और सिल्वर",
+            "केवल मैग्नीशियम",
+            "केवल सिल्वर"
+          ],
+          "ans": 2,
+          "exp_en": "A more reactive metal displaces a less reactive metal from its salt solution. Magnesium is more reactive than iron, so it displaces iron from FeSO4. Copper and silver are less reactive than iron and do not displace it.",
+          "exp_hi": "अधिक अभिक्रियाशील धातु अपने लवण विलयन में से कम अभिक्रियाशील धातु को विस्थापित करती है। मैग्नीशियम आयरन से अधिक अभिक्रियाशील है, इसलिए वह FeSO4 से आयरन को विस्थापित करता है। कॉपर और सिल्वर आयरन से कम अभिक्रियाशील हैं, इसलिए वे उसे विस्थापित नहीं करते।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A student warms ethanol and ethanoic acid with a few drops of concentrated sulphuric acid and pours the mixture into a beaker of water. A sweet, fruity smell is noticed. Which compound causes this smell?",
+          "q_hi": "एक विद्यार्थी एथेनॉल और एथेनोइक अम्ल को सांद्र सल्फ्यूरिक अम्ल की कुछ बूँदों के साथ गर्म करता है और मिश्रण को पानी से भरे बीकर में डालता है। उसे मीठी, फलों जैसी गंध आती है। यह गंध किस यौगिक के कारण है?",
+          "opts": [
+            "Ethyl ethanoate",
+            "Ethene",
+            "Sodium ethanoate",
+            "Methyl ethanoate"
+          ],
+          "opts_hi": [
+            "एथिल एथेनोएट",
+            "एथीन",
+            "सोडियम एथेनोएट",
+            "मेथिल एथेनोएट"
+          ],
+          "ans": 0,
+          "exp_en": "An alcohol and a carboxylic acid react in the presence of conc. H2SO4 in an esterification reaction. Ethanol and ethanoic acid give ethyl ethanoate, a sweet-smelling ester. Methyl ethanoate would need methanol.",
+          "exp_hi": "सांद्र H2SO4 की उपस्थिति में एल्कोहॉल और कार्बोक्सिलिक अम्ल एस्टरीकरण अभिक्रिया करते हैं। एथेनॉल और एथेनोइक अम्ल से एथिल एथेनोएट बनता है, जो मीठी गंध वाला एस्टर है। मेथिल एथेनोएट के लिए मेथेनॉल चाहिए।",
+          "subject": "General Science"
+        },
+        {
+          "q": "A shopkeeper marks an article 25% above its cost price and then allows a discount of 12% on the marked price. What is his profit percentage?",
+          "q_hi": "एक दुकानदार किसी वस्तु का अंकित मूल्य उसके क्रय मूल्य से 25% अधिक रखता है और फिर अंकित मूल्य पर 12% की छूट देता है। उसका लाभ प्रतिशत कितना है?",
+          "opts": [
+            "8%",
+            "10%",
+            "12%",
+            "13%"
+          ],
+          "opts_hi": [
+            "8%",
+            "10%",
+            "12%",
+            "13%"
+          ],
+          "ans": 1,
+          "exp_en": "Let CP = 100. MP = 125. SP = 125 × 0.88 = 110. Profit = 10%.",
+          "exp_hi": "माना क्रय मूल्य = 100। अंकित मूल्य = 125। विक्रय मूल्य = 125 × 0.88 = 110। लाभ = 10%।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A sum of money at simple interest amounts to ₹7,200 in 2 years and ₹8,100 in 3 years. What is the sum?",
+          "q_hi": "साधारण ब्याज पर कोई धनराशि 2 वर्ष में ₹7,200 और 3 वर्ष में ₹8,100 हो जाती है। वह धनराशि कितनी है?",
+          "opts": [
+            "₹5,000",
+            "₹6,000",
+            "₹5,400",
+            "₹5,600"
+          ],
+          "opts_hi": [
+            "₹5,000",
+            "₹6,000",
+            "₹5,400",
+            "₹5,600"
+          ],
+          "ans": 2,
+          "exp_en": "Interest for 1 year = 8100 - 7200 = ₹900. Interest for 2 years = ₹1800. Sum = 7200 - 1800 = ₹5,400.",
+          "exp_hi": "1 वर्ष का ब्याज = 8100 - 7200 = ₹900। 2 वर्ष का ब्याज = ₹1800। मूलधन = 7200 - 1800 = ₹5,400।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A can complete a job in 12 days and B can complete it in 18 days. They work together for 4 days, after which A leaves. In how many more days will B finish the remaining work alone?",
+          "q_hi": "A किसी काम को 12 दिन में और B उसे 18 दिन में पूरा कर सकता है। वे दोनों 4 दिन साथ काम करते हैं, उसके बाद A चला जाता है। B शेष काम को अकेले कितने और दिनों में पूरा करेगा?",
+          "opts": [
+            "6",
+            "8",
+            "10",
+            "9"
+          ],
+          "opts_hi": [
+            "6",
+            "8",
+            "10",
+            "9"
+          ],
+          "ans": 1,
+          "exp_en": "Together they do 1/12 + 1/18 = 5/36 per day. In 4 days they do 20/36 = 5/9. Remaining = 4/9. B's rate is 1/18 per day, so time = (4/9) × 18 = 8 days.",
+          "exp_hi": "दोनों मिलकर प्रतिदिन 1/12 + 1/18 = 5/36 काम करते हैं। 4 दिन में 20/36 = 5/9 काम होता है। शेष = 4/9। B का कार्य 1/18 प्रतिदिन है, अतः समय = (4/9) × 18 = 8 दिन।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A train crosses a pole in 10 seconds and crosses a 300 m long platform in 25 seconds, both at the same constant speed. What is the length of the train?",
+          "q_hi": "एक रेलगाड़ी एक खंभे को 10 सेकंड में और 300 m लंबे प्लेटफॉर्म को 25 सेकंड में पार करती है, दोनों बार उसकी चाल समान और स्थिर है। रेलगाड़ी की लंबाई कितनी है?",
+          "opts": [
+            "200 m",
+            "300 m",
+            "150 m",
+            "250 m"
+          ],
+          "opts_hi": [
+            "200 m",
+            "300 m",
+            "150 m",
+            "250 m"
+          ],
+          "ans": 0,
+          "exp_en": "The extra 15 s (25 - 10) is spent covering the 300 m platform. Speed = 300/15 = 20 m/s. Train length = 20 × 10 = 200 m.",
+          "exp_hi": "अतिरिक्त 15 सेकंड (25 - 10) में 300 m प्लेटफॉर्म पार होता है। चाल = 300/15 = 20 m/s। रेलगाड़ी की लंबाई = 20 × 10 = 200 m।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A trader mixes rice costing ₹40 per kg with rice costing ₹55 per kg to get a mixture worth ₹46 per kg. If he uses 30 kg of the ₹40 rice, how many kg of the ₹55 rice does he use?",
+          "q_hi": "एक व्यापारी ₹40 प्रति kg वाले चावल को ₹55 प्रति kg वाले चावल के साथ मिलाकर ₹46 प्रति kg मूल्य का मिश्रण बनाता है। यदि वह ₹40 वाले चावल का 30 kg उपयोग करता है, तो ₹55 वाले चावल का कितना kg उपयोग करता है?",
+          "opts": [
+            "25 kg",
+            "18 kg",
+            "15 kg",
+            "20 kg"
+          ],
+          "opts_hi": [
+            "25 kg",
+            "18 kg",
+            "15 kg",
+            "20 kg"
+          ],
+          "ans": 3,
+          "exp_en": "By alligation, cheaper : dearer = (55 - 46) : (46 - 40) = 9 : 6 = 3 : 2. If cheaper = 30 kg, then dearer = 30 × 2/3 = 20 kg.",
+          "exp_hi": "एलिगेशन से सस्ता : महंगा = (55 - 46) : (46 - 40) = 9 : 6 = 3 : 2। सस्ता = 30 kg हो तो महंगा = 30 × 2/3 = 20 kg।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "The sales (in ₹ lakh) of a company over five years were: 2021: 120, 2022: 150, 2023: 180, 2024: 144, 2025: 216. The sales in 2025 were what percentage of the average sales of 2021, 2022 and 2023?",
+          "q_hi": "एक कंपनी की पाँच वर्षों की बिक्री (₹ लाख में) इस प्रकार थी: 2021: 120, 2022: 150, 2023: 180, 2024: 144, 2025: 216। 2025 की बिक्री, 2021, 2022 और 2023 की औसत बिक्री का कितना प्रतिशत थी?",
+          "opts": [
+            "132%",
+            "120%",
+            "150%",
+            "144%"
+          ],
+          "opts_hi": [
+            "132%",
+            "120%",
+            "150%",
+            "144%"
+          ],
+          "ans": 3,
+          "exp_en": "Average of 2021-2023 = (120 + 150 + 180)/3 = 450/3 = 150. Required percentage = 216/150 × 100 = 144%.",
+          "exp_hi": "2021-2023 की औसत बिक्री = (120 + 150 + 180)/3 = 450/3 = 150। अभीष्ट प्रतिशत = 216/150 × 100 = 144%।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "In an election between two candidates, one candidate got 45% of the total votes and lost by 1,200 votes. If there were no invalid votes, what was the total number of votes polled?",
+          "q_hi": "दो उम्मीदवारों के बीच हुए एक चुनाव में एक उम्मीदवार को कुल मतों के 45% मत मिले और वह 1,200 मतों से हार गया। यदि कोई मत अवैध नहीं था, तो कुल डाले गए मतों की संख्या कितनी थी?",
+          "opts": [
+            "12,000",
+            "10,800",
+            "14,400",
+            "13,200"
+          ],
+          "opts_hi": [
+            "12,000",
+            "10,800",
+            "14,400",
+            "13,200"
+          ],
+          "ans": 0,
+          "exp_en": "The other candidate got 55%. The difference is 55% − 45% = 10% of the total, so 10% = 1,200 and the total = 12,000.",
+          "exp_hi": "दूसरे उम्मीदवार को 55% मत मिले। अंतर = 55% − 45% = 10% = 1,200, इसलिए कुल मत = 12,000।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A father is three times as old as his son. After 12 years, the father will be twice as old as the son. What is the present age of the son?",
+          "q_hi": "एक पिता की आयु उसके पुत्र की आयु की तीन गुनी है। 12 वर्ष बाद पिता की आयु पुत्र की आयु की दोगुनी हो जाएगी। पुत्र की वर्तमान आयु कितनी है?",
+          "opts": [
+            "12 years",
+            "8 years",
+            "15 years",
+            "10 years"
+          ],
+          "opts_hi": [
+            "12 वर्ष",
+            "8 वर्ष",
+            "15 वर्ष",
+            "10 वर्ष"
+          ],
+          "ans": 0,
+          "exp_en": "Let the son's age be x, so the father's age is 3x. Then 3x + 12 = 2(x + 12), which gives x = 12.",
+          "exp_hi": "माना पुत्र की आयु x है, तो पिता की आयु 3x है। 3x + 12 = 2(x + 12), इसलिए x = 12।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "Two trains of lengths 150 m and 100 m run on parallel tracks in opposite directions at 54 km/h and 36 km/h respectively. How long will they take to cross each other completely?",
+          "q_hi": "150 मी और 100 मी लंबी दो रेलगाड़ियाँ समानांतर पटरियों पर विपरीत दिशाओं में क्रमशः 54 किमी/घंटा और 36 किमी/घंटा की चाल से चल रही हैं। वे एक-दूसरे को पूरी तरह पार करने में कितना समय लेंगी?",
+          "opts": [
+            "12.5 s",
+            "15 s",
+            "8 s",
+            "10 s"
+          ],
+          "opts_hi": [
+            "12.5 सेकंड",
+            "15 सेकंड",
+            "8 सेकंड",
+            "10 सेकंड"
+          ],
+          "ans": 3,
+          "exp_en": "The relative speed is 54 + 36 = 90 km/h = 25 m/s. The total distance is 250 m, so the time = 250 / 25 = 10 s.",
+          "exp_hi": "सापेक्ष चाल = 54 + 36 = 90 किमी/घंटा = 25 मी/से। कुल दूरी = 250 मी, इसलिए समय = 250 / 25 = 10 सेकंड।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "What is the amount on ₹8,000 for 1½ years at 10% per annum, compounded half-yearly?",
+          "q_hi": "₹8,000 का 10% वार्षिक दर से, अर्धवार्षिक चक्रवृद्धि ब्याज पर 1½ वर्ष का मिश्रधन कितना होगा?",
+          "opts": [
+            "₹9,200",
+            "₹9,261",
+            "₹9,600",
+            "₹9,300"
+          ],
+          "opts_hi": [
+            "₹9,200",
+            "₹9,261",
+            "₹9,600",
+            "₹9,300"
+          ],
+          "ans": 1,
+          "exp_en": "The rate is 5% per half-year for 3 half-years. Amount = 8000 × (21/20)³ = 8000 × 9261/8000 = ₹9,261.",
+          "exp_hi": "दर 5% प्रति छमाही, 3 छमाही के लिए। मिश्रधन = 8000 × (21/20)³ = 8000 × 9261/8000 = ₹9,261।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "Rice costing ₹40 per kg is mixed with rice costing ₹55 per kg in the ratio 2 : 3. At what price per kg should the mixture be sold to earn a profit of 20%?",
+          "q_hi": "₹40 प्रति किग्रा वाले चावल को ₹55 प्रति किग्रा वाले चावल के साथ 2 : 3 के अनुपात में मिलाया जाता है। 20% लाभ कमाने के लिए मिश्रण को किस मूल्य प्रति किग्रा पर बेचना चाहिए?",
+          "opts": [
+            "₹60.00",
+            "₹58.20",
+            "₹58.80",
+            "₹56.80"
+          ],
+          "opts_hi": [
+            "₹60.00",
+            "₹58.20",
+            "₹58.80",
+            "₹56.80"
+          ],
+          "ans": 2,
+          "exp_en": "Cost per kg of the mixture = (2×40 + 3×55)/5 = 245/5 = ₹49. Selling price = 49 × 1.2 = ₹58.80.",
+          "exp_hi": "मिश्रण का क्रय मूल्य प्रति किग्रा = (2×40 + 3×55)/5 = 245/5 = ₹49। विक्रय मूल्य = 49 × 1.2 = ₹58.80।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "In an election between two candidates, the winner gets 56% of the total valid votes and wins by 1,260 votes. What is the total number of valid votes?",
+          "q_hi": "दो उम्मीदवारों के बीच एक चुनाव में विजेता को कुल वैध मतों का 56% मिलता है और वह 1,260 मतों से जीतता है। कुल वैध मतों की संख्या कितनी है?",
+          "opts": [
+            "11,200",
+            "9,450",
+            "12,600",
+            "10,500"
+          ],
+          "opts_hi": [
+            "11,200",
+            "9,450",
+            "12,600",
+            "10,500"
+          ],
+          "ans": 3,
+          "exp_en": "Winner 56%, loser 44%, difference = 12% of total = 1,260. Total = 1,260 × 100/12 = 10,500.",
+          "exp_hi": "विजेता 56%, पराजित 44%, अंतर = कुल का 12% = 1,260। कुल = 1,260 × 100/12 = 10,500।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A boat takes 6 hours to go 24 km upstream and 36 km downstream. It takes 6.5 hours to go 36 km upstream and 24 km downstream. What is the speed of the boat in still water?",
+          "q_hi": "एक नाव 24 km धारा के विपरीत और 36 km धारा के अनुकूल जाने में 6 घंटे लेती है। 36 km धारा के विपरीत और 24 km धारा के अनुकूल जाने में वह 6.5 घंटे लेती है। शांत जल में नाव की चाल कितनी है?",
+          "opts": [
+            "11 km/h",
+            "10 km/h",
+            "12 km/h",
+            "9 km/h"
+          ],
+          "opts_hi": [
+            "11 km/h",
+            "10 km/h",
+            "12 km/h",
+            "9 km/h"
+          ],
+          "ans": 1,
+          "exp_en": "Let 1/u = a, 1/d = b. 24a + 36b = 6 and 36a + 24b = 6.5. Adding: a + b = 5/24. Subtracting: a − b = 1/24. So a = 1/8, b = 1/12, giving upstream speed 8 and downstream speed 12 km/h. Still water speed = (8 + 12)/2 = 10 km/h.",
+          "exp_hi": "माना 1/u = a, 1/d = b। 24a + 36b = 6 और 36a + 24b = 6.5। जोड़ने पर a + b = 5/24; घटाने पर a − b = 1/24। अतः a = 1/8, b = 1/12, यानी धारा के विपरीत चाल 8 और अनुकूल चाल 12 km/h। शांत जल में चाल = (8 + 12)/2 = 10 km/h।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "If sin θ = 5/13 and θ is an acute angle, what is the value of cot θ + cosec θ?",
+          "q_hi": "यदि sin θ = 5/13 और θ न्यून कोण है, तो cot θ + cosec θ का मान क्या है?",
+          "opts": [
+            "25/12",
+            "12/5",
+            "5",
+            "13/5"
+          ],
+          "opts_hi": [
+            "25/12",
+            "12/5",
+            "5",
+            "13/5"
+          ],
+          "ans": 2,
+          "exp_en": "cos θ = √(1 − 25/169) = 12/13. So cot θ = 12/5 and cosec θ = 13/5. The sum = 25/5 = 5.",
+          "exp_hi": "cos θ = √(1 − 25/169) = 12/13। अतः cot θ = 12/5 और cosec θ = 13/5। योग = 25/5 = 5।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "Two varieties of rice costing ₹40 per kg and ₹55 per kg are mixed. If the mixture is sold at ₹54 per kg, the seller makes a 20% profit. In what ratio (cheaper : dearer) were the two varieties mixed?",
+          "q_hi": "₹40 प्रति किग्रा और ₹55 प्रति किग्रा वाले चावल की दो किस्मों को मिलाया जाता है। यदि मिश्रण को ₹54 प्रति किग्रा पर बेचने से विक्रेता को 20% लाभ होता है, तो दोनों किस्में किस अनुपात (सस्ती : महंगी) में मिलाई गईं?",
+          "opts": [
+            "2 : 3",
+            "3 : 2",
+            "1 : 2",
+            "2 : 1"
+          ],
+          "opts_hi": [
+            "2 : 3",
+            "3 : 2",
+            "1 : 2",
+            "2 : 1"
+          ],
+          "ans": 3,
+          "exp_en": "Cost price of the mixture = 54 ÷ 1.2 = ₹45 per kg. By alligation, cheaper : dearer = (55 − 45) : (45 − 40) = 10 : 5 = 2 : 1.",
+          "exp_hi": "मिश्रण का क्रय मूल्य = 54 ÷ 1.2 = ₹45 प्रति किग्रा। एलिगेशन से सस्ती : महंगी = (55 − 45) : (45 − 40) = 10 : 5 = 2 : 1।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "The table gives the yearly production (in tonnes) of two factories.\nFactory A: 2021 - 400, 2022 - 450, 2023 - 540.\nFactory B: 2021 - 500, 2022 - 520, 2023 - 600.\nWhat is the percentage increase in the production of Factory A from 2022 to 2023?",
+          "q_hi": "तालिका में दो कारखानों का वार्षिक उत्पादन (टन में) दिया गया है।\nकारखाना A: 2021 - 400, 2022 - 450, 2023 - 540।\nकारखाना B: 2021 - 500, 2022 - 520, 2023 - 600।\nकारखाना A के उत्पादन में 2022 से 2023 तक कितने प्रतिशत की वृद्धि हुई?",
+          "opts": [
+            "15%",
+            "18%",
+            "25%",
+            "20%"
+          ],
+          "opts_hi": [
+            "15%",
+            "18%",
+            "25%",
+            "20%"
+          ],
+          "ans": 3,
+          "exp_en": "Increase = 540 − 450 = 90 tonnes. Percentage increase = 90/450 × 100 = 20%.",
+          "exp_hi": "वृद्धि = 540 − 450 = 90 टन। प्रतिशत वृद्धि = 90/450 × 100 = 20%।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "If tan θ + cot θ = 3, what is the value of tan²θ + cot²θ?",
+          "q_hi": "यदि tan θ + cot θ = 3 है, तो tan²θ + cot²θ का मान क्या है?",
+          "opts": [
+            "11",
+            "7",
+            "5",
+            "9"
+          ],
+          "opts_hi": [
+            "11",
+            "7",
+            "5",
+            "9"
+          ],
+          "ans": 1,
+          "exp_en": "(tan θ + cot θ)² = tan²θ + cot²θ + 2 tan θ cot θ = tan²θ + cot²θ + 2. So 9 = tan²θ + cot²θ + 2, giving 7.",
+          "exp_hi": "(tan θ + cot θ)² = tan²θ + cot²θ + 2 tan θ cot θ = tan²θ + cot²θ + 2। अतः 9 = tan²θ + cot²θ + 2, जिससे मान 7 है।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "Arun starts a business with ₹12,000. After 4 months, Bhavna joins him with ₹15,000. At the end of the year, the total profit is ₹8,800. What is Bhavna's share of the profit?",
+          "q_hi": "अरुण ₹12,000 से व्यापार शुरू करता है। 4 महीने बाद भावना ₹15,000 लेकर उसके साथ जुड़ती है। वर्ष के अंत में कुल लाभ ₹8,800 है। भावना का लाभ में हिस्सा कितना है?",
+          "opts": [
+            "₹3,600",
+            "₹4,000",
+            "₹5,000",
+            "₹4,800"
+          ],
+          "opts_hi": [
+            "₹3,600",
+            "₹4,000",
+            "₹5,000",
+            "₹4,800"
+          ],
+          "ans": 1,
+          "exp_en": "Arun : Bhavna = 12000 × 12 : 15000 × 8 = 144000 : 120000 = 6 : 5. Bhavna's share = 5/11 × 8800 = ₹4,000.",
+          "exp_hi": "अरुण : भावना = 12000 × 12 : 15000 × 8 = 144000 : 120000 = 6 : 5। भावना का हिस्सा = 5/11 × 8800 = ₹4,000।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A solid metallic sphere of radius 3 cm is melted and recast into a solid cone of base radius 3 cm. What is the height of the cone?",
+          "q_hi": "3 सेमी त्रिज्या के एक ठोस धात्विक गोले को पिघलाकर 3 सेमी आधार त्रिज्या वाला एक ठोस शंकु बनाया जाता है। शंकु की ऊँचाई कितनी होगी?",
+          "opts": [
+            "8 cm",
+            "12 cm",
+            "6 cm",
+            "16 cm"
+          ],
+          "opts_hi": [
+            "8 सेमी",
+            "12 सेमी",
+            "6 सेमी",
+            "16 सेमी"
+          ],
+          "ans": 1,
+          "exp_en": "Sphere volume = (4/3)π(27) = 36π. Cone volume = (1/3)π(9)h = 3πh. So 3h = 36, h = 12 cm.",
+          "exp_hi": "गोले का आयतन = (4/3)π(27) = 36π। शंकु का आयतन = (1/3)π(9)h = 3πh। अतः 3h = 36, h = 12 सेमी।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A company's sales (in thousand units) were: 2021 – 240, 2022 – 300, 2023 – 360, 2024 – 324. What is the difference between the percentage increase in sales from 2021 to 2023 and the percentage decrease in sales from 2023 to 2024?",
+          "q_hi": "एक कंपनी की बिक्री (हज़ार इकाइयों में) इस प्रकार थी: 2021 – 240, 2022 – 300, 2023 – 360, 2024 – 324। 2021 से 2023 तक बिक्री में प्रतिशत वृद्धि और 2023 से 2024 तक बिक्री में प्रतिशत कमी का अंतर कितना है?",
+          "opts": [
+            "50%",
+            "30%",
+            "40%",
+            "10%"
+          ],
+          "opts_hi": [
+            "50%",
+            "30%",
+            "40%",
+            "10%"
+          ],
+          "ans": 2,
+          "exp_en": "Increase 2021–2023 = (360 − 240)/240 × 100 = 50%. Decrease 2023–2024 = (360 − 324)/360 × 100 = 10%. Difference = 40%.",
+          "exp_hi": "2021 से 2023 वृद्धि = (360 − 240)/240 × 100 = 50%। 2023 से 2024 कमी = (360 − 324)/360 × 100 = 10%। अंतर = 40%।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A train 150 m long passes a platform 250 m long in 20 seconds. What is the speed of the train in km/h?",
+          "q_hi": "150 m लंबी एक रेलगाड़ी 250 m लंबे प्लेटफॉर्म को 20 सेकंड में पार करती है। रेलगाड़ी की चाल km/h में कितनी है?",
+          "opts": [
+            "78",
+            "72",
+            "66",
+            "60"
+          ],
+          "opts_hi": [
+            "78",
+            "72",
+            "66",
+            "60"
+          ],
+          "ans": 1,
+          "exp_en": "Distance = 150 + 250 = 400 m in 20 s, so speed = 20 m/s = 20 x 18/5 = 72 km/h.",
+          "exp_hi": "दूरी = 150 + 250 = 400 m, समय 20 s, चाल = 20 m/s = 20 x 18/5 = 72 km/h।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "The simple interest on a sum of money for 4 years at 6% per annum is ₹1,440. What is the compound interest on the same sum for 2 years at the same rate, compounded annually?",
+          "q_hi": "किसी धनराशि पर 6% वार्षिक दर से 4 वर्ष का साधारण ब्याज ₹1,440 है। उसी धनराशि पर उसी दर से 2 वर्ष का वार्षिक चक्रवृद्धि ब्याज कितना होगा?",
+          "opts": [
+            "₹680.40",
+            "₹741.60",
+            "₹712.80",
+            "₹763.20"
+          ],
+          "opts_hi": [
+            "₹680.40",
+            "₹741.60",
+            "₹712.80",
+            "₹763.20"
+          ],
+          "ans": 1,
+          "exp_en": "P × 6 × 4/100 = 1440, so P = 6000. CI for 2 years = 6000 × (1.06² − 1) = 6000 × 0.1236 = ₹741.60.",
+          "exp_hi": "P × 6 × 4/100 = 1440, अतः P = 6000। 2 वर्ष का चक्रवृद्धि ब्याज = 6000 × (1.06² − 1) = 6000 × 0.1236 = ₹741.60।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "The HCF of two numbers is 12 and their LCM is 360. If one of the numbers is 60, what is the other number?",
+          "q_hi": "दो संख्याओं का म.स.प. 12 और ल.स.प. 360 है। यदि एक संख्या 60 है, तो दूसरी संख्या क्या है?",
+          "opts": [
+            "72",
+            "84",
+            "60",
+            "48"
+          ],
+          "opts_hi": [
+            "72",
+            "84",
+            "60",
+            "48"
+          ],
+          "ans": 0,
+          "exp_en": "Product of numbers = HCF × LCM = 12 × 360 = 4320. Other number = 4320/60 = 72. Check: HCF(60,72) = 12 and LCM = 360. Correct.",
+          "exp_hi": "संख्याओं का गुणनफल = म.स.प. × ल.स.प. = 12 × 360 = 4320। दूसरी संख्या = 4320/60 = 72। जाँच: म.स.प.(60,72) = 12 और ल.स.प. = 360।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A 2 m tall person standing 30 m away from the foot of a vertical tower observes the top of the tower at an angle of elevation of 60°. Taking √3 = 1.73, what is the approximate height of the tower in metres?",
+          "q_hi": "एक ऊर्ध्वाधर मीनार के आधार से 30 m दूर खड़ा 2 m लंबा व्यक्ति मीनार के शीर्ष को 60° के उन्नयन कोण पर देखता है। √3 = 1.73 लेने पर मीनार की लगभग ऊँचाई मीटर में कितनी है?",
+          "opts": [
+            "57.9",
+            "53.9",
+            "51.9",
+            "55.9"
+          ],
+          "opts_hi": [
+            "57.9",
+            "53.9",
+            "51.9",
+            "55.9"
+          ],
+          "ans": 1,
+          "exp_en": "Height above eye level = 30 × tan 60° = 30√3 = 51.9 m. Add the person's height of 2 m: 53.9 m.",
+          "exp_hi": "आँख के स्तर से ऊपर ऊँचाई = 30 × tan 60° = 30√3 = 51.9 m। व्यक्ति की ऊँचाई 2 m जोड़ने पर: 53.9 m।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "A sector of a circle has a radius of 21 cm and a central angle of 120°. What is the area of the sector? (Take π = 22/7)",
+          "q_hi": "एक वृत्त के त्रिज्यखंड की त्रिज्या 21 सेमी और केंद्रीय कोण 120° है। त्रिज्यखंड का क्षेत्रफल कितना है? (π = 22/7 लें)",
+          "opts": [
+            "422 cm²",
+            "363 cm²",
+            "693 cm²",
+            "462 cm²"
+          ],
+          "opts_hi": [
+            "422 सेमी²",
+            "363 सेमी²",
+            "693 सेमी²",
+            "462 सेमी²"
+          ],
+          "ans": 3,
+          "exp_en": "Area = (120/360) × (22/7) × 21 × 21 = (1/3) × 22 × 3 × 21 = 462 cm².",
+          "exp_hi": "क्षेत्रफल = (120/360) × (22/7) × 21 × 21 = (1/3) × 22 × 63 = 462 सेमी²।",
+          "subject": "Mathematics"
+        },
+        {
+          "q": "Find the missing number in the series: 4, 9, 19, 39, 79, ?",
+          "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 4, 9, 19, 39, 79, ?",
+          "opts": [
+            "155",
+            "163",
+            "159",
+            "149"
+          ],
+          "opts_hi": [
+            "155",
+            "163",
+            "159",
+            "149"
+          ],
+          "ans": 2,
+          "exp_en": "Each term = previous × 2 + 1. 4×2+1=9, 9×2+1=19, 19×2+1=39, 39×2+1=79, so next = 79×2+1 = 159.",
+          "exp_hi": "प्रत्येक पद = पिछला पद × 2 + 1। 4×2+1=9, 9×2+1=19, 19×2+1=39, 39×2+1=79, अतः अगला पद = 79×2+1 = 159।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "A man starts from point P and walks 8 m north. He turns right and walks 6 m, turns right again and walks 12 m, then turns right again and walks 9 m. What is the straight-line distance of his final position from P?",
+          "q_hi": "एक व्यक्ति बिंदु P से चलना शुरू करता है और 8 मी उत्तर की ओर चलता है। वह दाएँ मुड़कर 6 मी चलता है, फिर दाएँ मुड़कर 12 मी चलता है, फिर दाएँ मुड़कर 9 मी चलता है। उसकी अंतिम स्थिति की P से सीधी दूरी कितनी है?",
+          "opts": [
+            "5 m",
+            "4 m",
+            "9 m",
+            "7 m"
+          ],
+          "opts_hi": [
+            "5 मी",
+            "4 मी",
+            "9 मी",
+            "7 मी"
+          ],
+          "ans": 0,
+          "exp_en": "Taking P as (0,0): north 8 → (0,8); east 6 → (6,8); south 12 → (6,−4); west 9 → (−3,−4). Distance = √(3²+4²) = 5 m.",
+          "exp_hi": "P को (0,0) मानें: उत्तर 8 → (0,8); पूर्व 6 → (6,8); दक्षिण 12 → (6,−4); पश्चिम 9 → (−3,−4)। दूरी = √(3²+4²) = 5 मी।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Statements: I. All tables are lamps. II. Some lamps are fans.\nConclusions: I. Some tables are fans. II. Some fans are lamps.\nWhich of the following follows?",
+          "q_hi": "कथन: I. सभी मेज़ें लैंप हैं। II. कुछ लैंप पंखे हैं।\nनिष्कर्ष: I. कुछ मेज़ें पंखे हैं। II. कुछ पंखे लैंप हैं।\nनिम्नलिखित में से कौन-सा अनुसरण करता है?",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
+          "ans": 1,
+          "exp_en": "'Some lamps are fans' converts to 'Some fans are lamps', so II follows. The fans that are lamps need not be the lamps that are tables, so I does not follow.",
+          "exp_hi": "'कुछ लैंप पंखे हैं' का परिवर्तन 'कुछ पंखे लैंप हैं' होता है, अतः II अनुसरण करता है। जो लैंप पंखे हैं वे मेज़ें हों यह आवश्यक नहीं, अतः I अनुसरण नहीं करता।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "In a row of 35 students, Arjun is 12th from the left end and Bilal is 14th from the right end. How many students are there between Arjun and Bilal?",
+          "q_hi": "35 विद्यार्थियों की एक पंक्ति में अर्जुन बाएँ छोर से 12वें स्थान पर है और बिलाल दाएँ छोर से 14वें स्थान पर है। अर्जुन और बिलाल के बीच कितने विद्यार्थी हैं?",
+          "opts": [
+            "9",
+            "7",
+            "8",
+            "10"
+          ],
+          "opts_hi": [
+            "9",
+            "7",
+            "8",
+            "10"
+          ],
+          "ans": 0,
+          "exp_en": "Bilal's position from the left = 35 − 14 + 1 = 22. Students between = 22 − 12 − 1 = 9.",
+          "exp_hi": "बिलाल का बाएँ से स्थान = 35 − 14 + 1 = 22। बीच के विद्यार्थी = 22 − 12 − 1 = 9।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "What should come in place of '?' in the series: 5, 6, 8, 11, 15, ?",
+          "q_hi": "श्रृंखला में '?' के स्थान पर क्या आएगा: 5, 6, 8, 11, 15, ?",
+          "opts": [
+            "21",
+            "18",
+            "19",
+            "20"
+          ],
+          "opts_hi": [
+            "21",
+            "18",
+            "19",
+            "20"
+          ],
+          "ans": 3,
+          "exp_en": "The differences are +1, +2, +3, +4, so the next difference is +5. 15 + 5 = 20.",
+          "exp_hi": "अंतर +1, +2, +3, +4 हैं, इसलिए अगला अंतर +5 होगा। 15 + 5 = 20।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "In a certain code language, DOOR is written as EQRV. How will LAMP be written in that code?",
+          "q_hi": "एक निश्चित कूट भाषा में DOOR को EQRV लिखा जाता है। उसी कूट में LAMP को कैसे लिखा जाएगा?",
+          "opts": [
+            "NCPT",
+            "MBPS",
+            "MCQT",
+            "MCPT"
+          ],
+          "opts_hi": [
+            "NCPT",
+            "MBPS",
+            "MCQT",
+            "MCPT"
+          ],
+          "ans": 3,
+          "exp_en": "The letters are shifted by +1, +2, +3, +4 in order (D→E, O→Q, O→R, R→V). So L+1=M, A+2=C, M+3=P, P+4=T, giving MCPT.",
+          "exp_hi": "अक्षरों को क्रमशः +1, +2, +3, +4 स्थान आगे बढ़ाया गया है (D→E, O→Q, O→R, R→V)। अतः L+1=M, A+2=C, M+3=P, P+4=T, यानी MCPT।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "What will come next in the series? 5, 11, 23, 47, 95, ?",
+          "q_hi": "श्रृंखला में आगे कौन-सी संख्या आएगी? 5, 11, 23, 47, 95, ?",
+          "opts": [
+            "191",
+            "181",
+            "193",
+            "189"
+          ],
+          "opts_hi": [
+            "191",
+            "181",
+            "193",
+            "189"
+          ],
+          "ans": 0,
+          "exp_en": "Each term = previous term × 2 + 1. 5×2+1=11, 11×2+1=23, 23×2+1=47, 47×2+1=95, 95×2+1=191.",
+          "exp_hi": "प्रत्येक पद = पिछला पद × 2 + 1। 5×2+1=11, 11×2+1=23, 23×2+1=47, 47×2+1=95, 95×2+1=191।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Statements: All pens are books. Some books are cups.\nConclusions:\nI. Some pens are cups.\nII. Some cups are books.\nWhich conclusion(s) follow?",
+          "q_hi": "कथन: सभी पेन किताबें हैं। कुछ किताबें कप हैं।\nनिष्कर्ष:\nI. कुछ पेन कप हैं।\nII. कुछ कप किताबें हैं।\nकौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both I and II follow",
+            "Neither I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "I और II दोनों अनुसरण करते हैं",
+            "न तो I और न ही II अनुसरण करता है"
+          ],
+          "ans": 1,
+          "exp_en": "'Some books are cups' converts to 'Some cups are books', so II follows. The cups that are books need not be the books that are pens, so I does not follow.",
+          "exp_hi": "'कुछ किताबें कप हैं' का परिवर्तन 'कुछ कप किताबें हैं' होता है, इसलिए II अनुसरण करता है। जो किताबें कप हैं, वे पेन वाली किताबें हों यह आवश्यक नहीं, इसलिए I अनुसरण नहीं करता।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "In a certain pattern, CAT is related to ECV. In the same way, FOG is related to which of the following?",
+          "q_hi": "एक निश्चित पैटर्न में CAT का संबंध ECV से है। उसी प्रकार FOG का संबंध निम्नलिखित में से किससे है?",
+          "opts": [
+            "GQI",
+            "HPI",
+            "HQI",
+            "HQJ"
+          ],
+          "opts_hi": [
+            "GQI",
+            "HPI",
+            "HQI",
+            "HQJ"
+          ],
+          "ans": 2,
+          "exp_en": "Each letter is shifted forward by 2: C→E, A→C, T→V. So F→H, O→Q, G→I, giving HQI.",
+          "exp_hi": "प्रत्येक अक्षर 2 स्थान आगे बढ़ता है: C→E, A→C, T→V। अतः F→H, O→Q, G→I, यानी HQI।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Statements: I. Some roads are bridges. II. No bridge is a lane.\nConclusions: I. Some roads are not lanes. II. No road is a lane.\nWhich of the following follows?",
+          "q_hi": "कथन: I. कुछ सड़कें पुल हैं। II. कोई पुल गली नहीं है।\nनिष्कर्ष: I. कुछ सड़कें गली नहीं हैं। II. कोई सड़क गली नहीं है।\nनिम्नलिखित में से कौन-सा अनुसरण करता है?",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
+          "ans": 0,
+          "exp_en": "The roads that are bridges cannot be lanes, so some roads are not lanes and conclusion I follows. Other roads that are not bridges may or may not be lanes, so conclusion II is not certain and does not follow.",
+          "exp_hi": "जो सड़कें पुल हैं वे गली नहीं हो सकतीं, इसलिए कुछ सड़कें गली नहीं हैं, अतः निष्कर्ष I अनुसरण करता है। जो सड़कें पुल नहीं हैं वे गली हो भी सकती हैं, इसलिए निष्कर्ष II निश्चित नहीं है और अनुसरण नहीं करता।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Select the option that is related to the third cluster in the same way as the second cluster is related to the first. BEG : DHJ :: KNP : ?",
+          "q_hi": "उस विकल्प का चयन कीजिए जो तीसरे समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा समूह पहले समूह से संबंधित है। BEG : DHJ :: KNP : ?",
+          "opts": [
+            "MPS",
+            "LQS",
+            "NQS",
+            "MQS"
+          ],
+          "opts_hi": [
+            "MPS",
+            "LQS",
+            "NQS",
+            "MQS"
+          ],
+          "ans": 3,
+          "exp_en": "B→D (+2), E→H (+3), G→J (+3). Applying the same to KNP: K+2 = M, N+3 = Q, P+3 = S, giving MQS.",
+          "exp_hi": "B→D (+2), E→H (+3), G→J (+3)। KNP पर यही लगाने पर: K+2 = M, N+3 = Q, P+3 = S, अर्थात MQS।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "In a certain code language, FROM is written as GTRQ. How will LIFT be written in that code?",
+          "q_hi": "एक निश्चित कूट भाषा में FROM को GTRQ लिखा जाता है। उसी कूट में LIFT को कैसे लिखा जाएगा?",
+          "opts": [
+            "NKIX",
+            "MKIX",
+            "MJIX",
+            "MKHX"
+          ],
+          "opts_hi": [
+            "NKIX",
+            "MKIX",
+            "MJIX",
+            "MKHX"
+          ],
+          "ans": 1,
+          "exp_en": "The letters are shifted forward by +1, +2, +3, +4 in order (F→G, R→T, O→R, M→Q). For LIFT: L+1 = M, I+2 = K, F+3 = I, T+4 = X, giving MKIX.",
+          "exp_hi": "अक्षरों को क्रमशः +1, +2, +3, +4 आगे खिसकाया गया है (F→G, R→T, O→R, M→Q)। LIFT के लिए: L+1 = M, I+2 = K, F+3 = I, T+4 = X, अर्थात MKIX।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Statements: I. Some pencils are erasers. II. No eraser is a ruler.\nConclusions: I. Some pencils are not rulers. II. No pencil is a ruler.\nWhich of the following follows?",
+          "q_hi": "कथन: I. कुछ पेंसिलें रबड़ हैं। II. कोई रबड़ स्केल नहीं है।\nनिष्कर्ष: I. कुछ पेंसिलें स्केल नहीं हैं। II. कोई पेंसिल स्केल नहीं है।\nनिम्नलिखित में से कौन-सा सही है?",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
+          "ans": 0,
+          "exp_en": "The pencils that are erasers cannot be rulers, so some pencils are not rulers, and I follows. Other pencils that are not erasers may or may not be rulers, so II does not follow.",
+          "exp_hi": "जो पेंसिलें रबड़ हैं वे स्केल नहीं हो सकतीं, इसलिए कुछ पेंसिलें स्केल नहीं हैं, अतः I अनुसरण करता है। जो पेंसिलें रबड़ नहीं हैं वे स्केल हो भी सकती हैं, इसलिए II अनुसरण नहीं करता।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "FAME : HCOG :: LION : ?",
+          "q_hi": "FAME : HCOG :: LION : ?",
+          "opts": [
+            "MKQP",
+            "NKPQ",
+            "NKQP",
+            "NJQP"
+          ],
+          "opts_hi": [
+            "MKQP",
+            "NKPQ",
+            "NKQP",
+            "NJQP"
+          ],
+          "ans": 2,
+          "exp_en": "Each letter of FAME is moved 2 places forward: F→H, A→C, M→O, E→G. Applying this to LION: L→N, I→K, O→Q, N→P, giving NKQP.",
+          "exp_hi": "FAME के प्रत्येक अक्षर को 2 स्थान आगे बढ़ाया गया है: F→H, A→C, M→O, E→G। LION में: L→N, I→K, O→Q, N→P, अतः NKQP।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Select the odd letter cluster out of the following.",
+          "q_hi": "निम्नलिखित में से विषम अक्षर-समूह चुनिए।",
+          "opts": [
+            "BDF",
+            "GIK",
+            "TVY",
+            "MOQ"
+          ],
+          "opts_hi": [
+            "BDF",
+            "GIK",
+            "TVY",
+            "MOQ"
+          ],
+          "ans": 2,
+          "exp_en": "In BDF, GIK and MOQ each letter is 2 places after the previous one. In TVY, T→V is +2 but V→Y is +3, so TVY is the odd one.",
+          "exp_hi": "BDF, GIK और MOQ में प्रत्येक अक्षर पिछले से 2 स्थान आगे है। TVY में T→V +2 है पर V→Y +3 है, अतः TVY विषम है।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "In a certain code language, PLAN is written as MIXK. How will STOP be written in that code?",
+          "q_hi": "एक निश्चित कूट भाषा में PLAN को MIXK लिखा जाता है। उसी कूट में STOP को कैसे लिखा जाएगा?",
+          "opts": [
+            "PRLM",
+            "QPLM",
+            "PQKM",
+            "PQLM"
+          ],
+          "opts_hi": [
+            "PRLM",
+            "QPLM",
+            "PQKM",
+            "PQLM"
+          ],
+          "ans": 3,
+          "exp_en": "Each letter is moved 3 places backward: P→M, L→I, A→X, N→K. For STOP: S→P, T→Q, O→L, P→M, giving PQLM.",
+          "exp_hi": "प्रत्येक अक्षर को 3 स्थान पीछे किया गया है: P→M, L→I, A→X, N→K। STOP में: S→P, T→Q, O→L, P→M, अतः PQLM।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "In a certain code, CAT is written as EYV. Using the same pattern, how will DOG be written?",
+          "q_hi": "एक निश्चित कूट में CAT को EYV लिखा जाता है। उसी पैटर्न से DOG को कैसे लिखा जाएगा?",
+          "opts": [
+            "FMI",
+            "EMI",
+            "FQI",
+            "FMH"
+          ],
+          "opts_hi": [
+            "FMI",
+            "EMI",
+            "FQI",
+            "FMH"
+          ],
+          "ans": 0,
+          "exp_en": "C+2=E, A−2=Y, T+2=V. So the shifts are +2, −2, +2. For DOG: D+2=F, O−2=M, G+2=I, giving FMI.",
+          "exp_hi": "C+2=E, A−2=Y, T+2=V, अर्थात् +2, −2, +2। DOG में: D+2=F, O−2=M, G+2=I, अतः FMI।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "In a row of students, Ravi is 15th from the left end and Sunil is 18th from the right end. If they exchange their positions, Ravi becomes 25th from the left end. How many students are there in the row?",
+          "q_hi": "छात्रों की एक पंक्ति में रवि बाएँ छोर से 15वें और सुनील दाएँ छोर से 18वें स्थान पर है। यदि वे आपस में स्थान बदल लें, तो रवि बाएँ छोर से 25वें स्थान पर आ जाता है। पंक्ति में कुल कितने छात्र हैं?",
+          "opts": [
+            "42",
+            "41",
+            "44",
+            "43"
+          ],
+          "opts_hi": [
+            "42",
+            "41",
+            "44",
+            "43"
+          ],
+          "ans": 0,
+          "exp_en": "After the exchange Ravi is at Sunil's old position, so Sunil was 25th from the left. He was also 18th from the right. Total = 25 + 18 − 1 = 42.",
+          "exp_hi": "अदला-बदली के बाद रवि सुनील के पुराने स्थान पर है, अतः सुनील बाएँ से 25वें स्थान पर था। वह दाएँ से 18वें स्थान पर भी था। कुल = 25 + 18 − 1 = 42।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "BEAD : DGCF :: HOLD : ?",
+          "q_hi": "BEAD : DGCF :: HOLD : ?",
+          "opts": [
+            "JPNF",
+            "JQMF",
+            "JQNF",
+            "IQNE"
+          ],
+          "opts_hi": [
+            "JPNF",
+            "JQMF",
+            "JQNF",
+            "IQNE"
+          ],
+          "ans": 2,
+          "exp_en": "Each letter of BEAD is shifted +2 to give DGCF. Applying the same to HOLD: H→J, O→Q, L→N, D→F, which gives JQNF.",
+          "exp_hi": "BEAD के प्रत्येक अक्षर में +2 करने पर DGCF बनता है। इसी प्रकार HOLD: H→J, O→Q, L→N, D→F, अर्थात JQNF।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Ravi starts from a point and walks 12 m east. He turns left and walks 9 m. He turns left again and walks 20 m, then turns left once more and walks 9 m. Where is he now with respect to his starting point?",
+          "q_hi": "रवि एक बिंदु से चलना शुरू करता है और 12 मीटर पूर्व की ओर चलता है। वह बाएँ मुड़कर 9 मीटर चलता है। फिर से बाएँ मुड़कर 20 मीटर चलता है, और एक बार फिर बाएँ मुड़कर 9 मीटर चलता है। अब वह अपने प्रारंभिक बिंदु के सापेक्ष कहाँ है?",
+          "opts": [
+            "20 m west",
+            "8 m east",
+            "8 m west",
+            "12 m west"
+          ],
+          "opts_hi": [
+            "20 मीटर पश्चिम",
+            "8 मीटर पूर्व",
+            "8 मीटर पश्चिम",
+            "12 मीटर पश्चिम"
+          ],
+          "ans": 2,
+          "exp_en": "He goes east 12, north 9, west 20, south 9. The north and south moves cancel. Net horizontal movement is 12 − 20 = 8 m towards the west, so he is 8 m west of the start.",
+          "exp_hi": "वह 12 पूर्व, 9 उत्तर, 20 पश्चिम, 9 दक्षिण चलता है। उत्तर और दक्षिण की दूरियाँ बराबर होकर कट जाती हैं। कुल क्षैतिज विस्थापन 12 − 20 = 8 मीटर पश्चिम की ओर है, अतः वह प्रारंभिक बिंदु से 8 मीटर पश्चिम में है।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Statements: I. Some books are pens. II. No pen is a ruler.\nConclusions: I. Some books are not rulers. II. No book is a ruler.\nWhich of the following follows?",
+          "q_hi": "कथन: I. कुछ किताबें पेन हैं। II. कोई पेन रूलर नहीं है।\nनिष्कर्ष: I. कुछ किताबें रूलर नहीं हैं। II. कोई किताब रूलर नहीं है।\nनिम्नलिखित में से कौन-सा निष्कर्ष अनुसरण करता है?",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
+          "ans": 0,
+          "exp_en": "The books that are pens cannot be rulers, so some books are not rulers (I follows). Nothing is stated about the other books, so 'No book is a ruler' cannot be concluded (II does not follow).",
+          "exp_hi": "जो किताबें पेन हैं वे रूलर नहीं हो सकतीं, इसलिए कुछ किताबें रूलर नहीं हैं (I अनुसरण करता है)। शेष किताबों के बारे में कुछ नहीं कहा गया, अतः 'कोई किताब रूलर नहीं है' नहीं निकाला जा सकता (II अनुसरण नहीं करता)।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Six persons P, Q, R, S, T and U sit in a row facing north. R sits third from the left end. S sits immediately to the right of R. Q sits at the left end. T sits between Q and R. P does not sit at either end. How many persons sit between T and P?",
+          "q_hi": "छह व्यक्ति P, Q, R, S, T और U उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R बाएँ सिरे से तीसरे स्थान पर बैठा है। S, R के ठीक दाएँ बैठा है। Q बाएँ सिरे पर बैठा है। T, Q और R के बीच में बैठा है। P किसी भी सिरे पर नहीं बैठा है। T और P के बीच कितने व्यक्ति बैठे हैं?",
+          "opts": [
+            "4",
+            "1",
+            "2",
+            "3"
+          ],
+          "opts_hi": [
+            "4",
+            "1",
+            "2",
+            "3"
+          ],
+          "ans": 2,
+          "exp_en": "Order from left: Q, T, R, S, P, U. P cannot be at an end, so P is fifth and U is sixth. Between T (2nd) and P (5th) sit R and S, which is 2 persons.",
+          "exp_hi": "बाएँ से क्रम: Q, T, R, S, P, U। P किसी सिरे पर नहीं है, इसलिए P पाँचवें और U छठे स्थान पर है। T (दूसरा) और P (पाँचवाँ) के बीच R और S बैठे हैं, यानी 2 व्यक्ति।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Which letter-cluster should replace '?' in the series: AZ, CX, EV, GT, ?",
+          "q_hi": "श्रृंखला में '?' के स्थान पर कौन-सा अक्षर-समूह आएगा: AZ, CX, EV, GT, ?",
+          "opts": [
+            "IR",
+            "JR",
+            "HS",
+            "IS"
+          ],
+          "opts_hi": [
+            "IR",
+            "JR",
+            "HS",
+            "IS"
+          ],
+          "ans": 0,
+          "exp_en": "The first letters go A, C, E, G, so the next is I. The second letters go Z, X, V, T, so the next is R. The answer is IR.",
+          "exp_hi": "पहले अक्षर A, C, E, G हैं, अतः अगला I है। दूसरे अक्षर Z, X, V, T हैं, अतः अगला R है। उत्तर IR है।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "FROG is related to GTRK in a certain way. In the same way, CAKE is related to which of the following?",
+          "q_hi": "FROG का संबंध GTRK से एक निश्चित तरीके से है। उसी प्रकार CAKE का संबंध निम्न में से किससे है?",
+          "opts": [
+            "DCMI",
+            "DCNI",
+            "EDNI",
+            "DBNI"
+          ],
+          "opts_hi": [
+            "DCMI",
+            "DCNI",
+            "EDNI",
+            "DBNI"
+          ],
+          "ans": 1,
+          "exp_en": "In FROG→GTRK the letters are shifted by +1, +2, +3, +4 in order (F→G, R→T, O→R, G→K). Applying this to CAKE: C+1=D, A+2=C, K+3=N, E+4=I, which gives DCNI.",
+          "exp_hi": "FROG→GTRK में अक्षर क्रमशः +1, +2, +3, +4 खिसकते हैं (F→G, R→T, O→R, G→K)। CAKE पर लगाने से C+1=D, A+2=C, K+3=N, E+4=I, यानी DCNI।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Statements: I. Some roads are bridges. II. All bridges are rivers.\nConclusions: I. Some roads are rivers. II. All rivers are bridges.\nWhich of the following follows?",
+          "q_hi": "कथन: I. कुछ सड़कें पुल हैं। II. सभी पुल नदियाँ हैं।\nनिष्कर्ष: I. कुछ सड़कें नदियाँ हैं। II. सभी नदियाँ पुल हैं।\nनिम्न में से कौन-सा सही है?",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+            "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+          ],
+          "ans": 0,
+          "exp_en": "Those roads that are bridges are also rivers, because all bridges are rivers. So 'Some roads are rivers' follows. 'All rivers are bridges' is a reversal of statement II and does not follow. Only conclusion I follows.",
+          "exp_hi": "जो सड़कें पुल हैं वे नदियाँ भी हैं, क्योंकि सभी पुल नदियाँ हैं। इसलिए 'कुछ सड़कें नदियाँ हैं' सही है। 'सभी नदियाँ पुल हैं' कथन II का उलटा है और अनुसरण नहीं करता। केवल निष्कर्ष I सही है।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "In a certain code, FARM is written as HCTO. In the same code, how will SOIL be written?",
+          "q_hi": "एक निश्चित कोड में FARM को HCTO लिखा जाता है। उसी कोड में SOIL को कैसे लिखा जाएगा?",
+          "opts": [
+            "UQKN",
+            "TPJM",
+            "UQLN",
+            "UPKN"
+          ],
+          "opts_hi": [
+            "UQKN",
+            "TPJM",
+            "UQLN",
+            "UPKN"
+          ],
+          "ans": 0,
+          "exp_en": "Each letter is shifted 2 places forward: F→H, A→C, R→T, M→O. So S→U, O→Q, I→K, L→N, giving UQKN.",
+          "exp_hi": "प्रत्येक अक्षर को 2 स्थान आगे बढ़ाया गया है: F→H, A→C, R→T, M→O। अतः S→U, O→Q, I→K, L→N, यानी UQKN।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Five persons Dev, Esha, Farid, Gita and Hari sit in a row facing north. Esha sits at the extreme right end. Farid sits immediately to the left of Esha. Hari sits immediately between Dev and Farid. How many persons sit between Gita and Hari?",
+          "q_hi": "पाँच व्यक्ति देव, एशा, फरीद, गीता और हरि उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। एशा सबसे दाएँ छोर पर बैठी है। फरीद एशा के ठीक बाईं ओर बैठा है। हरि, देव और फरीद के ठीक बीच में बैठा है। गीता और हरि के बीच कितने व्यक्ति बैठे हैं?",
+          "opts": [
+            "2",
+            "3",
+            "1",
+            "0"
+          ],
+          "opts_hi": [
+            "2",
+            "3",
+            "1",
+            "0"
+          ],
+          "ans": 2,
+          "exp_en": "Esha is 5th from the left and Farid is 4th. Hari is immediately between Dev and Farid, so Hari is 3rd and Dev is 2nd. Gita takes the 1st seat. The order is Gita, Dev, Hari, Farid, Esha, so only Dev sits between Gita and Hari.",
+          "exp_hi": "एशा बाएँ से 5वें और फरीद 4थे स्थान पर है। हरि, देव और फरीद के ठीक बीच में है, इसलिए हरि 3रे और देव 2रे स्थान पर है। गीता पहले स्थान पर है। क्रम: गीता, देव, हरि, फरीद, एशा। अतः गीता और हरि के बीच केवल देव बैठा है।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Statements: I. All roses are flowers. II. No flower is a stone. Conclusions: I. No rose is a stone. II. Some stones are roses. Which of the following follows?",
+          "q_hi": "कथन: I. सभी गुलाब फूल हैं। II. कोई फूल पत्थर नहीं है। निष्कर्ष: I. कोई गुलाब पत्थर नहीं है। II. कुछ पत्थर गुलाब हैं। निम्नलिखित में से कौन-सा सही है?",
+          "opts": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions follow",
+            "Neither conclusion follows"
+          ],
+          "opts_hi": [
+            "केवल निष्कर्ष I अनुसरण करता है",
+            "केवल निष्कर्ष II अनुसरण करता है",
+            "दोनों निष्कर्ष अनुसरण करते हैं",
+            "कोई भी निष्कर्ष अनुसरण नहीं करता"
+          ],
+          "ans": 0,
+          "exp_en": "All roses are flowers and no flower is a stone, so no rose is a stone. Conclusion I follows. Conclusion II contradicts this, so it does not follow.",
+          "exp_hi": "सभी गुलाब फूल हैं और कोई फूल पत्थर नहीं है, इसलिए कोई गुलाब पत्थर नहीं है। निष्कर्ष I सही है। निष्कर्ष II इसके विपरीत है, इसलिए सही नहीं है।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Select the option that is related to the third word in the same way as the second word is related to the first. MARK : OYTI :: BELT : ?",
+          "q_hi": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है। MARK : OYTI :: BELT : ?",
+          "opts": [
+            "CDMR",
+            "DCMR",
+            "DCNR",
+            "DGNR"
+          ],
+          "opts_hi": [
+            "CDMR",
+            "DCMR",
+            "DCNR",
+            "DGNR"
+          ],
+          "ans": 2,
+          "exp_en": "The letter shifts are +2, −2, +2, −2 (M→O, A→Y, R→T, K→I). Applying this to BELT: B+2 = D, E−2 = C, L+2 = N, T−2 = R, giving DCNR.",
+          "exp_hi": "अक्षरों में क्रमशः +2, −2, +2, −2 का परिवर्तन होता है (M→O, A→Y, R→T, K→I)। BELT पर लगाने पर: B+2 = D, E−2 = C, L+2 = N, T−2 = R, इसलिए उत्तर DCNR है।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Pointing to a girl, Kabir said, \"Her mother is the only daughter of my mother's father.\" How is the girl related to Kabir?",
+          "q_hi": "एक लड़की की ओर इशारा करते हुए कबीर ने कहा, \"उसकी माँ मेरी माँ के पिता की इकलौती पुत्री है।\" वह लड़की कबीर से किस प्रकार संबंधित है?",
+          "opts": [
+            "Cousin",
+            "Niece",
+            "Sister",
+            "Aunt"
+          ],
+          "opts_hi": [
+            "चचेरी/ममेरी बहन",
+            "भतीजी/भांजी",
+            "बहन",
+            "मौसी/बुआ"
+          ],
+          "ans": 2,
+          "exp_en": "The only daughter of Kabir's mother's father is Kabir's own mother. So the girl's mother is Kabir's mother, which makes the girl Kabir's sister.",
+          "exp_hi": "कबीर की माँ के पिता की इकलौती पुत्री कबीर की स्वयं की माँ है। अतः लड़की की माँ कबीर की माँ है, यानी लड़की कबीर की बहन है।",
+          "subject": "General Intelligence & Reasoning"
+        },
+        {
+          "q": "Which Article of the Indian Constitution deals with the abolition of untouchability?",
+          "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद अस्पृश्यता के उन्मूलन से संबंधित है?",
+          "opts": [
+            "Article 15",
+            "Article 17",
+            "Article 23",
+            "Article 21"
+          ],
+          "opts_hi": [
+            "अनुच्छेद 15",
+            "अनुच्छेद 17",
+            "अनुच्छेद 23",
+            "अनुच्छेद 21"
+          ],
+          "ans": 1,
+          "exp_en": "Article 17 abolishes untouchability and forbids its practice in any form.",
+          "exp_hi": "अनुच्छेद 17 अस्पृश्यता का उन्मूलन करता है और किसी भी रूप में इसके आचरण को निषिद्ध करता है।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "Who among the following founded the Satyashodhak Samaj in 1873?",
+          "q_hi": "निम्नलिखित में से किसने 1873 में सत्यशोधक समाज की स्थापना की?",
+          "opts": [
+            "Dayananda Saraswati",
+            "Raja Ram Mohan Roy",
+            "Jyotirao Phule",
+            "Swami Vivekananda"
+          ],
+          "opts_hi": [
+            "दयानंद सरस्वती",
+            "राजा राम मोहन राय",
+            "ज्योतिराव फुले",
+            "स्वामी विवेकानंद"
+          ],
+          "ans": 2,
+          "exp_en": "Jyotirao Phule founded the Satyashodhak Samaj in Pune in 1873 to promote social equality and fight caste discrimination.",
+          "exp_hi": "ज्योतिराव फुले ने 1873 में पुणे में सामाजिक समानता को बढ़ावा देने और जातिगत भेदभाव से लड़ने के लिए सत्यशोधक समाज की स्थापना की।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "The book 'Wings of Fire' is the autobiography of which Indian personality?",
+          "q_hi": "'विंग्स ऑफ फायर' पुस्तक किस भारतीय हस्ती की आत्मकथा है?",
+          "opts": [
+            "Homi J. Bhabha",
+            "Vikram Sarabhai",
+            "Satish Dhawan",
+            "A. P. J. Abdul Kalam"
+          ],
+          "opts_hi": [
+            "होमी जे. भाभा",
+            "विक्रम साराभाई",
+            "सतीश धवन",
+            "ए. पी. जे. अब्दुल कलाम"
+          ],
+          "ans": 3,
+          "exp_en": "Wings of Fire is the autobiography of A. P. J. Abdul Kalam, written with Arun Tiwari.",
+          "exp_hi": "विंग्स ऑफ फायर ए. पी. जे. अब्दुल कलाम की आत्मकथा है, जो अरुण तिवारी के साथ लिखी गई।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "The Sun Temple at Konark, a UNESCO World Heritage Site, is located in which Indian state?",
+          "q_hi": "कोणार्क का सूर्य मंदिर, जो यूनेस्को विश्व धरोहर स्थल है, किस भारतीय राज्य में स्थित है?",
+          "opts": [
+            "Tamil Nadu",
+            "Gujarat",
+            "Odisha",
+            "Karnataka"
+          ],
+          "opts_hi": [
+            "तमिलनाडु",
+            "गुजरात",
+            "ओडिशा",
+            "कर्नाटक"
+          ],
+          "ans": 2,
+          "exp_en": "The Konark Sun Temple, built in the 13th century by King Narasimhadeva I of the Eastern Ganga dynasty, is in Odisha.",
+          "exp_hi": "कोणार्क सूर्य मंदिर 13वीं सदी में पूर्वी गंग वंश के राजा नरसिंहदेव प्रथम ने बनवाया था और यह ओडिशा में है।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "Which of the following is a Kharif crop of India?",
+          "q_hi": "निम्नलिखित में से कौन भारत की खरीफ फसल है?",
+          "opts": [
+            "Wheat",
+            "Mustard",
+            "Rice",
+            "Gram"
+          ],
+          "opts_hi": [
+            "गेहूं",
+            "सरसों",
+            "चावल",
+            "चना"
+          ],
+          "ans": 2,
+          "exp_en": "Rice is sown with the onset of monsoon (June-July) and harvested in autumn, so it is a Kharif crop. Wheat, mustard and gram are Rabi crops.",
+          "exp_hi": "चावल मानसून के आगमन (जून-जुलाई) पर बोया जाता है और शरद ऋतु में काटा जाता है, इसलिए यह खरीफ फसल है। गेहूं, सरसों और चना रबी फसलें हैं।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "Under which Article of the Indian Constitution can the President proclaim a National Emergency?",
+          "q_hi": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत राष्ट्रपति राष्ट्रीय आपातकाल की घोषणा कर सकते हैं?",
+          "opts": [
+            "Article 368",
+            "Article 356",
+            "Article 352",
+            "Article 360"
+          ],
+          "opts_hi": [
+            "अनुच्छेद 368",
+            "अनुच्छेद 356",
+            "अनुच्छेद 352",
+            "अनुच्छेद 360"
+          ],
+          "ans": 2,
+          "exp_en": "Article 352 deals with National Emergency. Article 356 deals with President's Rule in states, Article 360 with Financial Emergency, and Article 368 with amendment of the Constitution.",
+          "exp_hi": "अनुच्छेद 352 राष्ट्रीय आपातकाल से संबंधित है। अनुच्छेद 356 राज्यों में राष्ट्रपति शासन, 360 वित्तीय आपातकाल और 368 संविधान संशोधन से संबंधित है।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "The Battle of Plassey, which laid the foundation of British rule in Bengal, was fought in which year?",
+          "q_hi": "प्लासी का युद्ध, जिसने बंगाल में ब्रिटिश शासन की नींव रखी, किस वर्ष लड़ा गया था?",
+          "opts": [
+            "1857",
+            "1707",
+            "1764",
+            "1757"
+          ],
+          "opts_hi": [
+            "1857",
+            "1707",
+            "1764",
+            "1757"
+          ],
+          "ans": 3,
+          "exp_en": "The Battle of Plassey was fought in 1757 between Robert Clive and Siraj-ud-Daulah. The Battle of Buxar was in 1764.",
+          "exp_hi": "प्लासी का युद्ध 1757 में रॉबर्ट क्लाइव और सिराजुद्दौला के बीच हुआ था। बक्सर का युद्ध 1764 में हुआ था।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "'Malgudi Days' is a famous collection of short stories written by which author?",
+          "q_hi": "'मालगुडी डेज़' किस लेखक द्वारा लिखित प्रसिद्ध कहानी संग्रह है?",
+          "opts": [
+            "R. K. Narayan",
+            "Ruskin Bond",
+            "Khushwant Singh",
+            "Mulk Raj Anand"
+          ],
+          "opts_hi": [
+            "आर. के. नारायण",
+            "रस्किन बॉन्ड",
+            "खुशवंत सिंह",
+            "मुल्क राज आनंद"
+          ],
+          "ans": 0,
+          "exp_en": "Malgudi Days was written by R. K. Narayan and is set in the fictional town of Malgudi.",
+          "exp_hi": "मालगुडी डेज़ आर. के. नारायण ने लिखी है और इसकी कथाएँ काल्पनिक नगर मालगुडी में स्थित हैं।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "The Tropic of Cancer does NOT pass through which of the following Indian states?",
+          "q_hi": "कर्क रेखा निम्नलिखित में से किस भारतीय राज्य से होकर नहीं गुजरती?",
+          "opts": [
+            "Chhattisgarh",
+            "Tripura",
+            "Jharkhand",
+            "Odisha"
+          ],
+          "opts_hi": [
+            "छत्तीसगढ़",
+            "त्रिपुरा",
+            "झारखंड",
+            "ओडिशा"
+          ],
+          "ans": 3,
+          "exp_en": "The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Odisha is not one of them.",
+          "exp_hi": "कर्क रेखा आठ राज्यों से गुजरती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिजोरम। ओडिशा इनमें नहीं है।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "The Permanent Settlement of land revenue in Bengal in 1793 was introduced by which Governor-General?",
+          "q_hi": "1793 में बंगाल में भू-राजस्व का स्थायी बंदोबस्त किस गवर्नर-जनरल ने लागू किया?",
+          "opts": [
+            "Warren Hastings",
+            "Lord Cornwallis",
+            "Lord Dalhousie",
+            "Lord Wellesley"
+          ],
+          "opts_hi": [
+            "वारेन हेस्टिंग्स",
+            "लॉर्ड कॉर्नवालिस",
+            "लॉर्ड डलहौजी",
+            "लॉर्ड वेलेज़ली"
+          ],
+          "ans": 1,
+          "exp_en": "Lord Cornwallis introduced the Permanent Settlement (Zamindari system) in 1793. Dalhousie is linked with the Doctrine of Lapse and Wellesley with the Subsidiary Alliance.",
+          "exp_hi": "लॉर्ड कॉर्नवालिस ने 1793 में स्थायी बंदोबस्त (जमींदारी प्रथा) लागू किया। डलहौजी व्यपगत का सिद्धांत और वेलेज़ली सहायक संधि से जुड़े हैं।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "The 'Arthashastra', an ancient Indian treatise on statecraft and economic policy, was written by whom?",
+          "q_hi": "राज्य-शासन और आर्थिक नीति पर प्राचीन भारतीय ग्रंथ 'अर्थशास्त्र' किसने लिखा?",
+          "opts": [
+            "Banabhatta",
+            "Vishakhadatta",
+            "Kalidasa",
+            "Kautilya"
+          ],
+          "opts_hi": [
+            "बाणभट्ट",
+            "विशाखदत्त",
+            "कालिदास",
+            "कौटिल्य"
+          ],
+          "ans": 3,
+          "exp_en": "The Arthashastra was written by Kautilya (Chanakya), the adviser of Chandragupta Maurya. Vishakhadatta wrote Mudrarakshasa.",
+          "exp_hi": "अर्थशास्त्र की रचना कौटिल्य (चाणक्य) ने की, जो चंद्रगुप्त मौर्य के सलाहकार थे। विशाखदत्त ने मुद्राराक्षस लिखा।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "Which of the following is the headquarters of the Reserve Bank of India?",
+          "q_hi": "भारतीय रिज़र्व बैंक का मुख्यालय निम्नलिखित में से कहाँ स्थित है?",
+          "opts": [
+            "Kolkata",
+            "New Delhi",
+            "Mumbai",
+            "Chennai"
+          ],
+          "opts_hi": [
+            "कोलकाता",
+            "नई दिल्ली",
+            "मुंबई",
+            "चेन्नई"
+          ],
+          "ans": 2,
+          "exp_en": "The RBI was established in 1935 and has been headquartered in Mumbai since 1937. It was initially located in Kolkata.",
+          "exp_hi": "RBI की स्थापना 1935 में हुई और 1937 से इसका मुख्यालय मुंबई में है। पहले यह कोलकाता में था।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "The Tungabhadra Dam, a major multipurpose project, is located in which Indian state?",
+          "q_hi": "प्रमुख बहुउद्देशीय परियोजना तुंगभद्रा बांध भारत के किस राज्य में स्थित है?",
+          "opts": [
+            "Maharashtra",
+            "Kerala",
+            "Karnataka",
+            "Telangana"
+          ],
+          "opts_hi": [
+            "महाराष्ट्र",
+            "केरल",
+            "कर्नाटक",
+            "तेलंगाना"
+          ],
+          "ans": 2,
+          "exp_en": "The Tungabhadra Dam is built across the Tungabhadra River near Hosapete in Karnataka.",
+          "exp_hi": "तुंगभद्रा बांध कर्नाटक में होसपेटे के पास तुंगभद्रा नदी पर बना है।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "The classical dance form Kuchipudi originated in which Indian state?",
+          "q_hi": "शास्त्रीय नृत्य कुचिपुड़ी का उद्भव भारत के किस राज्य में हुआ?",
+          "opts": [
+            "Tamil Nadu",
+            "Andhra Pradesh",
+            "Kerala",
+            "Odisha"
+          ],
+          "opts_hi": [
+            "तमिलनाडु",
+            "आंध्र प्रदेश",
+            "केरल",
+            "ओडिशा"
+          ],
+          "ans": 1,
+          "exp_en": "Kuchipudi originated in the village of Kuchipudi in Andhra Pradesh. Odissi is from Odisha, Bharatanatyam from Tamil Nadu and Mohiniyattam from Kerala.",
+          "exp_hi": "कुचिपुड़ी का उद्भव आंध्र प्रदेश के कुचिपुड़ी गाँव में हुआ। ओडिसी ओडिशा, भरतनाट्यम तमिलनाडु और मोहिनीअट्टम केरल से है।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "The Fundamental Duties were added to the Indian Constitution by which Constitutional Amendment Act?",
+          "q_hi": "भारतीय संविधान में मौलिक कर्तव्य किस संविधान संशोधन अधिनियम द्वारा जोड़े गए थे?",
+          "opts": [
+            "52nd Amendment",
+            "44th Amendment",
+            "42nd Amendment",
+            "61st Amendment"
+          ],
+          "opts_hi": [
+            "52वाँ संशोधन",
+            "44वाँ संशोधन",
+            "42वाँ संशोधन",
+            "61वाँ संशोधन"
+          ],
+          "ans": 2,
+          "exp_en": "Part IVA (Article 51A) containing Fundamental Duties was added by the 42nd Amendment in 1976, on the recommendation of the Swaran Singh Committee.",
+          "exp_hi": "भाग IVक (अनुच्छेद 51क) में मौलिक कर्तव्य 1976 में 42वें संशोधन द्वारा स्वर्ण सिंह समिति की सिफारिश पर जोड़े गए।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "Which Nawab of Bengal was defeated by the British East India Company in the Battle of Plassey in 1757?",
+          "q_hi": "1757 के प्लासी के युद्ध में ईस्ट इंडिया कंपनी द्वारा बंगाल के किस नवाब को हराया गया था?",
+          "opts": [
+            "Mir Qasim",
+            "Mir Jafar",
+            "Siraj-ud-Daulah",
+            "Shuja-ud-Daulah"
+          ],
+          "opts_hi": [
+            "मीर कासिम",
+            "मीर जाफर",
+            "सिराजुद्दौला",
+            "शुजाउद्दौला"
+          ],
+          "ans": 2,
+          "exp_en": "Robert Clive defeated Siraj-ud-Daulah at Plassey in 1757. Mir Jafar, who betrayed him, was made Nawab afterwards.",
+          "exp_hi": "1757 में प्लासी में रॉबर्ट क्लाइव ने सिराजुद्दौला को हराया। विश्वासघात करने वाले मीर जाफर को बाद में नवाब बनाया गया।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "One-rupee notes in India are issued by which authority?",
+          "q_hi": "भारत में एक रुपये के नोट कौन जारी करता है?",
+          "opts": [
+            "Reserve Bank of India",
+            "Ministry of Finance, Government of India",
+            "SEBI",
+            "NITI Aayog"
+          ],
+          "opts_hi": [
+            "भारतीय रिज़र्व बैंक",
+            "वित्त मंत्रालय, भारत सरकार",
+            "सेबी",
+            "नीति आयोग"
+          ],
+          "ans": 1,
+          "exp_en": "One-rupee notes and coins are issued by the Government of India through the Ministry of Finance. The RBI issues notes of Rs 2 and above.",
+          "exp_hi": "एक रुपये के नोट और सिक्के वित्त मंत्रालय के माध्यम से भारत सरकार जारी करती है। RBI 2 रुपये और उससे ऊपर के नोट जारी करता है।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "How many players from each team are on the mat at a time in a standard kabaddi match?",
+          "q_hi": "मानक कबड्डी मैच में प्रत्येक टीम के कितने खिलाड़ी एक समय में मैट पर होते हैं?",
+          "opts": [
+            "8",
+            "7",
+            "6",
+            "9"
+          ],
+          "opts_hi": [
+            "8",
+            "7",
+            "6",
+            "9"
+          ],
+          "ans": 1,
+          "exp_en": "Each kabaddi team fields 7 players on the mat at a time, with 5 substitutes.",
+          "exp_hi": "कबड्डी में प्रत्येक टीम के 7 खिलाड़ी एक समय में मैट पर होते हैं, जबकि 5 अतिरिक्त खिलाड़ी होते हैं।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "The Battle of Plassey in 1757 was fought between the forces of the British East India Company and which ruler?",
+          "q_hi": "1757 का प्लासी का युद्ध ब्रिटिश ईस्ट इंडिया कंपनी और किस शासक की सेनाओं के बीच लड़ा गया था?",
+          "opts": [
+            "Tipu Sultan",
+            "Mir Qasim",
+            "Siraj-ud-Daulah",
+            "Shuja-ud-Daulah"
+          ],
+          "opts_hi": [
+            "टीपू सुल्तान",
+            "मीर कासिम",
+            "सिराजुद्दौला",
+            "शुजाउद्दौला"
+          ],
+          "ans": 2,
+          "exp_en": "At Plassey (1757), Robert Clive defeated Siraj-ud-Daulah, the Nawab of Bengal. Mir Qasim and Shuja-ud-Daulah were involved in the Battle of Buxar (1764).",
+          "exp_hi": "प्लासी (1757) में रॉबर्ट क्लाइव ने बंगाल के नवाब सिराजुद्दौला को हराया। मीर कासिम और शुजाउद्दौला बक्सर के युद्ध (1764) से जुड़े थे।",
+          "subject": "General Awareness & Current Affairs"
+        },
+        {
+          "q": "The Tungabhadra river is a major tributary of which river?",
+          "q_hi": "तुंगभद्रा नदी किस नदी की प्रमुख सहायक नदी है?",
+          "opts": [
+            "Mahanadi",
+            "Kaveri",
+            "Krishna",
+            "Godavari"
+          ],
+          "opts_hi": [
+            "महानदी",
+            "कावेरी",
+            "कृष्णा",
+            "गोदावरी"
+          ],
+          "ans": 2,
+          "exp_en": "The Tungabhadra is formed by the Tunga and Bhadra rivers in Karnataka. It joins the Krishna river as a right-bank tributary.",
+          "exp_hi": "तुंगभद्रा नदी कर्नाटक में तुंगा और भद्रा नदियों के मिलने से बनती है। यह कृष्णा नदी की दाएँ तट की सहायक नदी है।",
+          "subject": "General Awareness & Current Affairs"
+        }
+      ]
     }
   ]
 }
