@@ -14,6 +14,10 @@ const PACK_FILES = {
   supertet: () => fs.readFileSync(path.join(__dirname, '_pack', 'supertet.enc')),
   supertet2: () => fs.readFileSync(path.join(__dirname, '_pack', 'supertet2.enc')),
   supertet3: () => fs.readFileSync(path.join(__dirname, '_pack', 'supertet3.enc')),
+  uptet3: () => fs.readFileSync(path.join(__dirname, '_pack', 'supertet3.enc')),   // same file as supertet3
+  uptet_p1: () => fs.readFileSync(path.join(__dirname, '_pack', 'uptet_p1.enc')),
+  rrbd: () => fs.readFileSync(path.join(__dirname, '_pack', 'rrbd.enc')),
+  rrbd2: () => fs.readFileSync(path.join(__dirname, '_pack', 'rrbd2.enc')),
   // New pack? Add a line here with a literal path, e.g.  supertet3: () => fs.readFileSync(path.join(__dirname, '_pack', 'supertet3.enc')),
 };
 
