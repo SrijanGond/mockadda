@@ -890,7 +890,7 @@ function groupQuestionsBySubject(questions){
 // The list of packs (names, prices, bundles) comes from /api/catalog, which is built from api/_lib/verify.js.
 // To add a pack you only edit that file on the server - this card shows it automatically.
 const PACK_API = { createUrl:'/api/create-order', callbackPath:'/api/payment-callback', recoverUrl:'/api/chsl-recover', downloadUrl:'/api/chsl-download', catalogUrl:'/api/catalog', email:'readymadequiz.co.in@gmail.com' };
-const PACK_EXAM_NAMES = { ssc_chsl:'SSC CHSL Tier 1', super_tet:'UP Super TET' };
+const PACK_EXAM_NAMES = { ssc_chsl:'SSC CHSL Tier 1', super_tet:'UP Super TET', rrb_group_d:'RRB Group D' };
 const PACK_BACKUP_LINKS = { chsl:'https://rzp.io/rzp/A1CZzxO' };   // optional manual backup payment link per pack
 let packCatalogPromise=null;
 function loadPackCatalog(){
