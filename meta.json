@@ -440,13 +440,6 @@
             "duration": 90,
             "difficulty": "Medium",
             "questionCount": 100
-          },
-          {
-            "id": "rrb_group_d_8",
-            "title": "RRB Group D Full Mock Test 8 (CBT Pattern)",
-            "duration": 90,
-            "difficulty": "Medium",
-            "questionCount": 100
           }
         ]
       }
@@ -864,6 +857,13 @@
           {
             "id": "up_police_constable_6",
             "title": "UP Police Constable Full Mock Test 6 (2026 Pattern)",
+            "duration": 120,
+            "difficulty": "Medium",
+            "questionCount": 150
+          },
+          {
+            "id": "up_police_constable_7",
+            "title": "UP Police Constable Full Mock Test 7 (2026 Pattern)",
             "duration": 120,
             "difficulty": "Medium",
             "questionCount": 150
