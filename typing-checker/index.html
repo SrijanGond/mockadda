@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Typing checker</title>
+<meta name="description" content="Compare your typing with the original PDF and see every mistake."><meta name="claude:search" content="A proofreading tool that compares typed text with a source PDF. Upload the PDF, add the typed file or paste the text, and see missing, extra and wrong words marked like a red-pen correction, with page numbers.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Noto+Serif+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f4;--card:#fff;--ink:#17202b;--mute:#566272;--line:#cbd3dc;--blue:#1e4fa3;--red:#b4232c;--redbg:#fbe4e5;--grn:#17663a;--grnbg:#dff2e6;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10161e;--card:#1a222d;--ink:#e6ebf1;--mute:#9daabb;--line:#344050;--blue:#8db4f5;--red:#ff9a9f;--redbg:#4a2227;--grn:#85d9a6;--grnbg:#1c3d2b;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#10161e;--card:#1a222d;--ink:#e6ebf1;--mute:#9daabb;--line:#344050;--blue:#8db4f5;--red:#ff9a9f;--redbg:#4a2227;--grn:#85d9a6;--grnbg:#1c3d2b;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Serif","Noto Serif Devanagari",Georgia,serif}
+main{max-width:52rem;margin:auto;padding:1.5rem 1rem}
+h1{margin:0;border-bottom:3px double var(--red);font-size:1.8rem}
+section{background:var(--card);border:1px solid var(--line);padding:1rem;margin-top:1rem}
+h2{font-size:1.05rem;margin:0 0 .5rem}
+input,textarea,button{font:inherit;color:inherit;max-width:100%}
+textarea{width:100%;box-sizing:border-box;min-height:10rem;background:var(--bg);border:1px solid var(--line);padding:.6rem}
+input[type=number]{width:5rem;background:var(--bg);border:1px solid var(--line)}
+button{background:var(--blue);color:var(--card);border:0;padding:.7rem 1.4rem;margin-top:1rem;cursor:pointer;font-weight:700}
+button:disabled{opacity:.5}
+label{margin-right:1rem;display:inline-block}
+small,#msg,#pm{color:var(--mute)}
+del{background:var(--redbg);color:var(--red)}
+ins{background:var(--grnbg);color:var(--grn);text-decoration:none}
+#marked{white-space:pre-wrap;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+td,th{border-bottom:1px solid var(--line);padding:.3rem .5rem;text-align:left;vertical-align:top}
+</style></head><body><main>
+<h1>Typing checker</h1>
+<p><small>Practice tool. Not an official evaluation by SSC or any court.</small></p>
+<p>Compare what was typed with the original PDF. Your files stay in this browser.</p>
+<section><h2>Original PDF</h2>
+<input type="file" id="pdf" accept=".pdf"><br>
+<label>From page <input type="number" id="from" min="1"></label><label>to <input type="number" id="to" min="1"></label>
+<div id="pm">Leave the page boxes empty to search the whole PDF.</div></section>
+<section><h2>Typed text</h2>
+<input type="file" id="typed" accept=".docx,.txt,.pdf">
+<p><small>Upload a Word (.docx), text or PDF file, or paste below. Leave a blank line between parts taken from different places.</small></p>
+<textarea id="text" aria-label="Typed text"></textarea>
+<label><input type="checkbox" id="case" checked> Check capital letters</label><label><input type="checkbox" id="punct" checked> Check punctuation</label><br>
+<p><label>Exam pattern <select id="exam"><option value="ssc">SSC (full and half mistakes)</option><option value="court">Court / strict (every mistake is full)</option></select></label>
+<label>Time in minutes <input type="number" id="mins" min="1" value="10"></label>
+<label>Errors allowed % <input type="number" id="allow" min="0" step="0.1"></label>
+<label>Speed needed (WPM) <input type="number" id="need" min="0"></label><br><small>Take these from your exam's notification. 5 key depressions count as one word.</small></p>
+<button id="go">Find mistakes</button> <span id="msg" role="status"></span></section>
+<section><h2>Your pass</h2><div id="plan" role="status"></div>
+<button id="buy">Get 1 year for ₹999</button>
+<p><small>Already paid on another device? Paste your access code.</small><br><input id="code" aria-label="Access code" style="background:var(--bg);border:1px solid var(--line)"> <button id="use">Use code</button></p></section>
+<div id="out" hidden>
+<section><h2 id="score"></h2><p id="result"></p><div id="marked"></div><p><small><del>Red</del> is what you typed wrongly or added. <ins>Green</ins> is what the PDF says.</small></p></section>
+<section class="scroll"><h2>List of mistakes</h2><table id="list"></table></section></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+let pages=[];
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const clean=s=>s.normalize('NFKC').replace(/\u00ad/g,'').replace(/[\u2018\u2019]/g,"'").replace(/[\u201c\u201d]/g,'"').replace(/[\u2013\u2014\u2212]/g,'-');
+
+async function readPdf(file){
+  const doc=await pdfjsLib.getDocument({data:await file.arrayBuffer()}).promise,out=[];
+  for(let p=1;p<=doc.numPages;p++){
+    const c=await(await doc.getPage(p)).getTextContent();
+    let s='',last=null;
+    for(const i of c.items){
+      const x=i.transform[4],y=i.transform[5],h=i.height||10;
+      if(last){
+        if(Math.abs(y-last.y)>h*.5){if(!s.endsWith('\n'))s+='\n'}
+        else if(x-last.end>h*.15&&!s.endsWith(' '))s+=' ';
+      }
+      s+=i.str;
+      if(i.str)last={y,end:x+i.width};
+    }
+    out.push(s.split('\n').map(l=>l.trim()).filter(Boolean));
+  }
+  // drop page numbers and running headers or footers
+  const key=l=>l.replace(/\d+/g,'#'),seen={};
+  out.forEach(l=>new Set([l[0],l[l.length-1]].filter(Boolean).map(key)).forEach(k=>seen[k]=(seen[k]||0)+1));
+  return out.map(l=>l.filter((x,i)=>!((i==0||i==l.length-1)&&(/^(page\s*)?\d+$/i.test(x)||out.length>2&&seen[key(x)]>out.length/2))).join('\n'));
+}
+
+$('pdf').onchange=async e=>{
+  pages=[];if(!e.target.files[0])return;
+  $('go').disabled=true;$('pm').textContent='Reading the PDF…';
+  try{
+    pages=await readPdf(e.target.files[0]);
+    const n=pages.join('').length;
+    $('pm').textContent=n<20?'No text found. This PDF is probably scanned images; run OCR on it first.':pages.length+' pages read. Leave the page boxes empty to search all.';
+  }catch(x){$('pm').textContent='Could not read this PDF. Check that it is not password-protected.'}
+  $('go').disabled=false;
+};
+$('typed').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  $('go').disabled=true;
+  try{
+    $('text').value=/\.docx$/i.test(f.name)?(await mammoth.extractRawText({arrayBuffer:await f.arrayBuffer()})).value:/\.pdf$/i.test(f.name)?(await readPdf(f)).join('\n'):await f.text();
+    $('msg').textContent='';
+  }catch(x){$('msg').textContent='Could not read the typed file.'}
+  $('go').disabled=false;
+};
+
+function words(text,page,opt){
+  return (clean(text).replace(/(\p{L})-\n(?=\p{Ll})/gu,'$1').match(/\S+/g)||[]).map(w=>{
+    let k=w;
+    if(!opt.punct)k=k.replace(/[^\p{L}\p{M}\p{N}]/gu,'');
+    if(!opt.cas)k=k.toLowerCase();
+    return{w,k,page};
+  }).filter(t=>t.k);
+}
+
+// best place in the source for one typed block
+function windowFor(t,src,index){
+  if(t.length*src.length<=2e7)return[0,src.length];
+  const votes={};
+  t.forEach((x,i)=>{const hit=index.get(x.k);if(hit&&hit.length<200)hit.forEach(j=>{const b=Math.floor((j-i)/100);votes[b]=(votes[b]||0)+1/hit.length})});
+  let best=0,top=-1;
+  for(const b in votes){const v=votes[b]+(votes[+b+1]||0);if(v>top){top=v;best=+b}}
+  const pad=200+Math.floor(t.length*.2);
+  return[Math.max(0,best*100-pad),Math.min(src.length,best*100+t.length+200+pad)];
+}
+
+// true when two words differ only slightly (a typing slip)
+function alike(a,b){
+  const n=Math.min(a.length,b.length),len=Math.max(a.length,b.length);
+  let p=0,q=0;
+  while(p<n&&a[p]===b[p])p++;
+  while(q<n-p&&a[a.length-1-q]===b[b.length-1-q])q++;
+  return p+q>0&&p+q>=len-Math.max(1,Math.floor(len/3));
+}
+
+function align(t,s){
+  const n=t.length,m=s.length,W=m+1;
+  if((n+1)*W>6e7)throw Error('big');
+  const d=new Float32Array((n+1)*W),op=new Uint8Array((n+1)*W);
+  for(let i=1;i<=n;i++){d[i*W]=i;op[i*W]=2}
+  for(let i=1;i<=n;i++)for(let j=1;j<=m;j++){
+    const c=i*W+j,a=t[i-1].k,b=s[j-1].k;
+    let v=d[c-W-1]+(a===b?0:alike(a,b)?.6:1.7),o=1,x;
+    if((x=d[c-W]+(i===1||i===n?2.3:1))<v){v=x;o=2}
+    if((x=d[c-1]+1)<v){v=x;o=3}
+    if(j>1&&a===s[j-2].k+b&&(x=d[c-W-2]+.5)<v){v=x;o=4}
+    if(i>1&&b===t[i-2].k+a&&(x=d[c-2*W-1]+.5)<v){v=x;o=5}
+    if(i>1&&j>1&&a!==b&&a===s[j-2].k&&t[i-2].k===b&&(x=d[c-2*W-2]+.9)<v){v=x;o=6}
+    d[c]=v;op[c]=o;
+  }
+  let j=0;for(let k=1;k<=m;k++)if(d[n*W+k]<d[n*W+j])j=k;
+  let i=n;const res=[];
+  while(i>0){
+    const o=op[i*W+j];
+    if(o===1){i--;j--;res.push({type:t[i].k===s[j].k?'ok':'Wrong word',a:t[i].w,b:s[j].w,page:s[j].page})}
+    else if(o===2){i--;res.push({type:'Extra word',a:t[i].w,b:'',page:(s[Math.max(0,j-1)]||{}).page})}
+    else if(o===3){j--;res.push({type:'Missing word',a:'',b:s[j].w,page:s[j].page})}
+    else if(o===4){i--;j-=2;res.push({type:'Missing space',a:t[i].w,b:s[j].w+' '+s[j+1].w,page:s[j].page})}
+    else if(o===6){i-=2;j-=2;res.push({type:'Words swapped',a:t[i].w+' '+t[i+1].w,b:s[j].w+' '+s[j+1].w,page:s[j].page})}
+    else{i-=2;j--;res.push({type:'Extra space',a:t[i].w+' '+t[i+1].w,b:s[j].w,page:s[j].page})}
+  }
+  return res.reverse();
+}
+
+const FREE=3;
+let paid=false;
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const today=()=>new Date().toDateString();
+const used=()=>{const[d,n]=(get('tc-used')||'|0').split('|');return d===today()?+n:0};
+const api=async b=>{const r=await fetch('/api/typing',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});if(!r.ok)throw Error();return r.json()};
+function plan(exp){
+  if(exp){paid=true;$('plan').textContent='Pass active until '+new Date(exp).toLocaleDateString('en-IN')+'. Your access code (keep it safe): '+get('tc-code')}
+  else $('plan').textContent=Math.max(0,FREE-used())+' of '+FREE+' free checks left today.';
+  $('buy').hidden=paid;
+}
+async function useCode(code){
+  try{const r=await api({action:'check',code});if(r.ok){put('tc-code',code);plan(r.exp);return true}}catch(e){}
+  return false;
+}
+async function unlock(pay){
+  try{const r=await api({action:'verify',...pay});put('tc-code',r.code);put('tc-pay','');plan(r.exp)}
+  catch(e){$('plan').textContent='Payment received but not confirmed yet. Reload this page. If it still fails, email readymadequiz.co.in@gmail.com with payment ID '+pay.razorpay_payment_id}
+}
+$('buy').onclick=async()=>{
+  try{
+    const o=await api({action:'order'});
+    new Razorpay({key:o.key,order_id:o.order_id,amount:o.amount,currency:'INR',name:'ReadyMadeQuiz',description:'Typing checker, 1 year',
+      handler:pay=>{put('tc-pay',JSON.stringify(pay));unlock(pay)}}).open();
+  }catch(e){$('plan').textContent='Could not start the payment. Please try again.'}
+};
+$('use').onclick=async()=>{if(!await useCode($('code').value.trim()))$('plan').textContent='That code is wrong or has expired.'};
+plan();
+(async()=>{if(get('tc-code')&&await useCode(get('tc-code')))return;if(get('tc-pay'))unlock(JSON.parse(get('tc-pay')))})();
+
+$('go').onclick=()=>{
+  const say=m=>$('msg').textContent=m;
+  $('out').hidden=true;
+  if(!pages.join('').trim())return say('Choose a PDF with selectable text first.');
+  if(!$('text').value.trim())return say('Add the typed text first.');
+  if(!paid&&used()>=FREE)return say('Today\'s free checks are used up. Get a pass below.');
+  say('Checking…');
+  setTimeout(()=>{try{
+    const opt={cas:$('case').checked,punct:$('punct').checked};
+    const from=+$('from').value||1,to=+$('to').value||pages.length;
+    // join across pages so words split at a page break are kept
+    const src=[];pages.forEach((p,i)=>{if(i+1>=from&&i+1<=to)words(p,i+1,opt).forEach(w=>src.push(w))});
+    if(!src.length)return say('No text in that page range.');
+    const index=new Map();src.forEach((x,j)=>{index.has(x.k)?index.get(x.k).push(j):index.set(x.k,[j])});
+    let html='',rows='',total=0,bad=0,full=0,half=0;
+    const bare=x=>x.replace(/[^\p{L}\p{M}\p{N}]/gu,'').toLowerCase();
+    const isHalf=r=>/space|swapped/i.test(r.type)||r.type==='Wrong word'&&bare(r.a)!==''&&bare(r.a)===bare(r.b);
+    for(const block of $('text').value.split(/\n\s*\n/)){
+      const t=words(block,0,opt);if(!t.length)continue;
+      const [a,b]=windowFor(t,src,index),res=align(t,src.slice(a,b));
+      total+=t.length;
+      if(res.filter(r=>r.type==='ok').length<t.length*.4){
+        bad+=t.length;full+=t.length;
+        html+='<del>Not found in the PDF: '+esc(block)+'</del>\n\n';
+        rows+=`<tr><td>–</td><td>Part not found</td><td>${esc(block.slice(0,80))}</td><td></td></tr>`;
+        continue;
+      }
+      html+=res.map(r=>{
+        if(r.type==='ok')return esc(r.a);
+        bad++;
+        const hm=isHalf(r);hm?half++:full++;
+        rows+=`<tr><td>${r.page||'–'}</td><td>${r.type} (${hm?'half':'full'})</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td></tr>`;
+        return (r.a?`<del>${esc(r.a)}</del>`:'')+(r.b?`<ins>${esc(r.b)}</ins>`:'');
+      }).join(' ')+'\n\n';
+    }
+    const typed=$('text').value.trim();
+    // two or more spaces between words, except after a sentence ends
+    const dbl=(typed.match(/[^\s.?!\u0964] {2,}(?=\S)/g)||[]).length;
+    if(dbl){half+=dbl;rows+=`<tr><td>–</td><td>Extra spaces (half)</td><td>${dbl} place(s)</td><td></td></tr>`}
+    const strict=$('exam').value==='court';
+    const marks=strict?full+half:full+half/2;
+    const words5=typed.replace(/\s*\n\s*/g,' ').length/5,mins=+$('mins').value||10;
+    const err=Math.min(100,marks/words5*100),net=Math.max(0,(words5-marks)/mins);
+    $('score').textContent=`${marks} mistake${marks===1?'':'s'}, ${err.toFixed(2)}% error`;
+    let out=`Full: ${full}. Half: ${half}. Gross speed: ${(words5/mins).toFixed(1)} WPM. Net speed: ${net.toFixed(1)} WPM.`;
+    const a=$('allow').value,need=$('need').value;
+    if(a!==''||need!=='')out+=(a===''||err<=+a)&&(need===''||net>=+need)?' Result: within your limits.':' Result: outside your limits.';
+    $('result').textContent=out;
+    $('marked').innerHTML=html;
+    $('list').innerHTML=rows?'<tr><th>Page</th><th>Mistake</th><th>Typed</th><th>PDF says</th></tr>'+rows:'<tr><td>No mistakes found.</td></tr>';
+    $('out').hidden=false;say('');
+    if(!paid){put('tc-used',today()+'|'+(used()+1));plan()}
+  }catch(x){say('This part is too long to check at once. Set a page range or check fewer paragraphs.')}},30);
+};
+</script></body></html>
