@@ -29,11 +29,13 @@ td,th{border-bottom:1px solid var(--line);padding:.3rem .5rem;text-align:left;ve
 </style></head><body><main>
 <h1>Typing checker</h1>
 <p><small>Practice tool. Not an official evaluation by SSC or any court.</small></p>
-<p>Compare what was typed with the original PDF. Your files stay in this browser.</p>
-<section><h2>Original PDF</h2>
+<p>Compare what was typed with the original text or PDF. Your files stay in this browser.</p>
+<section><h2>Original text</h2>
+<p><small>Attach a PDF, or paste the original text below. If you paste text, the PDF is ignored.</small></p>
 <input type="file" id="pdf" accept=".pdf"><br>
 <label>From page <input type="number" id="from" min="1"></label><label>to <input type="number" id="to" min="1"></label>
-<div id="pm">Leave the page boxes empty to search the whole PDF.</div></section>
+<div id="pm">Leave the page boxes empty to search the whole PDF.</div>
+<textarea id="orig" aria-label="Original text" placeholder="Or paste the original text here"></textarea></section>
 <section><h2>Typed text</h2>
 <input type="file" id="typed" accept=".docx,.txt,.pdf">
 <p><small>Upload a Word (.docx), text or PDF file, or paste below. Leave a blank line between parts taken from different places.</small></p>
@@ -48,7 +50,7 @@ td,th{border-bottom:1px solid var(--line);padding:.3rem .5rem;text-align:left;ve
 <button id="buy">Get 1 year for ₹999</button>
 <p><small>Already paid on another device? Paste your access code.</small><br><input id="code" aria-label="Access code" style="background:var(--bg);border:1px solid var(--line)"> <button id="use">Use code</button></p></section>
 <div id="out" hidden>
-<section><h2 id="score"></h2><p id="result"></p><div id="marked"></div><p><small><del>Red</del> is what you typed wrongly or added. <ins>Green</ins> is what the PDF says.</small></p></section>
+<section><h2 id="score"></h2><p id="result"></p><div id="marked"></div><p><small><del>Red</del> is what you typed wrongly or added. <ins>Green</ins> is what the original says.</small></p></section>
 <section class="scroll"><h2>List of mistakes</h2><table id="list"></table></section></div>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
@@ -195,15 +197,17 @@ plan();
 $('go').onclick=()=>{
   const say=m=>$('msg').textContent=m;
   $('out').hidden=true;
-  if(!pages.join('').trim())return say('Choose a PDF with selectable text first.');
+  const pasted=$('orig').value,source=pasted.trim()?[pasted]:pages;
+  if(!source.join('').trim())return say('Paste the original text or choose a PDF with selectable text.');
   if(!$('text').value.trim())return say('Add the typed text first.');
   if(!paid&&used()>=FREE)return say('Today\'s free checks are used up. Get a pass below.');
   say('Checking…');
   setTimeout(()=>{try{
     const opt={cas:$('case').checked,punct:$('punct').checked};
-    const from=+$('from').value||1,to=+$('to').value||pages.length;
+    // page range applies only to a PDF
+    const from=pasted.trim()?1:+$('from').value||1,to=pasted.trim()?1:+$('to').value||pages.length;
     // join across pages so words split at a page break are kept
-    const src=[];pages.forEach((p,i)=>{if(i+1>=from&&i+1<=to)words(p,i+1,opt).forEach(w=>src.push(w))});
+    const src=[];source.forEach((p,i)=>{if(i+1>=from&&i+1<=to)words(p,pasted.trim()?0:i+1,opt).forEach(w=>src.push(w))});
     if(!src.length)return say('No text in that page range.');
     const index=new Map();src.forEach((x,j)=>{index.has(x.k)?index.get(x.k).push(j):index.set(x.k,[j])});
     let html='',rows='',total=0,bad=0,full=0,half=0;
@@ -215,7 +219,7 @@ $('go').onclick=()=>{
       total+=t.length;
       if(res.filter(r=>r.type==='ok').length<t.length*.4){
         bad+=t.length;full+=t.length;
-        html+='<del>Not found in the PDF: '+esc(block)+'</del>\n\n';
+        html+='<del>Not found in the original: '+esc(block)+'</del>\n\n';
         rows+=`<tr><td>–</td><td>Part not found</td><td>${esc(block.slice(0,80))}</td><td></td></tr>`;
         continue;
       }
@@ -241,7 +245,7 @@ $('go').onclick=()=>{
     if(a!==''||need!=='')out+=(a===''||err<=+a)&&(need===''||net>=+need)?' Result: within your limits.':' Result: outside your limits.';
     $('result').textContent=out;
     $('marked').innerHTML=html;
-    $('list').innerHTML=rows?'<tr><th>Page</th><th>Mistake</th><th>Typed</th><th>PDF says</th></tr>'+rows:'<tr><td>No mistakes found.</td></tr>';
+    $('list').innerHTML=rows?'<tr><th>Page</th><th>Mistake</th><th>Typed</th><th>Original says</th></tr>'+rows:'<tr><td>No mistakes found.</td></tr>';
     $('out').hidden=false;say('');
     if(!paid){put('tc-used',today()+'|'+(used()+1));plan()}
   }catch(x){say('This part is too long to check at once. Set a page range or check fewer paragraphs.')}},30);
