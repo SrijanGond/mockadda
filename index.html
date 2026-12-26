@@ -1731,6 +1731,7 @@ function homeScreen(){
     ['📰','Current Affairs','Daily digest for exam prep','#0ea5e9','#0284c7',()=>{navigateToCurrentAffairs();S.screen='currentAffairsHome';render();}],
     ['📘','Book Revision','NEW · Upload book, get MCQs','#f97316','#ea580c',()=>{location.href='/book-revision/';}],
     ['⌨️','Typing Practice','English & Hindi','#0891b2','#0e7490',()=>{S.screen='typingHome';render();}],
+    ['🔍','Typing Checker','NEW · Find your typing mistakes','#059669','#047857',()=>{location.href='/typing-checker/';}],
     ['📚','Practice by Subject','Maths, Polity, English & more','#7c3aed','#6d28d9',()=>{S.screen='subjectsHome';render();}],
     ['🔖','Mistake Notebook','Revisit questions you got wrong','#db2777','#be185d',()=>{S.screen='mistakesHome';render();}],
     ['📖','Word of the Day','Build your English vocabulary','#059669','#047857',()=>{S.screen='vocabHome';render();}],
@@ -3086,7 +3087,7 @@ function Footer(){
   lg.appendChild(c1);
   const c2=el('div');
   c2.appendChild(el('div',{css:'font-family:Syne,sans-serif;font-weight:700;font-size:12px;color:#94a3b8;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:10px;',text:'Company'}));
-  [['Current Affairs','currentAffairsHome'],['Typing Practice','typingHome'],['Practice by Subject','subjectsHome'],['Mistake Notebook','mistakesHome'],['Word of the Day','vocabHome'],['About Us','about','/about/'],['Contact Us','contact','/contact/'],['Privacy Policy','privacy','/privacy-policy/'],['Terms of Service','terms','/terms/'],['Disclaimer','disclaimer','/disclaimer/'],['UPSSSC PET Guide','petguide','/upsssc-pet/'],['SSC CHSL Guide','chslguide','/ssc-chsl/'],['UP SI Guide','upsiguide','/up-si/']].forEach(([n,s,h])=>{
+  [['Current Affairs','currentAffairsHome'],['Typing Practice','typingHome'],['Practice by Subject','subjectsHome'],['Mistake Notebook','mistakesHome'],['Word of the Day','vocabHome'],['About Us','about','/about/'],['Contact Us','contact','/contact/'],['Privacy Policy','privacy','/privacy-policy/'],['Terms of Service','terms','/terms/'],['Disclaimer','disclaimer','/disclaimer/'],['UPSSSC PET Guide','petguide','/upsssc-pet/'],['SSC CHSL Guide','chslguide','/ssc-chsl/'],['Typing Checker','typingchecker','/typing-checker/'],['UP SI Guide','upsiguide','/up-si/']].forEach(([n,s,h])=>{
     if(h){c2.appendChild(el('a',{href:h,css:'display:block;font-size:13px;color:#64748b;margin-bottom:7px;text-decoration:none;',text:n}));return;}
     const lk=el('div',{css:'font-size:13px;color:#64748b;margin-bottom:7px;cursor:pointer;',text:n,onClick:()=>{if(s==='currentAffairsHome')navigateToCurrentAffairs();go(s);}});
     c2.appendChild(lk);
